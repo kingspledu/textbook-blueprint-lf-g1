@@ -3,41 +3,47 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>LF_G1 — AI Textbook Blueprint System</title>
+<title>LF_G1 — Universal AI Textbook Blueprint Meta-System</title>
 <style>
-  :root { --bg:#0f172a; --panel:#1e293b; --border:#334155; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#22c55e; }
+  :root { --bg:#0f172a; --panel:#1e293b; --border:#334155; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#22c55e; --warn:#f59e0b; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:Segoe UI, system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); display:flex; min-height:100vh; }
-  nav { width:250px; background:#0b1120; border-right:1px solid var(--border); padding:18px 12px; flex-shrink:0; position:sticky; top:0; height:100vh; overflow-y:auto; }
-  nav h1 { font-size:15px; margin:0 8px 6px; color:var(--accent); letter-spacing:.3px; }
+  nav { width:265px; background:#0b1120; border-right:1px solid var(--border); padding:18px 12px; flex-shrink:0; position:sticky; top:0; height:100vh; overflow-y:auto; }
+  nav h1 { font-size:15px; margin:0 8px 4px; color:var(--accent); letter-spacing:.3px; }
   nav .sub { font-size:11px; color:var(--muted); margin:0 8px 14px; }
   nav button { width:100%; text-align:left; background:none; border:none; color:var(--text); padding:9px 12px; border-radius:8px; cursor:pointer; font-size:13px; margin-bottom:2px; transition:background .15s; }
   nav button:hover { background:#1e293b; }
   nav button.active { background:#2563eb; color:#fff; font-weight:600; }
-  main { flex:1; padding:26px 32px; max-width:1280px; }
+  main { flex:1; padding:26px 32px; max-width:1300px; }
   h2 { margin-top:0; font-size:20px; border-bottom:1px solid var(--border); padding-bottom:10px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:14px; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:14px; margin-bottom:18px; }
   .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:14px; }
   .card .k { font-size:12px; color:var(--muted); margin-bottom:4px; }
   .card .v { font-size:22px; font-weight:700; }
   .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; background:#0ea5e933; color:var(--accent); margin-right:6px; font-weight:600; }
   .ok { background:#22c55e22; color:var(--ok); }
-  pre { background:#0b1120; border:1px solid var(--border); padding:14px; border-radius:8px; overflow:auto; font-size:12px; max-height:480px; line-height:1.45; }
+  pre, textarea { background:#0b1120; color:var(--text); border:1px solid var(--border); padding:14px; border-radius:8px; overflow:auto; font-size:12px; line-height:1.48; width:100%; font-family:Consolas, ui-monospace, monospace; }
+  pre { max-height:460px; }
   input, select { background:#0b1120; color:var(--text); border:1px solid var(--border); padding:8px 10px; border-radius:6px; font-size:13px; }
   .btn { display:inline-block; text-decoration:none; background:#2563eb; color:#fff; border:none; padding:9px 15px; border-radius:6px; cursor:pointer; font-size:13px; font-weight:600; }
   .btn:hover { background:#1d4ed8; }
+  .btn-sec { background:#334155; }
+  .btn-sec:hover { background:#475569; }
   table { width:100%; border-collapse:collapse; font-size:13px; }
   th, td { padding:8px 10px; border-bottom:1px solid var(--border); text-align:left; }
   th { color:var(--muted); }
-  .preview-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; }
+  .preview-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; }
   .preview-img { width:100%; border:1px solid var(--border); border-radius:8px; background:#fff; }
-  @media (max-width: 820px) { body { flex-direction:column; } nav { width:100%; height:auto; position:relative; } }
+  .form-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:10px; }
+  label { display:block; font-size:12px; color:var(--muted); margin-bottom:4px; }
+  .tab-bar { display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap; }
+  @media (max-width: 820px) { body { flex-direction:column; } nav { width:100%; height:auto; position:relative; } .form-row { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
 <nav>
-  <h1>LF_G1 Blueprint v2.0</h1>
-  <div class="sub">Mode A: Edition-Matched · Public Reference</div>
+  <h1>LF_G1 Meta-Blueprint v2.1</h1>
+  <div class="sub">Universal 270p Textbook Factory · Mode A</div>
   <div id="menu"></div>
 </nav>
 <main id="app">Loading...</main>
@@ -45,26 +51,34 @@
 <script>
 const MENUS = [
   ['overview', '01. Overview'],
-  ['toc', '02. TOC & Skill Search'],
-  ['architecture', '03. Book Architecture'],
-  ['blueprint', '04. Page Blueprint'],
-  ['design', '05. Design System'],
-  ['components', '06. Component Library'],
-  ['learning', '07. Learning Structure'],
-  ['jsonref', '08. JSON Reference'],
-  ['contentgen', '09. Content Generation'],
-  ['preview', '10. Live Preview'],
-  ['validation', '11. Validation'],
-  ['export', '12. Export'],
+  ['oneshot', '02. One-Shot Agent Prompt'],
+  ['artbuilder', '03. 2×2 Workbook Art Builder'],
+  ['map204', '04. 204p Template & Slot Map'],
+  ['architecture', '05. Book Architecture (12 Units)'],
+  ['blueprint', '06. All 13 Page Templates'],
+  ['design', '07. Design System'],
+  ['components', '08. Component Library'],
+  ['learning', '09. Learning & CCLS Standards'],
+  ['preview', '10. Live Preview (13 Templates)'],
+  ['validation', '11. Validation Dashboard'],
+  ['export', '12. Export & Code Kit'],
 ];
 let current = 'overview';
 const cache = {};
-async function load(path) {
-  if (!cache[path]) {
-    const r = await fetch(path);
-    cache[path] = await r.json();
-  }
+async function loadJson(path) {
+  if (!cache[path]) cache[path] = await (await fetch(path)).json();
   return cache[path];
+}
+async function loadText(path) {
+  if (!cache[path]) cache[path] = await (await fetch(path)).text();
+  return cache[path];
+}
+function copyText(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    const old = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => btn.textContent = old, 1400);
+  });
 }
 
 function renderMenu() {
@@ -80,117 +94,213 @@ async function go(id) {
   el.innerHTML = '<p style="color:#94a3b8">Loading...</p>';
 
   if (id === 'overview') {
-    const [book, val] = await Promise.all([load('./api/book.json'), load('./api/validation.json')]);
+    const [book, val, map204, illus] = await Promise.all([
+      loadJson('./api/book.json'), loadJson('./api/validation.json'),
+      loadJson('./api/page-template-map-204.json'), loadJson('./api/illustration-slot-inventory.json')
+    ]);
     el.innerHTML = `
-      <h2>01. Project Overview — ${book.metadata.title} (${book.metadata.grade_level})</h2>
+      <h2>01. Universal Textbook Meta-Factory — ${book.metadata.title} (${book.metadata.grade_level})</h2>
       <div class="grid">
-        <div class="card"><div class="k">Total Physical Pages</div><div class="v">${book.metadata.source_document.total_physical_pages}</div></div>
-        <div class="card"><div class="k">Digitized & Schema-Valid</div><div class="v" style="color:var(--ok)">${val.structural_full.total_digitized_pages} / 270</div></div>
-        <div class="card"><div class="k">Production Mode</div><div class="v" style="font-size:16px">${book.metadata.production_mode}</div></div>
-        <div class="card"><div class="k">Page Dimensions</div><div class="v" style="font-size:16px">${book.metadata.source_document.page_width_pt} × ${book.metadata.source_document.page_height_pt} pt</div></div>
-        <div class="card"><div class="k">OCR Indexed</div><div class="v" style="font-size:16px">${val.ocr_report.total_lines.toLocaleString()} lines</div></div>
-        <div class="card"><div class="k">Phase 9 Blind Test</div><div class="v" style="color:var(--ok)">6/6 PASS</div></div>
+        <div class="card"><div class="k">Total Edition Spec</div><div class="v">270 Pages</div></div>
+        <div class="card"><div class="k">Renderer Coverage</div><div class="v" style="color:var(--ok)">13 / 13 Templates</div></div>
+        <div class="card"><div class="k">Main Pages Mapped</div><div class="v" style="color:var(--ok)">${map204.total_main_pages} / 204</div></div>
+        <div class="card"><div class="k">Illustration Slots</div><div class="v">${illus.total_illustration_slots} (${illus.total_2x2_sheets} Sheets)</div></div>
+        <div class="card"><div class="k">Schema & QA</div><div class="v" style="color:var(--ok)">0 Errors</div></div>
+        <div class="card"><div class="k">Phase 9 Blind Test</div><div class="v" style="color:var(--ok)">6 / 6 PASS</div></div>
       </div>
       <div class="card">
-        <span class="badge ok">COPYRIGHT-SAFE PUBLIC EDITION</span>
-        <p style="margin:8px 0 0;font-size:13px;color:var(--muted)">
-          원본 저작권 보호 원칙(명세서 19장)에 따라 원본 스캔 PDF·스캔 이미지는 제외하고, 메타구조·템플릿·디자인 토큰·JSON 스키마·검증 리포트·신규 창작 교재(Ocean &amp; Space Explorers / Backyard Garden &amp; Dinosaurs) PDF와 AI 레퍼런스 패키지를 공개합니다.
+        <span class="badge ok">UNIVERSAL THEME-AGNOSTIC META-SYSTEM</span>
+        <span class="badge">MODE A: EDITION-MATCHED</span>
+        <span class="badge">2×2 WORKBOOK LINE-ART PIPELINE</span>
+        <p style="margin:10px 0 14px;font-size:13.5px;line-height:1.6">
+          어떤 테마(일상·우주·공룡·동물원·자연 등)든 입력하면 <b>270페이지 전체 규격(표지 1p + 앞부분 9p + 본문 204p + 2×2 정답지 50p + Daily Language Review 부록 6p)</b>의 신간 교재를 일관된 판본 규격으로 자동 생성할 수 있는 범용 메타 설계도 및 실행 키트입니다.
         </p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" onclick="go('oneshot')">02. 원샷 AI 에이전트 프롬프트 복사 →</button>
+          <button class="btn btn-sec" onclick="go('artbuilder')">03. 2×2 흑백 워크북 삽화 빌더 →</button>
+          <a class="btn btn-sec" href="./downloads/LF_G1_all_13_templates_showcase.pdf" target="_blank">13종 전체 템플릿 쇼케이스 PDF ↗</a>
+        </div>
       </div>
-      <div class="card"><h3>Full QA Summary (PHASE 0–9)</h3><pre>${JSON.stringify(val.structural_full, null, 2)}</pre></div>`;
-  } else if (id === 'toc') {
-    const book = await load('./api/book.json');
-    const entries = book.toc.entries;
+      <div class="card"><h3>Template Distribution Across All 204 Main Pages</h3><pre>${JSON.stringify(map204.template_distribution, null, 2)}</pre></div>`;
+  } else if (id === 'oneshot') {
     el.innerHTML = `
-      <h2>02. Verified Table of Contents & Skill Search (${entries.length} Main Pages)</h2>
-      <div style="display:flex;gap:8px;margin-bottom:14px">
-        <input id="q" placeholder="Filter by unit, skill title, or CCLS (e.g. Nouns, Verbs, 1.1e, Review)..." style="flex:1" oninput="filterToc()" />
+      <h2>02. AI Agent One-Shot 270p Textbook Generator Prompt</h2>
+      <div class="card">
+        <p style="font-size:13px;color:var(--muted);margin-top:0">새 교재의 제목·테마·옵션을 입력하면, 다른 AI 에이전트에게 그대로 붙여넣어 270p(또는 264p) 신간 교재를 제작할 수 있는 마스터 지시문이 자동 생성됩니다.</p>
+        <div class="form-row">
+          <div><label>새 교재 제목 (Title)</label><input id="osTitle" value="Language Fundamentals — Grade 1 New Edition" oninput="buildOneShot()" style="width:100%" /></div>
+          <div><label>콘텐츠 테마 (Theme)</label><input id="osTheme" value="Everyday School, Home, Nature & Friendly Animals" oninput="buildOneShot()" style="width:100%" /></div>
+        </div>
+        <div class="form-row">
+          <div><label>출판/푸터 표기 (Footer Imprint)</label><input id="osImprint" value="Language Fundamentals • Custom Edition" oninput="buildOneShot()" style="width:100%" /></div>
+          <div><label>페이지 범위 & 캐릭터 옵션</label>
+            <select id="osScope" onchange="buildOneShot()" style="width:100%">
+              <option value="270">전체 270페이지 (Daily Language Review 부록 6p 포함)</option>
+              <option value="264">본편 264페이지 (부록 6p 제외)</option>
+            </select>
+          </div>
+        </div>
+        <label style="display:flex;align-items:center;gap:8px;margin:8px 0 12px;color:var(--text);cursor:pointer">
+          <input type="checkbox" id="osChar" onchange="buildOneShot()" /> 고정 주인공(캐릭터 바이블) 2~3명을 책 전체에 일관되게 등장시키기
+        </label>
+        <textarea id="osOut" rows="18" readonly></textarea>
+        <div style="margin-top:10px"><button class="btn" onclick="copyText(document.getElementById('osOut').value, this)">원샷 프롬프트 복사</button></div>
+      </div>`;
+    window.buildOneShot = () => {
+      const title = document.getElementById('osTitle').value;
+      const theme = document.getElementById('osTheme').value;
+      const imprint = document.getElementById('osImprint').value;
+      const scope = document.getElementById('osScope').value;
+      const useChar = document.getElementById('osChar').checked;
+      const metaUrl = location.origin + location.pathname.replace(/index\.html$/, '');
+      document.getElementById('osOut').value = `너는 Textbook Engineering Agent다. 아래 공개 메타 레퍼런스 사이트의 JSON 설계도와 실행 코드를 기준으로, 원본 저작권 문장·삽화를 일절 복제하지 않고 100% 새로운 Mode A (Edition-Matched) 교재를 제작해 줘.
+
+[메타 레퍼런스 URL]
+- 사이트: ${metaUrl}
+- 통합 JSON 패키지: ${metaUrl}api/export-reference-package.json
+- 204p 템플릿·슬롯 지도: ${metaUrl}api/page-template-map-204.json
+- 191개 삽화 슬롯 (48개 2×2 시트): ${metaUrl}api/illustration-slot-inventory.json
+- 원본 워크북 흑백 라인아트 스타일 바이블: ${metaUrl}api/workbook-style-bible.json
+- 실행 툴킷: ${metaUrl}toolkit/aside_flow_6tab.mjs , ${metaUrl}toolkit/split_and_clean_2x2.py
+
+[신규 교재 설정]
+- 제목: ${title}
+- 전체 테마: ${theme}
+- 푸터 저작권 표기: ${imprint}
+- 목표 페이지 수: ${scope}페이지 (${scope === '270' ? '표지 1 + 앞부분 9 + 본문 204 + 2×2 정답지 50 + DLR 부록 6' : '표지 1 + 앞부분 9 + 본문 204 + 2×2 정답지 50'})
+- 캐릭터 일관성: ${useChar ? '고정 Grade 1 주인공 2~3명 캐릭터 바이블을 먼저 확정해 모든 2×2 삽화 시트에 자동 주입' : '원본과 동일하게 페이지별 독립 인물·동물 삽화 사용'}
+
+[필수 실행 파이프라인]
+1. 12개 단원(본문 204p)의 학습 목표·CCLS 표준·문항 수·템플릿 ID를 page-template-map-204.json과 100% 일치시켜 페이지 JSON과 1:1 연결 정답 JSON(PAGE_NNN_QMM ↔ ANSWER_PAGE_NNN_QMM)을 단원별로 생성해.
+2. validate_schemas.py와 validate_content.py로 오류 0건·폰트 실폭 넘침 0건을 검증해 (넘침 시 레이아웃을 바꾸지 말고 문장을 축약).
+3. 삽화는 workbook-style-bible.json의 원본 Grade 1 워크북 흑백 라인아트 스타일을 고정하고, 16:9 캔버스 좌측 86% 2×2 + 우측 14% 순백(#FFFFFF) 워터마크 여백 규격으로 Aside 6탭 순환(aside_flow_6tab.mjs) 생성 → split_and_clean_2x2.py로 4분할 및 배경 순백화해.
+4. extended_templates.py(13종 전체 템플릿)와 build_answer_key.py(2×2 정답지 50p)로 ${scope}p 완본 PDF를 병합 출력하고 Postflight 무결성(566.4 × 778.8 pt)을 검증해.`;
+    };
+    window.buildOneShot();
+  } else if (id === 'artbuilder') {
+    const [bible, asideJs, splitPy] = await Promise.all([
+      loadJson('./api/workbook-style-bible.json'),
+      loadText('./toolkit/aside_flow_6tab.mjs'),
+      loadText('./toolkit/split_and_clean_2x2.py')
+    ]);
+    el.innerHTML = `
+      <h2>03. 2×2 Workbook Line-Art Prompt Builder &amp; Execution Kit</h2>
+      <div class="card">
+        <span class="badge ok">STYLE LOCK: ORIGINAL LF_G1 GRAYSCALE LINE-ART</span>
+        <span class="badge">16:9 · LEFT 86% 2×2 + RIGHT 14% #FFFFFF WATERMARK MARGIN</span>
+        <p style="font-size:13px;color:var(--muted);margin:8px 0 12px">
+          <code>reading-illustration-pipeline-meta</code>의 2×2 워터마크 격리·Aside 6탭·Pillow 자동 크롭 방식을 그대로 쓰되, <b>이미지 스타일은 원본 Grade 1 워크북 흑백 라인아트</b>로 고정했습니다.
+        </p>
+        <label style="display:flex;align-items:center;gap:8px;margin-bottom:12px;color:var(--text);cursor:pointer">
+          <input type="checkbox" id="useCharBible" onchange="buildArtPrompt()" /> <b>고정 주인공(Character Bible) 옵션 켜기</b> (체크 시 Maya · Leo · Pip 토큰 자동 주입)
+        </label>
+        <div class="form-row">
+          <div><label>Panel 1 (좌상 · Top-Left)</label><input id="p1" value="A cheerful boy running fast in sneakers" oninput="buildArtPrompt()" style="width:100%" /></div>
+          <div><label>Panel 2 (우상 · Top-Right)</label><input id="p2" value="A small neighborhood park with a swing set and slide" oninput="buildArtPrompt()" style="width:100%" /></div>
+        </div>
+        <div class="form-row">
+          <div><label>Panel 3 (좌하 · Bottom-Left)</label><input id="p3" value="A happy puppy jumping joyfully with floppy ears" oninput="buildArtPrompt()" style="width:100%" /></div>
+          <div><label>Panel 4 (우하 · Bottom-Right)</label><input id="p4" value="A closed storybook with two simple stars on the cover" oninput="buildArtPrompt()" style="width:100%" /></div>
+        </div>
+        <textarea id="artPromptOut" rows="10" readonly></textarea>
+        <div style="margin-top:10px"><button class="btn" onclick="copyText(document.getElementById('artPromptOut').value, this)">2×2 흑백 워크북 프롬프트 복사</button></div>
       </div>
-      <div id="tocOut"></div>`;
-    window.filterToc = () => {
-      const q = (document.getElementById('q').value || '').toLowerCase().trim();
-      const rows = entries.filter(e =>
-        !q || `${e.physical_pdf_page} ${e.unit_name} ${e.badge_label} ${e.skill_title} ${e.ccls_code||''}`.toLowerCase().includes(q)
-      );
-      document.getElementById('tocOut').innerHTML = `<p style="color:var(--muted);font-size:12px">${rows.length} pages matched</p>
-        <table><tr><th>Page</th><th>Unit</th><th>Badge</th><th>Skill Title</th><th>CCLS</th></tr>
-        ${rows.map(r => `<tr><td><b>${r.physical_pdf_page}</b></td><td>${r.unit_name}</td><td>${r.is_review?'<span class="badge">'+r.badge_label+'</span>':r.badge_label}</td><td>${r.skill_title}</td><td>${r.ccls_code||'-'}</td></tr>`).join('')}
+      <div class="card">
+        <h3>Verified Automation Code Kit (Copy &amp; Run)</h3>
+        <div class="tab-bar">
+          <button class="btn" onclick="showKit('aside')">① Aside 6-Tab Round-Robin JS</button>
+          <button class="btn btn-sec" onclick="showKit('pillow')">② Pillow 14% Trim + 2×2 Split + Whitening Python</button>
+          <button class="btn btn-sec" onclick="showKit('bible')">③ Workbook Style Bible JSON</button>
+        </div>
+        <pre id="kitCode"></pre>
+        <button class="btn" onclick="copyText(document.getElementById('kitCode').textContent, this)">현재 코드 복사</button>
+      </div>`;
+    window._kit = { aside: asideJs, pillow: splitPy, bible: JSON.stringify(bible, null, 2) };
+    window.showKit = (k) => { document.getElementById('kitCode').textContent = window._kit[k]; };
+    window.showKit('aside');
+    window.buildArtPrompt = () => {
+      const useChar = document.getElementById('useCharBible').checked;
+      const charBlock = useChar
+        ? '\nCHARACTER CONSISTENCY BIBLE:\n' + bible.optional_character_bible.example_characters.map(c => `- ${c.name}: ${c.tokens}`).join('\n') + '\n'
+        : '';
+      const panels = ['p1','p2','p3','p4'].map((id, i) =>
+        `Panel ${i+1} (${['Top-Left','Top-Right','Bottom-Left','Bottom-Right'][i]}): ${document.getElementById(id).value}`
+      ).join('\n');
+      document.getElementById('artPromptOut').value = `${bible.interior_style_lock.style_prompt_prefix}${charBlock}\n${panels}\nREMINDER: Right 14% of canvas MUST remain completely empty pure white (#FFFFFF).`;
+    };
+    window.buildArtPrompt();
+  } else if (id === 'map204') {
+    const [m, illus] = await Promise.all([loadJson('./api/page-template-map-204.json'), loadJson('./api/illustration-slot-inventory.json')]);
+    el.innerHTML = `
+      <h2>04. Full 204-Page Template &amp; Illustration Slot Map (${illus.total_illustration_slots} Slots → ${illus.total_2x2_sheets} 2×2 Sheets)</h2>
+      <div style="display:flex;gap:8px;margin-bottom:12px">
+        <input id="mq" placeholder="Filter by page, unit, template, skill, or CCLS..." style="flex:1" oninput="filterMap()" />
+      </div>
+      <div id="mapOut"></div>`;
+    window.filterMap = () => {
+      const q = (document.getElementById('mq').value || '').toLowerCase().trim();
+      const rows = m.pages.filter(p => !q || `${p.physical_pdf_page} ${p.unit_name} ${p.assigned_template_id} ${p.skill_title} ${p.ccls_code||''}`.toLowerCase().includes(q));
+      document.getElementById('mapOut').innerHTML = `<p style="color:var(--muted);font-size:12px">${rows.length} / 204 pages</p>
+        <table><tr><th>Page</th><th>Unit</th><th>Template ID</th><th>Questions</th><th>Illus Slots</th><th>CCLS</th><th>Skill</th></tr>
+        ${rows.map(r => `<tr><td><b>${r.physical_pdf_page}</b></td><td>${r.unit_name}</td><td><code>${r.assigned_template_id}</code></td><td>${r.estimated_question_count}</td><td>${r.illustration_slot_count}</td><td>${r.ccls_code||'-'}</td><td>${r.skill_title}</td></tr>`).join('')}
         </table>`;
     };
-    window.filterToc();
+    window.filterMap();
   } else if (id === 'architecture') {
-    const book = await load('./api/book.json');
-    el.innerHTML = `<h2>03. Book Architecture (12 Units · 29 Reviews · 50 Answer Key Pages)</h2>
+    const book = await loadJson('./api/book.json');
+    el.innerHTML = `<h2>05. Book Architecture (12 Units · 29 Reviews · 50 Answer Key Pages)</h2>
       <div class="card"><table><tr><th>Unit</th><th>Subject Area</th><th>Page Range</th><th>Standards</th><th>Reviews</th></tr>
       ${book.architecture.units.map(u => `<tr><td><b>${u.unit_name}</b></td><td>${u.subject_area}</td><td>${u.page_start}–${u.page_end} (${u.page_ids.length}p)</td><td>${u.standards.join(', ')||'-'}</td><td>${u.review_page_ids.length}</td></tr>`).join('')}
       </table></div>`;
   } else if (id === 'blueprint') {
-    const t = await load('./api/templates.json');
-    el.innerHTML = `<h2>04. Page Blueprint Templates (${t.templates.length})</h2>` +
-      t.templates.map(x => `<div class="card"><h3><span class="badge">${x.template_id}</span> ${x.template_name}</h3><p style="font-size:13px;color:var(--muted)">Examples: ${x.example_page_ids.join(', ')}</p><pre>${JSON.stringify(x.layout_regions_pt, null, 2)}</pre></div>`).join('');
+    const t = await loadJson('./api/templates.json');
+    el.innerHTML = `<h2>06. All 13 Page Templates (100% 270-Page Coverage)</h2>
+      <div class="card"><p>Core 7 Blueprint Specs in <code>page_templates.json</code> + Extended 6 Front-Matter/Special Renderers in <code>extended_templates.py</code> = <b>13/13 Complete Coverage</b>.</p>
+      <a class="btn" href="./downloads/LF_G1_all_13_templates_showcase.pdf" target="_blank">Open All-13-Templates Showcase PDF ↗</a></div>` +
+      t.templates.map(x => `<div class="card"><h3><span class="badge">${x.template_id}</span> ${x.template_name}</h3><pre>${JSON.stringify(x.layout_regions_pt, null, 2)}</pre></div>`).join('');
   } else if (id === 'design') {
-    const d = await load('./api/design.json');
-    el.innerHTML = `<h2>05. Design System (${d.design_system_id})</h2><pre>${JSON.stringify(d, null, 2)}</pre>`;
+    const d = await loadJson('./api/design.json');
+    el.innerHTML = `<h2>07. Design System (${d.design_system_id})</h2><pre>${JSON.stringify(d, null, 2)}</pre>`;
   } else if (id === 'components') {
-    const c = await load('./api/components.json');
-    el.innerHTML = `<h2>06. Component Library (${c.components.length})</h2>
+    const c = await loadJson('./api/components.json');
+    el.innerHTML = `<h2>08. Component Library (${c.components.length})</h2>
       <div class="card"><table><tr><th>Component Type</th><th>Category</th><th>Render Method</th><th>Required Fields</th></tr>
       ${c.components.map(x => `<tr><td><code>${x.component_type}</code></td><td>${x.category}</td><td>${x.render_method}</td><td>${x.required_fields.join(', ')}</td></tr>`).join('')}
       </table></div>`;
   } else if (id === 'learning') {
-    const s = await load('./api/standards.json');
-    el.innerHTML = `<h2>07. Learning Structure & CCLS Standards (${s.standards.total_standards})</h2>
-      <div class="grid">
-        <div class="card"><div class="k">Skill Pages</div><div class="v">${s.learning_structure.total_skill_pages}</div></div>
-        <div class="card"><div class="k">Review Pages</div><div class="v">${s.learning_structure.total_review_pages}</div></div>
-        <div class="card"><div class="k">CCLS Codes</div><div class="v">${s.standards.total_standards}</div></div>
-      </div>
+    const s = await loadJson('./api/standards.json');
+    el.innerHTML = `<h2>09. Learning Structure &amp; CCLS Standards (${s.standards.total_standards})</h2>
       <div class="card"><table><tr><th>CCLS</th><th>Units</th><th>Pages</th><th>Reviews</th></tr>
       ${s.standards.standards.map(st => `<tr><td><span class="badge">${st.standard_code}</span></td><td>${st.units.join(', ')}</td><td>${st.related_page_ids.length}</td><td>${st.review_page_ids.length}</td></tr>`).join('')}
       </table></div>`;
-  } else if (id === 'jsonref') {
-    const demo = await load('./api/demo-index.json');
-    el.innerHTML = `<h2>08. Static JSON API & Generated Page Blueprint Inspector</h2>
-      <div class="card">
-        <p>Select a generated Mode A page JSON:</p>
-        <select id="demoSel" onchange="loadDemoPage()">
-          ${demo.demo_pages.map(f => `<option value="${f}">${f}</option>`).join('')}
-        </select>
-      </div>
-      <pre id="demoJson">Loading...</pre>`;
-    window.loadDemoPage = async () => {
-      const f = document.getElementById('demoSel').value;
-      const d = await load('./api/pages-demo/' + f);
-      document.getElementById('demoJson').textContent = JSON.stringify(d, null, 2);
-    };
-    window.loadDemoPage();
-  } else if (id === 'contentgen') {
-    const rules = await load('./api/content-rules.json');
-    el.innerHTML = `<h2>09. Content Generation Rules & Generated Books</h2>
-      <div class="card" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
-        <a class="btn" href="./downloads/LF_G1_new_theme_edition_matched.pdf" target="_blank">Open Ocean &amp; Space Explorers PDF (7p + 2×2 Answer Key)</a>
-        <a class="btn" href="./downloads/LF_G1_independent_repro_test.pdf" target="_blank">Open Phase 9 Blind Reproduction PDF (p.81)</a>
-      </div>
-      <div class="card"><h3>Slot &amp; Difficulty Rules</h3><pre>${JSON.stringify(rules, null, 2)}</pre></div>`;
   } else if (id === 'preview') {
-    el.innerHTML = `<h2>10. Live Preview — Generated Edition-Matched Pages &amp; 2×2 Answer Key</h2>
+    el.innerHTML = `<h2>10. Live Preview — All-13-Template Showcase &amp; Generated Pages</h2>
       <div class="preview-grid">
-        <div class="card"><h3>Page 16 — Nouns 1 (Ocean &amp; Space)</h3><img class="preview-img" src="./previews/new_theme_p16.png" /></div>
-        <div class="card"><h3>Page 38 — Nouns Review 4 (CCLS 1.1b)</h3><img class="preview-img" src="./previews/new_theme_p38.png" /></div>
-        <div class="card"><h3>Page 92 — Verbs 17 (Fill-Blank Cue)</h3><img class="preview-img" src="./previews/new_theme_p92.png" /></div>
-        <div class="card"><h3>Page 215 — Auto-Generated 2×2 Answer Key</h3><img class="preview-img" src="./previews/new_theme_ak_215.png" /></div>
-        <div class="card"><h3>Page 81 — Phase 9 Independent AI Test</h3><img class="preview-img" src="./previews/phase9_p81.png" /></div>
+        <div class="card"><h3>COVER_V1 (RGB Cover)</h3><img class="preview-img" src="./previews/showcase_cover.png" /></div>
+        <div class="card"><h3>SKILL_HANDWRITING_V1 (4×7 Grid)</h3><img class="preview-img" src="./previews/showcase_handwriting.png" /></div>
+        <div class="card"><h3>SKILL_EXTRA_PATTERNS_V1 (Calendar/Match/Sort)</h3><img class="preview-img" src="./previews/showcase_extra_patterns.png" /></div>
+        <div class="card"><h3>DLR_HALF_PAGE_2UP_V1 (Appendix)</h3><img class="preview-img" src="./previews/showcase_dlr.png" /></div>
+        <div class="card"><h3>SKILL_PICTURE_CHOICE_2X2_V1</h3><img class="preview-img" src="./previews/new_theme_p16.png" /></div>
+        <div class="card"><h3>REVIEW_MULTI_SECTION_V1</h3><img class="preview-img" src="./previews/new_theme_p38.png" /></div>
+        <div class="card"><h3>SKILL_FILL_BLANK_BASEWORD_V1</h3><img class="preview-img" src="./previews/new_theme_p92.png" /></div>
+        <div class="card"><h3>ANSWER_KEY_2X2_V1 (Auto-Built)</h3><img class="preview-img" src="./previews/new_theme_ak_215.png" /></div>
+        <div class="card"><h3>Phase 9 Blind Test (p.81 Odd)</h3><img class="preview-img" src="./previews/phase9_p81.png" /></div>
       </div>`;
   } else if (id === 'validation') {
-    const val = await load('./api/validation.json');
-    el.innerHTML = `<h2>11. Validation Dashboard (PHASE 2, 4, 6, 8, 9)</h2><pre>${JSON.stringify(val, null, 2)}</pre>`;
+    const val = await loadJson('./api/validation.json');
+    el.innerHTML = `<h2>11. Validation Dashboard (PHASE 0–9)</h2><pre>${JSON.stringify(val, null, 2)}</pre>`;
   } else if (id === 'export') {
-    el.innerHTML = `<h2>12. Export &amp; AI Reference Downloads</h2>
+    el.innerHTML = `<h2>12. Export &amp; Executable Meta-Kit Downloads</h2>
       <div class="card" style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" href="./api/export-reference-package.json" target="_blank">AI Reference Package (JSON)</a>
-        <a class="btn" href="./AI_MASTER_REFERENCE.md" target="_blank">AI_MASTER_REFERENCE.md</a>
-        <a class="btn" href="./downloads/LF_G1_new_theme_edition_matched.pdf" target="_blank">New-Theme PDF + 2×2 Answer Key</a>
-        <a class="btn" href="./downloads/LF_G1_independent_repro_test.pdf" target="_blank">Phase 9 Independent Repro PDF</a>
+        <a class="btn" href="./api/export-reference-package.json" target="_blank">Full AI Reference Package (JSON)</a>
+        <a class="btn" href="./api/page-template-map-204.json" target="_blank">204p Template Map (JSON)</a>
+        <a class="btn" href="./api/illustration-slot-inventory.json" target="_blank">191 Illustration Slots / 48 Sheets (JSON)</a>
+        <a class="btn" href="./downloads/LF_G1_all_13_templates_showcase.pdf" target="_blank">All-13-Templates Showcase PDF</a>
+        <a class="btn btn-sec" href="./downloads/LF_G1_new_theme_edition_matched.pdf" target="_blank">Ocean &amp; Space Demo PDF</a>
+        <a class="btn btn-sec" href="./downloads/LF_G1_independent_repro_test.pdf" target="_blank">Phase 9 Blind Test PDF</a>
+        <a class="btn btn-sec" href="./toolkit/aside_flow_6tab.mjs" target="_blank">aside_flow_6tab.mjs</a>
+        <a class="btn btn-sec" href="./toolkit/split_and_clean_2x2.py" target="_blank">split_and_clean_2x2.py</a>
+        <a class="btn btn-sec" href="./AI_MASTER_REFERENCE.md" target="_blank">AI_MASTER_REFERENCE.md</a>
       </div>`;
   }
 }

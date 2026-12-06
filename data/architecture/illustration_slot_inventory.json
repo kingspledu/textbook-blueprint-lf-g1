@@ -1,0 +1,2524 @@
+{
+  "book_id": "LF_G1",
+  "data_version": "2.0.0",
+  "style_lock": "Original Grade 1 Educational Workbook Black-and-White / Grayscale Line-Art (Cover p.1 RGB Only)",
+  "total_illustration_slots": 191,
+  "total_2x2_sheets": 48,
+  "sheets": [
+    {
+      "sheet_id": "SHEET_001",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_011_01",
+        "ILLUS_012_01",
+        "ILLUS_013_01",
+        "ILLUS_014_01"
+      ],
+      "pages": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "sheet_id": "SHEET_002",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_015_01",
+        "ILLUS_016_01",
+        "ILLUS_016_02",
+        "ILLUS_016_03"
+      ],
+      "pages": [
+        15,
+        16
+      ]
+    },
+    {
+      "sheet_id": "SHEET_003",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_016_04",
+        "ILLUS_017_01",
+        "ILLUS_017_02",
+        "ILLUS_018_01"
+      ],
+      "pages": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "sheet_id": "SHEET_004",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_019_01",
+        "ILLUS_020_01",
+        "ILLUS_021_01",
+        "ILLUS_023_01"
+      ],
+      "pages": [
+        19,
+        20,
+        21,
+        23
+      ]
+    },
+    {
+      "sheet_id": "SHEET_005",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_024_01",
+        "ILLUS_025_01",
+        "ILLUS_026_01",
+        "ILLUS_026_02"
+      ],
+      "pages": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "sheet_id": "SHEET_006",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_026_03",
+        "ILLUS_026_04",
+        "ILLUS_027_01",
+        "ILLUS_027_02"
+      ],
+      "pages": [
+        26,
+        27
+      ]
+    },
+    {
+      "sheet_id": "SHEET_007",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_029_01",
+        "ILLUS_030_01",
+        "ILLUS_031_01",
+        "ILLUS_033_01"
+      ],
+      "pages": [
+        29,
+        30,
+        31,
+        33
+      ]
+    },
+    {
+      "sheet_id": "SHEET_008",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_034_01",
+        "ILLUS_035_01",
+        "ILLUS_036_01",
+        "ILLUS_037_01"
+      ],
+      "pages": [
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "sheet_id": "SHEET_009",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_039_01",
+        "ILLUS_040_01",
+        "ILLUS_041_01",
+        "ILLUS_042_01"
+      ],
+      "pages": [
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "sheet_id": "SHEET_010",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_043_01",
+        "ILLUS_044_01",
+        "ILLUS_045_01",
+        "ILLUS_046_01"
+      ],
+      "pages": [
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "sheet_id": "SHEET_011",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_047_01",
+        "ILLUS_048_01",
+        "ILLUS_049_01",
+        "ILLUS_050_01"
+      ],
+      "pages": [
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "sheet_id": "SHEET_012",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_053_01",
+        "ILLUS_056_01",
+        "ILLUS_057_01",
+        "ILLUS_058_01"
+      ],
+      "pages": [
+        53,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "sheet_id": "SHEET_013",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_059_01",
+        "ILLUS_060_01",
+        "ILLUS_061_01",
+        "ILLUS_062_01"
+      ],
+      "pages": [
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "sheet_id": "SHEET_014",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_063_01",
+        "ILLUS_064_01",
+        "ILLUS_065_01",
+        "ILLUS_066_01"
+      ],
+      "pages": [
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "sheet_id": "SHEET_015",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_067_01",
+        "ILLUS_069_01",
+        "ILLUS_070_01",
+        "ILLUS_072_01"
+      ],
+      "pages": [
+        67,
+        69,
+        70,
+        72
+      ]
+    },
+    {
+      "sheet_id": "SHEET_016",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_073_01",
+        "ILLUS_075_01",
+        "ILLUS_075_02",
+        "ILLUS_075_03"
+      ],
+      "pages": [
+        73,
+        75
+      ]
+    },
+    {
+      "sheet_id": "SHEET_017",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_075_04",
+        "ILLUS_076_01",
+        "ILLUS_077_01",
+        "ILLUS_078_01"
+      ],
+      "pages": [
+        75,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "sheet_id": "SHEET_018",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_079_01",
+        "ILLUS_080_01",
+        "ILLUS_081_01",
+        "ILLUS_082_01"
+      ],
+      "pages": [
+        79,
+        80,
+        81,
+        82
+      ]
+    },
+    {
+      "sheet_id": "SHEET_019",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_083_01",
+        "ILLUS_084_01",
+        "ILLUS_085_01",
+        "ILLUS_087_01"
+      ],
+      "pages": [
+        83,
+        84,
+        85,
+        87
+      ]
+    },
+    {
+      "sheet_id": "SHEET_020",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_088_01",
+        "ILLUS_089_01",
+        "ILLUS_090_01",
+        "ILLUS_091_01"
+      ],
+      "pages": [
+        88,
+        89,
+        90,
+        91
+      ]
+    },
+    {
+      "sheet_id": "SHEET_021",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_092_01",
+        "ILLUS_093_01",
+        "ILLUS_094_01",
+        "ILLUS_095_01"
+      ],
+      "pages": [
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "sheet_id": "SHEET_022",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_096_01",
+        "ILLUS_097_01",
+        "ILLUS_097_02",
+        "ILLUS_097_03"
+      ],
+      "pages": [
+        96,
+        97
+      ]
+    },
+    {
+      "sheet_id": "SHEET_023",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_097_04",
+        "ILLUS_098_01",
+        "ILLUS_099_01",
+        "ILLUS_099_02"
+      ],
+      "pages": [
+        97,
+        98,
+        99
+      ]
+    },
+    {
+      "sheet_id": "SHEET_024",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_099_03",
+        "ILLUS_101_01",
+        "ILLUS_102_01",
+        "ILLUS_104_01"
+      ],
+      "pages": [
+        99,
+        101,
+        102,
+        104
+      ]
+    },
+    {
+      "sheet_id": "SHEET_025",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_105_01",
+        "ILLUS_106_01",
+        "ILLUS_107_01",
+        "ILLUS_108_01"
+      ],
+      "pages": [
+        105,
+        106,
+        107,
+        108
+      ]
+    },
+    {
+      "sheet_id": "SHEET_026",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_109_01",
+        "ILLUS_110_01",
+        "ILLUS_115_01",
+        "ILLUS_117_01"
+      ],
+      "pages": [
+        109,
+        110,
+        115,
+        117
+      ]
+    },
+    {
+      "sheet_id": "SHEET_027",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_119_01",
+        "ILLUS_120_01",
+        "ILLUS_122_01",
+        "ILLUS_125_01"
+      ],
+      "pages": [
+        119,
+        120,
+        122,
+        125
+      ]
+    },
+    {
+      "sheet_id": "SHEET_028",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_128_01",
+        "ILLUS_129_01",
+        "ILLUS_130_01",
+        "ILLUS_131_01"
+      ],
+      "pages": [
+        128,
+        129,
+        130,
+        131
+      ]
+    },
+    {
+      "sheet_id": "SHEET_029",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_132_01",
+        "ILLUS_133_01",
+        "ILLUS_134_01",
+        "ILLUS_138_01"
+      ],
+      "pages": [
+        132,
+        133,
+        134,
+        138
+      ]
+    },
+    {
+      "sheet_id": "SHEET_030",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_140_01",
+        "ILLUS_142_01",
+        "ILLUS_143_01",
+        "ILLUS_145_01"
+      ],
+      "pages": [
+        140,
+        142,
+        143,
+        145
+      ]
+    },
+    {
+      "sheet_id": "SHEET_031",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_149_01",
+        "ILLUS_151_01",
+        "ILLUS_153_01",
+        "ILLUS_153_02"
+      ],
+      "pages": [
+        149,
+        151,
+        153
+      ]
+    },
+    {
+      "sheet_id": "SHEET_032",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_153_03",
+        "ILLUS_154_01",
+        "ILLUS_155_01",
+        "ILLUS_156_01"
+      ],
+      "pages": [
+        153,
+        154,
+        155,
+        156
+      ]
+    },
+    {
+      "sheet_id": "SHEET_033",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_158_01",
+        "ILLUS_159_01",
+        "ILLUS_160_01",
+        "ILLUS_161_01"
+      ],
+      "pages": [
+        158,
+        159,
+        160,
+        161
+      ]
+    },
+    {
+      "sheet_id": "SHEET_034",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_163_01",
+        "ILLUS_164_01",
+        "ILLUS_165_01",
+        "ILLUS_166_01"
+      ],
+      "pages": [
+        163,
+        164,
+        165,
+        166
+      ]
+    },
+    {
+      "sheet_id": "SHEET_035",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_167_01",
+        "ILLUS_168_01",
+        "ILLUS_169_01",
+        "ILLUS_170_01"
+      ],
+      "pages": [
+        167,
+        168,
+        169,
+        170
+      ]
+    },
+    {
+      "sheet_id": "SHEET_036",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_170_02",
+        "ILLUS_170_03",
+        "ILLUS_170_04",
+        "ILLUS_171_01"
+      ],
+      "pages": [
+        170,
+        171
+      ]
+    },
+    {
+      "sheet_id": "SHEET_037",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_172_01",
+        "ILLUS_173_01",
+        "ILLUS_174_01",
+        "ILLUS_175_01"
+      ],
+      "pages": [
+        172,
+        173,
+        174,
+        175
+      ]
+    },
+    {
+      "sheet_id": "SHEET_038",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_176_01",
+        "ILLUS_177_01",
+        "ILLUS_178_01",
+        "ILLUS_179_01"
+      ],
+      "pages": [
+        176,
+        177,
+        178,
+        179
+      ]
+    },
+    {
+      "sheet_id": "SHEET_039",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_180_01",
+        "ILLUS_180_02",
+        "ILLUS_181_01",
+        "ILLUS_182_01"
+      ],
+      "pages": [
+        180,
+        181,
+        182
+      ]
+    },
+    {
+      "sheet_id": "SHEET_040",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_182_02",
+        "ILLUS_182_03",
+        "ILLUS_182_04",
+        "ILLUS_183_01"
+      ],
+      "pages": [
+        182,
+        183
+      ]
+    },
+    {
+      "sheet_id": "SHEET_041",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_184_01",
+        "ILLUS_185_01",
+        "ILLUS_186_01",
+        "ILLUS_187_01"
+      ],
+      "pages": [
+        184,
+        185,
+        186,
+        187
+      ]
+    },
+    {
+      "sheet_id": "SHEET_042",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_189_01",
+        "ILLUS_190_01",
+        "ILLUS_192_01",
+        "ILLUS_193_01"
+      ],
+      "pages": [
+        189,
+        190,
+        192,
+        193
+      ]
+    },
+    {
+      "sheet_id": "SHEET_043",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_194_01",
+        "ILLUS_195_01",
+        "ILLUS_196_01",
+        "ILLUS_198_01"
+      ],
+      "pages": [
+        194,
+        195,
+        196,
+        198
+      ]
+    },
+    {
+      "sheet_id": "SHEET_044",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_199_01",
+        "ILLUS_201_01",
+        "ILLUS_203_01",
+        "ILLUS_204_01"
+      ],
+      "pages": [
+        199,
+        201,
+        203,
+        204
+      ]
+    },
+    {
+      "sheet_id": "SHEET_045",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_204_02",
+        "ILLUS_205_01",
+        "ILLUS_206_01",
+        "ILLUS_207_01"
+      ],
+      "pages": [
+        204,
+        205,
+        206,
+        207
+      ]
+    },
+    {
+      "sheet_id": "SHEET_046",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_207_02",
+        "ILLUS_208_01",
+        "ILLUS_208_02",
+        "ILLUS_208_03"
+      ],
+      "pages": [
+        207,
+        208
+      ]
+    },
+    {
+      "sheet_id": "SHEET_047",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 4,
+      "panels": [
+        "ILLUS_208_04",
+        "ILLUS_209_01",
+        "ILLUS_211_01",
+        "ILLUS_211_02"
+      ],
+      "pages": [
+        208,
+        209,
+        211
+      ]
+    },
+    {
+      "sheet_id": "SHEET_048",
+      "canvas": "16:9 (1376x768) — Left 86% 2x2 Grid + Right 14% #FFFFFF Watermark Margin",
+      "panel_count": 3,
+      "panels": [
+        "ILLUS_211_03",
+        "ILLUS_212_01",
+        "ILLUS_213_01"
+      ],
+      "pages": [
+        211,
+        212,
+        213
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "ILLUS_011_01",
+      "page_id": "LF_G1_PDF_011",
+      "physical_pdf_page": 11,
+      "unit_id": "HANDWRITING",
+      "skill_title": "Print All Upper- and Lowercase Letters, Traditional Manuscript",
+      "template_id": "SKILL_HANDWRITING_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_012_01",
+      "page_id": "LF_G1_PDF_012",
+      "physical_pdf_page": 12,
+      "unit_id": "HANDWRITING",
+      "skill_title": "Print All Upper- and Lowercase Letters, Traditional Manuscript",
+      "template_id": "SKILL_HANDWRITING_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_013_01",
+      "page_id": "LF_G1_PDF_013",
+      "physical_pdf_page": 13,
+      "unit_id": "HANDWRITING",
+      "skill_title": "Print All Upper- and Lowercase Letters, Modern Manuscript",
+      "template_id": "SKILL_HANDWRITING_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_014_01",
+      "page_id": "LF_G1_PDF_014",
+      "physical_pdf_page": 14,
+      "unit_id": "HANDWRITING",
+      "skill_title": "Print All Upper- and Lowercase Letters, Modern Manuscript",
+      "template_id": "SKILL_HANDWRITING_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_015_01",
+      "page_id": "LF_G1_PDF_015",
+      "physical_pdf_page": 15,
+      "unit_id": "HANDWRITING",
+      "skill_title": "Print All Upper- and Lowercase Letters, Traditional or Modern Manuscript",
+      "template_id": "SKILL_HANDWRITING_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_016_01",
+      "page_id": "LF_G1_PDF_016",
+      "physical_pdf_page": 16,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Nouns",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_016_02",
+      "page_id": "LF_G1_PDF_016",
+      "physical_pdf_page": 16,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Nouns",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_016_03",
+      "page_id": "LF_G1_PDF_016",
+      "physical_pdf_page": 16,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Nouns",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_016_04",
+      "page_id": "LF_G1_PDF_016",
+      "physical_pdf_page": 16,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Nouns",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_017_01",
+      "page_id": "LF_G1_PDF_017",
+      "physical_pdf_page": 17,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Nouns",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_017_02",
+      "page_id": "LF_G1_PDF_017",
+      "physical_pdf_page": 17,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Nouns",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_018_01",
+      "page_id": "LF_G1_PDF_018",
+      "physical_pdf_page": 18,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Common Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_019_01",
+      "page_id": "LF_G1_PDF_019",
+      "physical_pdf_page": 19,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Common Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_020_01",
+      "page_id": "LF_G1_PDF_020",
+      "physical_pdf_page": 20,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Common Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_021_01",
+      "page_id": "LF_G1_PDF_021",
+      "physical_pdf_page": 21,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Common Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_023_01",
+      "page_id": "LF_G1_PDF_023",
+      "physical_pdf_page": 23,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Singular and Plural Nouns",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_024_01",
+      "page_id": "LF_G1_PDF_024",
+      "physical_pdf_page": 24,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Singular and Plural Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_025_01",
+      "page_id": "LF_G1_PDF_025",
+      "physical_pdf_page": 25,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Singular and Plural Nouns with Matching Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_026_01",
+      "page_id": "LF_G1_PDF_026",
+      "physical_pdf_page": 26,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Singular and Plural Nouns with Matching Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_026_02",
+      "page_id": "LF_G1_PDF_026",
+      "physical_pdf_page": 26,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Singular and Plural Nouns with Matching Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_026_03",
+      "page_id": "LF_G1_PDF_026",
+      "physical_pdf_page": 26,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Singular and Plural Nouns with Matching Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_026_04",
+      "page_id": "LF_G1_PDF_026",
+      "physical_pdf_page": 26,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Singular and Plural Nouns with Matching Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_027_01",
+      "page_id": "LF_G1_PDF_027",
+      "physical_pdf_page": 27,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Singular and Plural Nouns with Matching Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_027_02",
+      "page_id": "LF_G1_PDF_027",
+      "physical_pdf_page": 27,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Singular and Plural Nouns with Matching Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_029_01",
+      "page_id": "LF_G1_PDF_029",
+      "physical_pdf_page": 29,
+      "unit_id": "NOUNS",
+      "skill_title": "Identify Irregular Plural Nouns",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_030_01",
+      "page_id": "LF_G1_PDF_030",
+      "physical_pdf_page": 30,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Irregular Plural Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_031_01",
+      "page_id": "LF_G1_PDF_031",
+      "physical_pdf_page": 31,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Possessive Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_033_01",
+      "page_id": "LF_G1_PDF_033",
+      "physical_pdf_page": 33,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Possessive Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_034_01",
+      "page_id": "LF_G1_PDF_034",
+      "physical_pdf_page": 34,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Possessive Nouns",
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_035_01",
+      "page_id": "LF_G1_PDF_035",
+      "physical_pdf_page": 35,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Proper Nouns",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_036_01",
+      "page_id": "LF_G1_PDF_036",
+      "physical_pdf_page": 36,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Proper Nouns",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_037_01",
+      "page_id": "LF_G1_PDF_037",
+      "physical_pdf_page": 37,
+      "unit_id": "NOUNS",
+      "skill_title": "Use Proper Nouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_039_01",
+      "page_id": "LF_G1_PDF_039",
+      "physical_pdf_page": 39,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Identify Adjectives",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_040_01",
+      "page_id": "LF_G1_PDF_040",
+      "physical_pdf_page": 40,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Identify Adjectives",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_041_01",
+      "page_id": "LF_G1_PDF_041",
+      "physical_pdf_page": 41,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Descriptive Adjectives (sight)",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_042_01",
+      "page_id": "LF_G1_PDF_042",
+      "physical_pdf_page": 42,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Identify Descriptive Adjectives (number and sight)",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_043_01",
+      "page_id": "LF_G1_PDF_043",
+      "physical_pdf_page": 43,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Identify Descriptive Adjectives (sound and touch)",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_044_01",
+      "page_id": "LF_G1_PDF_044",
+      "physical_pdf_page": 44,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Identify Descriptive Adjectives (taste and smell)",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_045_01",
+      "page_id": "LF_G1_PDF_045",
+      "physical_pdf_page": 45,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Identify Adjective Placement",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_046_01",
+      "page_id": "LF_G1_PDF_046",
+      "physical_pdf_page": 46,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Place Adjectives",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_047_01",
+      "page_id": "LF_G1_PDF_047",
+      "physical_pdf_page": 47,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Frequently Occurring Adjectives",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_048_01",
+      "page_id": "LF_G1_PDF_048",
+      "physical_pdf_page": 48,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Frequently Occurring Adjectives",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_049_01",
+      "page_id": "LF_G1_PDF_049",
+      "physical_pdf_page": 49,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Frequently Occurring Adjectives",
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_050_01",
+      "page_id": "LF_G1_PDF_050",
+      "physical_pdf_page": 50,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Determiners (demonstratives)",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_053_01",
+      "page_id": "LF_G1_PDF_053",
+      "physical_pdf_page": 53,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Determiners (articles)",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_056_01",
+      "page_id": "LF_G1_PDF_056",
+      "physical_pdf_page": 56,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Comparative Adjectives",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_057_01",
+      "page_id": "LF_G1_PDF_057",
+      "physical_pdf_page": 57,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Superlative Adjectives",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_058_01",
+      "page_id": "LF_G1_PDF_058",
+      "physical_pdf_page": 58,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Comparative and Superlative Adjectives",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_059_01",
+      "page_id": "LF_G1_PDF_059",
+      "physical_pdf_page": 59,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Good, Better, and Best",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_060_01",
+      "page_id": "LF_G1_PDF_060",
+      "physical_pdf_page": 60,
+      "unit_id": "ADJECTIVES",
+      "skill_title": "Use Bad, Worse, and Worst",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_061_01",
+      "page_id": "LF_G1_PDF_061",
+      "physical_pdf_page": 61,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Singular Pronouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_062_01",
+      "page_id": "LF_G1_PDF_062",
+      "physical_pdf_page": 62,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Singular Pronouns",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_063_01",
+      "page_id": "LF_G1_PDF_063",
+      "physical_pdf_page": 63,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Plural Pronouns",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_064_01",
+      "page_id": "LF_G1_PDF_064",
+      "physical_pdf_page": 64,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Plural Pronouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_065_01",
+      "page_id": "LF_G1_PDF_065",
+      "physical_pdf_page": 65,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Singular and Plural You",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_066_01",
+      "page_id": "LF_G1_PDF_066",
+      "physical_pdf_page": 66,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Personal Pronouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_067_01",
+      "page_id": "LF_G1_PDF_067",
+      "physical_pdf_page": 67,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Personal Pronouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_069_01",
+      "page_id": "LF_G1_PDF_069",
+      "physical_pdf_page": 69,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Possessive Pronouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_070_01",
+      "page_id": "LF_G1_PDF_070",
+      "physical_pdf_page": 70,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Possessive Pronouns",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_072_01",
+      "page_id": "LF_G1_PDF_072",
+      "physical_pdf_page": 72,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Indefinite Pronouns",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_073_01",
+      "page_id": "LF_G1_PDF_073",
+      "physical_pdf_page": 73,
+      "unit_id": "PRONOUNS",
+      "skill_title": "Use Indefinite Pronouns",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_075_01",
+      "page_id": "LF_G1_PDF_075",
+      "physical_pdf_page": 75,
+      "unit_id": "VERBS",
+      "skill_title": "Identify Verbs",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_075_02",
+      "page_id": "LF_G1_PDF_075",
+      "physical_pdf_page": 75,
+      "unit_id": "VERBS",
+      "skill_title": "Identify Verbs",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_075_03",
+      "page_id": "LF_G1_PDF_075",
+      "physical_pdf_page": 75,
+      "unit_id": "VERBS",
+      "skill_title": "Identify Verbs",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_075_04",
+      "page_id": "LF_G1_PDF_075",
+      "physical_pdf_page": 75,
+      "unit_id": "VERBS",
+      "skill_title": "Identify Verbs",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_076_01",
+      "page_id": "LF_G1_PDF_076",
+      "physical_pdf_page": 76,
+      "unit_id": "VERBS",
+      "skill_title": "Identify Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_077_01",
+      "page_id": "LF_G1_PDF_077",
+      "physical_pdf_page": 77,
+      "unit_id": "VERBS",
+      "skill_title": "Identify Singular and Plural Verbs",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_078_01",
+      "page_id": "LF_G1_PDF_078",
+      "physical_pdf_page": 78,
+      "unit_id": "VERBS",
+      "skill_title": "Use Singular and Plural Verbs",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_079_01",
+      "page_id": "LF_G1_PDF_079",
+      "physical_pdf_page": 79,
+      "unit_id": "VERBS",
+      "skill_title": "Use Present Tense Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_080_01",
+      "page_id": "LF_G1_PDF_080",
+      "physical_pdf_page": 80,
+      "unit_id": "VERBS",
+      "skill_title": "Use Present Tense Verbs",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_081_01",
+      "page_id": "LF_G1_PDF_081",
+      "physical_pdf_page": 81,
+      "unit_id": "VERBS",
+      "skill_title": "Use Past Tense Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_082_01",
+      "page_id": "LF_G1_PDF_082",
+      "physical_pdf_page": 82,
+      "unit_id": "VERBS",
+      "skill_title": "Use Past Tense Verbs",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_083_01",
+      "page_id": "LF_G1_PDF_083",
+      "physical_pdf_page": 83,
+      "unit_id": "VERBS",
+      "skill_title": "Use Future Tense Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_084_01",
+      "page_id": "LF_G1_PDF_084",
+      "physical_pdf_page": 84,
+      "unit_id": "VERBS",
+      "skill_title": "Use Future Tense Verbs",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_085_01",
+      "page_id": "LF_G1_PDF_085",
+      "physical_pdf_page": 85,
+      "unit_id": "VERBS",
+      "skill_title": "Use Present, Past, and Future Tense Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_087_01",
+      "page_id": "LF_G1_PDF_087",
+      "physical_pdf_page": 87,
+      "unit_id": "VERBS",
+      "skill_title": "Use Irregular Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_088_01",
+      "page_id": "LF_G1_PDF_088",
+      "physical_pdf_page": 88,
+      "unit_id": "VERBS",
+      "skill_title": "Use Irregular Verbs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_089_01",
+      "page_id": "LF_G1_PDF_089",
+      "physical_pdf_page": 89,
+      "unit_id": "VERBS",
+      "skill_title": "Use Is and Are",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_090_01",
+      "page_id": "LF_G1_PDF_090",
+      "physical_pdf_page": 90,
+      "unit_id": "VERBS",
+      "skill_title": "Use Is, Are, Was, and Were",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_091_01",
+      "page_id": "LF_G1_PDF_091",
+      "physical_pdf_page": 91,
+      "unit_id": "VERBS",
+      "skill_title": "Identify Noun-Verb Agreement",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_092_01",
+      "page_id": "LF_G1_PDF_092",
+      "physical_pdf_page": 92,
+      "unit_id": "VERBS",
+      "skill_title": "Use Noun-Verb Agreement",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_093_01",
+      "page_id": "LF_G1_PDF_093",
+      "physical_pdf_page": 93,
+      "unit_id": "ADVERBS",
+      "skill_title": "Identify Adverbs That Tell How",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_094_01",
+      "page_id": "LF_G1_PDF_094",
+      "physical_pdf_page": 94,
+      "unit_id": "ADVERBS",
+      "skill_title": "Identify Adverbs That Tell When",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_095_01",
+      "page_id": "LF_G1_PDF_095",
+      "physical_pdf_page": 95,
+      "unit_id": "ADVERBS",
+      "skill_title": "Identify Adverbs That Tell Where",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_096_01",
+      "page_id": "LF_G1_PDF_096",
+      "physical_pdf_page": 96,
+      "unit_id": "ADVERBS",
+      "skill_title": "Form Adverbs with ly",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_097_01",
+      "page_id": "LF_G1_PDF_097",
+      "physical_pdf_page": 97,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Identify Prepositions",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_097_02",
+      "page_id": "LF_G1_PDF_097",
+      "physical_pdf_page": 97,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Identify Prepositions",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_097_03",
+      "page_id": "LF_G1_PDF_097",
+      "physical_pdf_page": 97,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Identify Prepositions",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_097_04",
+      "page_id": "LF_G1_PDF_097",
+      "physical_pdf_page": 97,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Identify Prepositions",
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_098_01",
+      "page_id": "LF_G1_PDF_098",
+      "physical_pdf_page": 98,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Use Frequently Occurring Prepositions",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_099_01",
+      "page_id": "LF_G1_PDF_099",
+      "physical_pdf_page": 99,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Use Frequently Occurring Prepositions",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_099_02",
+      "page_id": "LF_G1_PDF_099",
+      "physical_pdf_page": 99,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Use Frequently Occurring Prepositions",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_099_03",
+      "page_id": "LF_G1_PDF_099",
+      "physical_pdf_page": 99,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Use Frequently Occurring Prepositions",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_101_01",
+      "page_id": "LF_G1_PDF_101",
+      "physical_pdf_page": 101,
+      "unit_id": "PREPOSITIONS",
+      "skill_title": "Use Frequently Occurring Prepositions",
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_102_01",
+      "page_id": "LF_G1_PDF_102",
+      "physical_pdf_page": 102,
+      "unit_id": "SENTENCES",
+      "skill_title": "Identify Sentences",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_104_01",
+      "page_id": "LF_G1_PDF_104",
+      "physical_pdf_page": 104,
+      "unit_id": "SENTENCES",
+      "skill_title": "Form Complete Sentences",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_105_01",
+      "page_id": "LF_G1_PDF_105",
+      "physical_pdf_page": 105,
+      "unit_id": "SENTENCES",
+      "skill_title": "Form Complete Sentences",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_106_01",
+      "page_id": "LF_G1_PDF_106",
+      "physical_pdf_page": 106,
+      "unit_id": "SENTENCES",
+      "skill_title": "Form Complete Sentences",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_107_01",
+      "page_id": "LF_G1_PDF_107",
+      "physical_pdf_page": 107,
+      "unit_id": "SENTENCES",
+      "skill_title": "Identify Subjects",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_108_01",
+      "page_id": "LF_G1_PDF_108",
+      "physical_pdf_page": 108,
+      "unit_id": "SENTENCES",
+      "skill_title": "Identify Subjects",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_109_01",
+      "page_id": "LF_G1_PDF_109",
+      "physical_pdf_page": 109,
+      "unit_id": "SENTENCES",
+      "skill_title": "Identify Predicates",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_110_01",
+      "page_id": "LF_G1_PDF_110",
+      "physical_pdf_page": 110,
+      "unit_id": "SENTENCES",
+      "skill_title": "Use Predicates",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_115_01",
+      "page_id": "LF_G1_PDF_115",
+      "physical_pdf_page": 115,
+      "unit_id": "SENTENCES",
+      "skill_title": "Produce Interrogative Sentences",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_117_01",
+      "page_id": "LF_G1_PDF_117",
+      "physical_pdf_page": 117,
+      "unit_id": "SENTENCES",
+      "skill_title": "Produce Exclamatory Sentences",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_119_01",
+      "page_id": "LF_G1_PDF_119",
+      "physical_pdf_page": 119,
+      "unit_id": "SENTENCES",
+      "skill_title": "Produce Imperative Sentences",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_120_01",
+      "page_id": "LF_G1_PDF_120",
+      "physical_pdf_page": 120,
+      "unit_id": "SENTENCES",
+      "skill_title": "Produce Declarative, Interrogative, Imperative, and Exclamatory Sentences",
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_122_01",
+      "page_id": "LF_G1_PDF_122",
+      "physical_pdf_page": 122,
+      "unit_id": "SENTENCES",
+      "skill_title": "Use Frequently Occurring Conjunctions",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_125_01",
+      "page_id": "LF_G1_PDF_125",
+      "physical_pdf_page": 125,
+      "unit_id": "SENTENCES",
+      "skill_title": "Produce Compound Sentences",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_128_01",
+      "page_id": "LF_G1_PDF_128",
+      "physical_pdf_page": 128,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Use a Capital Letter at the Beginning of a Sentence",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_129_01",
+      "page_id": "LF_G1_PDF_129",
+      "physical_pdf_page": 129,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Use a Capital Letter at the Beginning of a Sentence",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_130_01",
+      "page_id": "LF_G1_PDF_130",
+      "physical_pdf_page": 130,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Capitalize the Days of the Week",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_131_01",
+      "page_id": "LF_G1_PDF_131",
+      "physical_pdf_page": 131,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Capitalize the Months of the Year",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_132_01",
+      "page_id": "LF_G1_PDF_132",
+      "physical_pdf_page": 132,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Capitalize the Names of Holidays",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_133_01",
+      "page_id": "LF_G1_PDF_133",
+      "physical_pdf_page": 133,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Capitalize the Names of Places",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_134_01",
+      "page_id": "LF_G1_PDF_134",
+      "physical_pdf_page": 134,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Capitalize the Names of Places",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_138_01",
+      "page_id": "LF_G1_PDF_138",
+      "physical_pdf_page": 138,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Capitalize Dates",
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_140_01",
+      "page_id": "LF_G1_PDF_140",
+      "physical_pdf_page": 140,
+      "unit_id": "CAPITALIZATION",
+      "skill_title": "Capitalize Names of People",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_142_01",
+      "page_id": "LF_G1_PDF_142",
+      "physical_pdf_page": 142,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use End Punctuation for Sentences",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_143_01",
+      "page_id": "LF_G1_PDF_143",
+      "physical_pdf_page": 143,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use End Punctuation for Sentences",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_145_01",
+      "page_id": "LF_G1_PDF_145",
+      "physical_pdf_page": 145,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Commas in Dates",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_149_01",
+      "page_id": "LF_G1_PDF_149",
+      "physical_pdf_page": 149,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Commas to Separate Single Words in a Series",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_151_01",
+      "page_id": "LF_G1_PDF_151",
+      "physical_pdf_page": 151,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Commas in the Greeting and Closing of a Letter",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_153_01",
+      "page_id": "LF_G1_PDF_153",
+      "physical_pdf_page": 153,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes in Contractions",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_153_02",
+      "page_id": "LF_G1_PDF_153",
+      "physical_pdf_page": 153,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes in Contractions",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_153_03",
+      "page_id": "LF_G1_PDF_153",
+      "physical_pdf_page": 153,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes in Contractions",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_154_01",
+      "page_id": "LF_G1_PDF_154",
+      "physical_pdf_page": 154,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes in Contractions",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_155_01",
+      "page_id": "LF_G1_PDF_155",
+      "physical_pdf_page": 155,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes in Contractions",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_156_01",
+      "page_id": "LF_G1_PDF_156",
+      "physical_pdf_page": 156,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes with Singular Possessives",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_158_01",
+      "page_id": "LF_G1_PDF_158",
+      "physical_pdf_page": 158,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes with Plural Possessives",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_159_01",
+      "page_id": "LF_G1_PDF_159",
+      "physical_pdf_page": 159,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Apostrophes with Plural Possessives",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_160_01",
+      "page_id": "LF_G1_PDF_160",
+      "physical_pdf_page": 160,
+      "unit_id": "PUNCTUATION",
+      "skill_title": "Use Colons in Time",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_161_01",
+      "page_id": "LF_G1_PDF_161",
+      "physical_pdf_page": 161,
+      "unit_id": "USAGE",
+      "skill_title": "Identify Double Negatives",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_163_01",
+      "page_id": "LF_G1_PDF_163",
+      "physical_pdf_page": 163,
+      "unit_id": "USAGE",
+      "skill_title": "Use Articles",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_164_01",
+      "page_id": "LF_G1_PDF_164",
+      "physical_pdf_page": 164,
+      "unit_id": "USAGE",
+      "skill_title": "Use Commonly Confused Words",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_165_01",
+      "page_id": "LF_G1_PDF_165",
+      "physical_pdf_page": 165,
+      "unit_id": "USAGE",
+      "skill_title": "Use Commonly Confused Words",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_166_01",
+      "page_id": "LF_G1_PDF_166",
+      "physical_pdf_page": 166,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Form Compound Words",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_167_01",
+      "page_id": "LF_G1_PDF_167",
+      "physical_pdf_page": 167,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Compound Words",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_168_01",
+      "page_id": "LF_G1_PDF_168",
+      "physical_pdf_page": 168,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Form Compound Words",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_169_01",
+      "page_id": "LF_G1_PDF_169",
+      "physical_pdf_page": 169,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Choose Homophones",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_170_01",
+      "page_id": "LF_G1_PDF_170",
+      "physical_pdf_page": 170,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Choose Homophones",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_170_02",
+      "page_id": "LF_G1_PDF_170",
+      "physical_pdf_page": 170,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Choose Homophones",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_170_03",
+      "page_id": "LF_G1_PDF_170",
+      "physical_pdf_page": 170,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Choose Homophones",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_170_04",
+      "page_id": "LF_G1_PDF_170",
+      "physical_pdf_page": 170,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Choose Homophones",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_171_01",
+      "page_id": "LF_G1_PDF_171",
+      "physical_pdf_page": 171,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Synonyms",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_172_01",
+      "page_id": "LF_G1_PDF_172",
+      "physical_pdf_page": 172,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Synonyms",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_173_01",
+      "page_id": "LF_G1_PDF_173",
+      "physical_pdf_page": 173,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Synonyms",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_174_01",
+      "page_id": "LF_G1_PDF_174",
+      "physical_pdf_page": 174,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Distinguish Shades of Meaning Among Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_175_01",
+      "page_id": "LF_G1_PDF_175",
+      "physical_pdf_page": 175,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Distinguish Shades of Meaning Among Verbs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_176_01",
+      "page_id": "LF_G1_PDF_176",
+      "physical_pdf_page": 176,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Distinguish Shades of Meaning Among Adjectives",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_177_01",
+      "page_id": "LF_G1_PDF_177",
+      "physical_pdf_page": 177,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Distinguish Shades of Meaning Among Adjectives",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_178_01",
+      "page_id": "LF_G1_PDF_178",
+      "physical_pdf_page": 178,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Distinguish Shades of Meaning Among Verbs and Adjectives",
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_179_01",
+      "page_id": "LF_G1_PDF_179",
+      "physical_pdf_page": 179,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Antonyms",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_180_01",
+      "page_id": "LF_G1_PDF_180",
+      "physical_pdf_page": 180,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Antonyms",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_180_02",
+      "page_id": "LF_G1_PDF_180",
+      "physical_pdf_page": 180,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Antonyms",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_181_01",
+      "page_id": "LF_G1_PDF_181",
+      "physical_pdf_page": 181,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Antonyms",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_182_01",
+      "page_id": "LF_G1_PDF_182",
+      "physical_pdf_page": 182,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Homographs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_182_02",
+      "page_id": "LF_G1_PDF_182",
+      "physical_pdf_page": 182,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Homographs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_182_03",
+      "page_id": "LF_G1_PDF_182",
+      "physical_pdf_page": 182,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Homographs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_182_04",
+      "page_id": "LF_G1_PDF_182",
+      "physical_pdf_page": 182,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Homographs",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_183_01",
+      "page_id": "LF_G1_PDF_183",
+      "physical_pdf_page": 183,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Homographs",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_184_01",
+      "page_id": "LF_G1_PDF_184",
+      "physical_pdf_page": 184,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Homographs",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_185_01",
+      "page_id": "LF_G1_PDF_185",
+      "physical_pdf_page": 185,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Contractions",
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_186_01",
+      "page_id": "LF_G1_PDF_186",
+      "physical_pdf_page": 186,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Form Contractions",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_187_01",
+      "page_id": "LF_G1_PDF_187",
+      "physical_pdf_page": 187,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Context as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_189_01",
+      "page_id": "LF_G1_PDF_189",
+      "physical_pdf_page": 189,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Context as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_190_01",
+      "page_id": "LF_G1_PDF_190",
+      "physical_pdf_page": 190,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Context as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_192_01",
+      "page_id": "LF_G1_PDF_192",
+      "physical_pdf_page": 192,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_193_01",
+      "page_id": "LF_G1_PDF_193",
+      "physical_pdf_page": 193,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_194_01",
+      "page_id": "LF_G1_PDF_194",
+      "physical_pdf_page": 194,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_195_01",
+      "page_id": "LF_G1_PDF_195",
+      "physical_pdf_page": 195,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_196_01",
+      "page_id": "LF_G1_PDF_196",
+      "physical_pdf_page": 196,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_198_01",
+      "page_id": "LF_G1_PDF_198",
+      "physical_pdf_page": 198,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_199_01",
+      "page_id": "LF_G1_PDF_199",
+      "physical_pdf_page": 199,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_201_01",
+      "page_id": "LF_G1_PDF_201",
+      "physical_pdf_page": 201,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_203_01",
+      "page_id": "LF_G1_PDF_203",
+      "physical_pdf_page": 203,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Sort Words into Categories",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_204_01",
+      "page_id": "LF_G1_PDF_204",
+      "physical_pdf_page": 204,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Sort Words into Categories",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_204_02",
+      "page_id": "LF_G1_PDF_204",
+      "physical_pdf_page": 204,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Sort Words into Categories",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_205_01",
+      "page_id": "LF_G1_PDF_205",
+      "physical_pdf_page": 205,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Sort Words into Categories",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_206_01",
+      "page_id": "LF_G1_PDF_206",
+      "physical_pdf_page": 206,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Sort Words into Categories",
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_207_01",
+      "page_id": "LF_G1_PDF_207",
+      "physical_pdf_page": 207,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Define Words by Category and Attributes",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_207_02",
+      "page_id": "LF_G1_PDF_207",
+      "physical_pdf_page": 207,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Define Words by Category and Attributes",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_208_01",
+      "page_id": "LF_G1_PDF_208",
+      "physical_pdf_page": 208,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Define Words by Category and Attributes",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_208_02",
+      "page_id": "LF_G1_PDF_208",
+      "physical_pdf_page": 208,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Define Words by Category and Attributes",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_208_03",
+      "page_id": "LF_G1_PDF_208",
+      "physical_pdf_page": 208,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Define Words by Category and Attributes",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_208_04",
+      "page_id": "LF_G1_PDF_208",
+      "physical_pdf_page": 208,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Define Words by Category and Attributes",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_209_01",
+      "page_id": "LF_G1_PDF_209",
+      "physical_pdf_page": 209,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Define Words by Category and Attributes",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_211_01",
+      "page_id": "LF_G1_PDF_211",
+      "physical_pdf_page": 211,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Real-Life Connections Between Words and Their Use",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_211_02",
+      "page_id": "LF_G1_PDF_211",
+      "physical_pdf_page": 211,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Real-Life Connections Between Words and Their Use",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_211_03",
+      "page_id": "LF_G1_PDF_211",
+      "physical_pdf_page": 211,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Real-Life Connections Between Words and Their Use",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_212_01",
+      "page_id": "LF_G1_PDF_212",
+      "physical_pdf_page": 212,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Real-Life Connections Between Words and Their Use",
+      "template_id": "SKILL_EXTRA_PATTERNS_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    },
+    {
+      "slot_id": "ILLUS_213_01",
+      "page_id": "LF_G1_PDF_213",
+      "physical_pdf_page": 213,
+      "unit_id": "VOCABULARY",
+      "skill_title": "Identify Real-Life Connections Between Words and Their Use",
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "style_mode": "workbook_grayscale_lineart"
+    }
+  ]
+}

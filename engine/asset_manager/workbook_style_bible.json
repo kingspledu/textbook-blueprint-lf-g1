@@ -1,0 +1,50 @@
+{
+  "bible_id": "LF_G1_WORKBOOK_LINEART_STYLE_V1",
+  "data_version": "2.0.0",
+  "pipeline_reference": "https://kingspledu.github.io/reading-illustration-pipeline-meta/ (Generation Method Only — Style Locked to Original LF_G1 Workbook)",
+  "canvas_spec": {
+    "aspect_ratio": "16:9",
+    "target_resolution_px": "1376x768",
+    "grid_area_left_percent": 86,
+    "watermark_isolation_right_percent": 14,
+    "watermark_margin_hex": "#FFFFFF",
+    "gutter_color_hex": "#FFFFFF"
+  },
+  "interior_style_lock": {
+    "color_mode": "grayscale_black_and_white",
+    "style_prompt_prefix": "Create a 16:9 image divided into two zones: the LEFT 86% contains a clean 2x2 grid of 4 separate children's educational workbook illustrations separated by thick pure white (#FFFFFF) vertical and horizontal gutters; the RIGHT 14% is a completely empty, pure solid white (#FFFFFF) blank margin with NO drawings, NO lines, NO borders. STYLE LOCK for all 4 panels: Clean black-and-white grayscale American Grade 1 elementary grammar workbook line-art illustration (classic Evan-Moor educational textbook style), crisp uniform charcoal-black ink outlines, subtle light-gray flat shading, pure solid white #FFFFFF background, simple friendly proportions for 6-year-old readers, NO color, NO photorealism, NO 3D render, NO panel borders, NO speech bubbles, NO text, NO letters, NO numbers inside any panel.",
+    "negative_rules": [
+      "NO color or tinted sepia",
+      "NO photorealistic rendering or photography",
+      "NO text, letters, numbers, or labels inside the artwork",
+      "NO dark backgrounds or rectangular box borders around panels",
+      "NO drawing inside the right 14% white watermark isolation margin"
+    ]
+  },
+  "cover_style_lock": {
+    "page": 1,
+    "color_mode": "rgb_full_color",
+    "style_prompt": "Vibrant friendly modern geometric/vector educational textbook cover art for Grade 1 English Language Arts, clean bold colors on bright blue background, NO text, NO watermarks."
+  },
+  "optional_character_bible": {
+    "enabled_by_default": false,
+    "description": "Toggle enabled=true when creating a themed textbook with recurring Grade 1 protagonists across all 12 units.",
+    "example_characters": [
+      {
+        "id": "CHAR_MAYA",
+        "name": "Maya",
+        "tokens": "7-year-old friendly girl with short bob hair, round cheerful eyes, striped t-shirt and sneakers, drawn in simple Grade 1 workbook black-and-white line-art"
+      },
+      {
+        "id": "CHAR_LEO",
+        "name": "Leo",
+        "tokens": "7-year-old curious boy with messy curly hair, collared shirt and shorts, drawn in simple Grade 1 workbook black-and-white line-art"
+      },
+      {
+        "id": "CHAR_PIP",
+        "name": "Pip",
+        "tokens": "small playful spotted puppy with floppy ears, drawn in simple Grade 1 workbook black-and-white line-art"
+      }
+    ]
+  }
+}
