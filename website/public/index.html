@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LF_G1 — AI Textbook Blueprint Reference</title>
+<style>
+  :root { --bg:#0f172a; --panel:#1e293b; --border:#334155; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#22c55e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Segoe UI, system-ui, sans-serif; background:var(--bg); color:var(--text); display:flex; height:100vh; overflow:hidden; }
+  nav { width:250px; background:#0b1120; border-right:1px solid var(--border); padding:16px 10px; overflow-y:auto; flex-shrink:0; }
+  nav h1 { font-size:15px; margin:0 8px 14px; color:var(--accent); letter-spacing:.3px; }
+  nav button { width:100%; text-align:left; background:none; border:none; color:var(--text); padding:9px 12px; border-radius:8px; cursor:pointer; font-size:13px; margin-bottom:2px; }
+  nav button:hover { background:#1e293b; }
+  nav button.active { background:#1d4ed8; color:#fff; font-weight:600; }
+  main { flex:1; padding:24px 28px; overflow-y:auto; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin-bottom:20px; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px; }
+  .card .k { font-size:12px; color:var(--muted); margin-bottom:4px; }
+  .card .v { font-size:22px; font-weight:700; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; background:#0ea5e933; color:var(--accent); margin-right:6px; }
+  .ok { background:#22c55e22; color:var(--ok); }
+  pre { background:#0b1120; border:1px solid var(--border); padding:14px; border-radius:8px; overflow:auto; font-size:12px; max-height:520px; }
+  input, select { background:#0b1120; color:var(--text); border:1px solid var(--border); padding:8px 10px; border-radius:6px; font-size:13px; }
+  .btn { background:#2563eb; color:#fff; border:none; padding:8px 14px; border-radius:6px; cursor:pointer; font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--border); text-align:left; }
+  th { color:var(--muted); }
+  .preview-img { max-width:100%; border:1px solid var(--border); border-radius:8px; background:#fff; }
+</style>
+</head>
+<body>
+<nav>
+  <h1>LF_G1 Blueprint v2.0</h1>
+  <div id="menu"></div>
+</nav>
+<main id="app">Loading...</main>
+
+<script>
+const MENUS = [
+  ['overview', '01. Overview'],
+  ['original', '02. Original Textbook'],
+  ['architecture', '03. Book Architecture'],
+  ['blueprint', '04. Page Blueprint'],
+  ['design', '05. Design System'],
+  ['components', '06. Component Library'],
+  ['learning', '07. Learning Structure'],
+  ['jsonref', '08. JSON Reference'],
+  ['contentgen', '09. Content Generation'],
+  ['preview', '10. Live Preview'],
+  ['validation', '11. Validation'],
+  ['export', '12. Export'],
+];
+let current = 'overview';
+const api = (u) => fetch(u).then(r => r.json());
+
+function renderMenu() {
+  document.getElementById('menu').innerHTML = MENUS.map(([id, label]) =>
+    `<button class="${id===current?'active':''}" onclick="go('${id}')">${label}</button>`
+  ).join('');
+}
+
+async function go(id) {
+  current = id;
+  renderMenu();
+  const el = document.getElementById('app');
+  el.innerHTML = '<p style="color:#94a3b8">Loading...</p>';
+
+  if (id === 'overview') {
+    const [book, pages, val] = await Promise.all([api('/api/book'), api('/api/pages'), api('/api/validation')]);
+    el.innerHTML = `
+      <h2>01. Project Overview — ${book.metadata.title} (${book.metadata.grade_level})</h2>
+      <div class="grid">
+        <div class="card"><div class="k">Total Physical Pages</div><div class="v">${book.metadata.source_document.total_physical_pages}</div></div>
+        <div class="card"><div class="k">Digitized Page JSONs</div><div class="v">${pages.total}</div></div>
+        <div class="card"><div class="k">Production Mode</div><div class="v" style="font-size:16px">${book.metadata.production_mode}</div></div>
+        <div class="card"><div class="k">Page Dimensions</div><div class="v" style="font-size:16px">${book.metadata.source_document.page_width_pt} × ${book.metadata.source_document.page_height_pt} pt</div></div>
+      </div>
+      <div class="card"><h3>System Status</h3><pre>${JSON.stringify(val, null, 2)}</pre></div>`;
+  } else if (id === 'original') {
+    el.innerHTML = `
+      <h2>02. Original Textbook Viewer & Full-Text Search</h2>
+      <div style="display:flex;gap:8px;margin-bottom:16px">
+        <input id="q" placeholder="Search OCR/verified text (e.g. raccoon, noun, CCLS)..." style="flex:1" />
+        <button class="btn" onclick="doSearch()">Search</button>
+        <input id="pnum" type="number" min="1" max="270" value="16" style="width:90px" />
+        <button class="btn" onclick="showPage()">View Page</button>
+      </div>
+      <div id="origOut"></div>`;
+    window.doSearch = async () => {
+      const r = await api('/api/search?q=' + encodeURIComponent(document.getElementById('q').value));
+      document.getElementById('origOut').innerHTML = `<p>${r.total} hits</p>` + r.hits.map(h =>
+        `<div class="card" style="margin-bottom:8px"><span class="badge">${h.page_id}</span><b>${h.skill_title||''}</b><div style="color:#94a3b8;font-size:12px;margin-top:4px">${h.snippet}</div></div>`
+      ).join('');
+    };
+    window.showPage = async () => {
+      const n = String(Number(document.getElementById('pnum').value)).padStart(3,'0');
+      const d = await api('/api/pages/' + n);
+      document.getElementById('origOut').innerHTML = `
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div><img class="preview-img" src="/assets/original_pages/pdf_${n}.jpeg" /></div>
+          <div><pre>${JSON.stringify(d, null, 2)}</pre></div>
+        </div>`;
+    };
+    window.showPage();
+  } else if (id === 'architecture') {
+    const book = await api('/api/book');
+    el.innerHTML = `<h2>03. Book Architecture (12 Units & 50 Answer Key Pages)</h2>
+      <table><tr><th>Unit</th><th>Subject</th><th>Pages</th><th>Standards</th><th>Review Pages</th></tr>
+      ${book.architecture.units.map(u => `<tr><td><b>${u.unit_name}</b></td><td>${u.subject_area}</td><td>${u.page_start}–${u.page_end} (${u.page_ids.length}p)</td><td>${u.standards.join(', ')||'-'}</td><td>${u.review_page_ids.length}</td></tr>`).join('')}
+      </table>`;
+  } else if (id === 'blueprint') {
+    const t = await api('/api/templates');
+    el.innerHTML = `<h2>04. Page Blueprint Templates (${t.templates.length})</h2>` +
+      t.templates.map(x => `<div class="card" style="margin-bottom:12px"><h3>${x.template_id} — ${x.template_name}</h3><p>Examples: ${x.example_page_ids.join(', ')}</p><pre>${JSON.stringify(x.layout_regions_pt, null, 2)}</pre></div>`).join('');
+  } else if (id === 'design') {
+    const d = await api('/api/design');
+    el.innerHTML = `<h2>05. Design System (${d.design_system_id})</h2><pre>${JSON.stringify(d, null, 2)}</pre>`;
+  } else if (id === 'components') {
+    const c = await api('/api/components');
+    el.innerHTML = `<h2>06. Component Library (${c.components.length})</h2>
+      <table><tr><th>Type</th><th>Category</th><th>Render Method</th><th>Required Fields</th></tr>
+      ${c.components.map(x => `<tr><td><code>${x.component_type}</code></td><td>${x.category}</td><td>${x.render_method}</td><td>${x.required_fields.join(', ')}</td></tr>`).join('')}
+      </table>`;
+  } else if (id === 'learning') {
+    const s = await api('/api/standards');
+    el.innerHTML = `<h2>07. Learning Structure & CCLS Standards (${s.standards.total_standards})</h2>
+      <p>Skill Pages: <b>${s.learning_structure.total_skill_pages}</b> | Review Pages: <b>${s.learning_structure.total_review_pages}</b></p>
+      <table><tr><th>CCLS</th><th>Units</th><th>Pages</th><th>Reviews</th></tr>
+      ${s.standards.standards.map(st => `<tr><td><span class="badge">${st.standard_code}</span></td><td>${st.units.join(', ')}</td><td>${st.related_page_ids.length}</td><td>${st.review_page_ids.length}</td></tr>`).join('')}
+      </table>`;
+  } else if (id === 'jsonref') {
+    const pages = await api('/api/pages');
+    el.innerHTML = `<h2>08. JSON Reference API Endpoints</h2>
+      <div class="card"><p>AI Agents can query live structured JSON directly:</p>
+      <ul>
+        <li><code>GET /api/book</code></li><li><code>GET /api/pages</code> / <code>GET /api/pages/016</code></li>
+        <li><code>GET /api/units</code> / <code>GET /api/units/nouns</code></li>
+        <li><code>GET /api/templates</code> / <code>GET /api/components</code> / <code>GET /api/design</code></li>
+        <li><code>GET /api/standards</code> / <code>GET /api/search?q=noun</code> / <code>GET /api/answers</code></li>
+      </ul><p>Indexed Pages: <b>${pages.total}</b></p></div>`;
+  } else if (id === 'contentgen') {
+    el.innerHTML = `<h2>09. Content Generation (Mode A: Edition-Matched)</h2>
+      <div class="card"><p>Generated New-Theme Demo Textbook (<b>Ocean & Space Explorers — Grade 1</b>):</p>
+      <p><a class="btn" href="/output/final_pdf/LF_G1_new_theme_edition_matched.pdf" target="_blank">Open New-Theme Edition-Matched PDF + Answer Key</a></p></div>`;
+  } else if (id === 'preview') {
+    const vis = (await api('/api/validation')).visual_pilot;
+    el.innerHTML = `<h2>10. Live Preview & Overlay Comparison (Original | Generated | Overlay)</h2>` +
+      (vis ? vis.pages.map(pg => `<div class="card" style="margin-bottom:14px"><h3>${pg.page_id} (Alignment F1: ${pg.structural_alignment_f1})</h3><img class="preview-img" src="/${pg.comparison_image}" /></div>`).join('') : '<p>No visual reports yet.</p>');
+  } else if (id === 'validation') {
+    const val = await api('/api/validation');
+    el.innerHTML = `<h2>11. Validation Dashboard</h2><pre>${JSON.stringify(val, null, 2)}</pre>`;
+  } else if (id === 'export') {
+    el.innerHTML = `<h2>12. Export Center</h2>
+      <div class="card" style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="/api/export/reference-package" target="_blank">Download AI Reference Package (JSON)</a>
+        <a class="btn" href="/output/final_pdf/LF_G1_pilot_5pages.pdf" target="_blank">Pilot 5-Page PDF</a>
+        <a class="btn" href="/output/final_pdf/LF_G1_new_theme_edition_matched.pdf" target="_blank">New-Theme Edition-Matched PDF</a>
+      </div>`;
+  }
+}
+
+go('overview');
+</script>
+</body>
+</html>

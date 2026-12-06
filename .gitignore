@@ -1,0 +1,15 @@
+# Exclude copyrighted source PDF, raw scans, raw OCR dumps, and large local artifacts
+source/original.pdf
+assets/original_pages/
+assets/illustrations/
+validation/ocr_reports/raw_winocr/
+validation/visual_reports/*.png
+data/original/pages/
+data/original/text_index.json
+data/original/original_textbook_master.json
+output/generated_pages/
+output/previews/
+output/final_pdf/LF_G1_pilot_5pages.pdf
+__pycache__/
+*.pyc
+.DS_Store

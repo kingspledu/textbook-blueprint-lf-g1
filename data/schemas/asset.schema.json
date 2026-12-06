@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://textbook-blueprint.local/schemas/asset.schema.json",
+  "title": "AssetRecord",
+  "type": "object",
+  "required": ["asset_id", "source_page_id", "file_path", "width_px", "height_px", "asset_type", "license_status", "reuse_permission"],
+  "properties": {
+    "asset_id": {"type": "string"},
+    "source_page_id": {"type": "string"},
+    "file_path": {"type": "string"},
+    "width_px": {"type": "integer", "minimum": 1},
+    "height_px": {"type": "integer", "minimum": 1},
+    "aspect_ratio": {"type": "number", "exclusiveMinimum": 0},
+    "asset_type": {"type": "string"},
+    "license_status": {"type": "string"},
+    "reuse_permission": {"type": "string"}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "rules_version": "2.0.0",
+  "target_grade": "Grade 1",
+  "mode": "Edition-Matched",
+  "fixed_invariants": [
+    "page_size_pt: 566.4 x 778.8",
+    "template_id must be in data/architecture/page_templates.json",
+    "component count and question count must match source template",
+    "every question_id (PAGE_NNN_QMM) must have a linked answer_id (ANSWER_PAGE_NNN_QMM)",
+    "overflow_allowed: false — shorten text rather than altering layout or font size"
+  ],
+  "conflict_resolution_order": [
+    "1. Shorten sentence or vocabulary while preserving Grade 1 clarity",
+    "2. Generate an alternate sentence meeting the same learning objective",
+    "3. Adjust phrasing without changing difficulty or question type",
+    "4. Flag as needs_manual_review if still overflowing"
+  ],
+  "slot_limits": {
+    "concept_rule_line": {"max_characters": 72, "max_words": 15, "max_lines": 1, "max_width_pt": 430.0},
+    "instruction_prompt": {"max_characters": 95, "max_words": 18, "max_lines": 2, "max_width_pt": 518.0},
+    "exercise_sentence": {"max_characters": 75, "max_words": 14, "max_lines": 1, "max_width_pt": 460.0},
+    "picture_choice_option": {"max_characters": 14, "max_words": 2, "max_lines": 1, "max_width_pt": 85.0},
+    "word_bank_item": {"max_characters": 14, "max_words": 1, "max_lines": 1, "max_width_pt": 68.0}
+  }
+}

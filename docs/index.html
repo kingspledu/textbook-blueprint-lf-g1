@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LF_G1 — AI Textbook Blueprint System</title>
+<style>
+  :root { --bg:#0f172a; --panel:#1e293b; --border:#334155; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#22c55e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Segoe UI, system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); display:flex; min-height:100vh; }
+  nav { width:250px; background:#0b1120; border-right:1px solid var(--border); padding:18px 12px; flex-shrink:0; position:sticky; top:0; height:100vh; overflow-y:auto; }
+  nav h1 { font-size:15px; margin:0 8px 6px; color:var(--accent); letter-spacing:.3px; }
+  nav .sub { font-size:11px; color:var(--muted); margin:0 8px 14px; }
+  nav button { width:100%; text-align:left; background:none; border:none; color:var(--text); padding:9px 12px; border-radius:8px; cursor:pointer; font-size:13px; margin-bottom:2px; transition:background .15s; }
+  nav button:hover { background:#1e293b; }
+  nav button.active { background:#2563eb; color:#fff; font-weight:600; }
+  main { flex:1; padding:26px 32px; max-width:1280px; }
+  h2 { margin-top:0; font-size:20px; border-bottom:1px solid var(--border); padding-bottom:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:14px; margin-bottom:20px; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:14px; }
+  .card .k { font-size:12px; color:var(--muted); margin-bottom:4px; }
+  .card .v { font-size:22px; font-weight:700; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; background:#0ea5e933; color:var(--accent); margin-right:6px; font-weight:600; }
+  .ok { background:#22c55e22; color:var(--ok); }
+  pre { background:#0b1120; border:1px solid var(--border); padding:14px; border-radius:8px; overflow:auto; font-size:12px; max-height:480px; line-height:1.45; }
+  input, select { background:#0b1120; color:var(--text); border:1px solid var(--border); padding:8px 10px; border-radius:6px; font-size:13px; }
+  .btn { display:inline-block; text-decoration:none; background:#2563eb; color:#fff; border:none; padding:9px 15px; border-radius:6px; cursor:pointer; font-size:13px; font-weight:600; }
+  .btn:hover { background:#1d4ed8; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--border); text-align:left; }
+  th { color:var(--muted); }
+  .preview-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; }
+  .preview-img { width:100%; border:1px solid var(--border); border-radius:8px; background:#fff; }
+  @media (max-width: 820px) { body { flex-direction:column; } nav { width:100%; height:auto; position:relative; } }
+</style>
+</head>
+<body>
+<nav>
+  <h1>LF_G1 Blueprint v2.0</h1>
+  <div class="sub">Mode A: Edition-Matched · Public Reference</div>
+  <div id="menu"></div>
+</nav>
+<main id="app">Loading...</main>
+
+<script>
+const MENUS = [
+  ['overview', '01. Overview'],
+  ['toc', '02. TOC & Skill Search'],
+  ['architecture', '03. Book Architecture'],
+  ['blueprint', '04. Page Blueprint'],
+  ['design', '05. Design System'],
+  ['components', '06. Component Library'],
+  ['learning', '07. Learning Structure'],
+  ['jsonref', '08. JSON Reference'],
+  ['contentgen', '09. Content Generation'],
+  ['preview', '10. Live Preview'],
+  ['validation', '11. Validation'],
+  ['export', '12. Export'],
+];
+let current = 'overview';
+const cache = {};
+async function load(path) {
+  if (!cache[path]) {
+    const r = await fetch(path);
+    cache[path] = await r.json();
+  }
+  return cache[path];
+}
+
+function renderMenu() {
+  document.getElementById('menu').innerHTML = MENUS.map(([id, label]) =>
+    `<button class="${id===current?'active':''}" onclick="go('${id}')">${label}</button>`
+  ).join('');
+}
+
+async function go(id) {
+  current = id;
+  renderMenu();
+  const el = document.getElementById('app');
+  el.innerHTML = '<p style="color:#94a3b8">Loading...</p>';
+
+  if (id === 'overview') {
+    const [book, val] = await Promise.all([load('./api/book.json'), load('./api/validation.json')]);
+    el.innerHTML = `
+      <h2>01. Project Overview — ${book.metadata.title} (${book.metadata.grade_level})</h2>
+      <div class="grid">
+        <div class="card"><div class="k">Total Physical Pages</div><div class="v">${book.metadata.source_document.total_physical_pages}</div></div>
+        <div class="card"><div class="k">Digitized & Schema-Valid</div><div class="v" style="color:var(--ok)">${val.structural_full.total_digitized_pages} / 270</div></div>
+        <div class="card"><div class="k">Production Mode</div><div class="v" style="font-size:16px">${book.metadata.production_mode}</div></div>
+        <div class="card"><div class="k">Page Dimensions</div><div class="v" style="font-size:16px">${book.metadata.source_document.page_width_pt} × ${book.metadata.source_document.page_height_pt} pt</div></div>
+        <div class="card"><div class="k">OCR Indexed</div><div class="v" style="font-size:16px">${val.ocr_report.total_lines.toLocaleString()} lines</div></div>
+        <div class="card"><div class="k">Phase 9 Blind Test</div><div class="v" style="color:var(--ok)">6/6 PASS</div></div>
+      </div>
+      <div class="card">
+        <span class="badge ok">COPYRIGHT-SAFE PUBLIC EDITION</span>
+        <p style="margin:8px 0 0;font-size:13px;color:var(--muted)">
+          원본 저작권 보호 원칙(명세서 19장)에 따라 원본 스캔 PDF·스캔 이미지는 제외하고, 메타구조·템플릿·디자인 토큰·JSON 스키마·검증 리포트·신규 창작 교재(Ocean &amp; Space Explorers / Backyard Garden &amp; Dinosaurs) PDF와 AI 레퍼런스 패키지를 공개합니다.
+        </p>
+      </div>
+      <div class="card"><h3>Full QA Summary (PHASE 0–9)</h3><pre>${JSON.stringify(val.structural_full, null, 2)}</pre></div>`;
+  } else if (id === 'toc') {
+    const book = await load('./api/book.json');
+    const entries = book.toc.entries;
+    el.innerHTML = `
+      <h2>02. Verified Table of Contents & Skill Search (${entries.length} Main Pages)</h2>
+      <div style="display:flex;gap:8px;margin-bottom:14px">
+        <input id="q" placeholder="Filter by unit, skill title, or CCLS (e.g. Nouns, Verbs, 1.1e, Review)..." style="flex:1" oninput="filterToc()" />
+      </div>
+      <div id="tocOut"></div>`;
+    window.filterToc = () => {
+      const q = (document.getElementById('q').value || '').toLowerCase().trim();
+      const rows = entries.filter(e =>
+        !q || `${e.physical_pdf_page} ${e.unit_name} ${e.badge_label} ${e.skill_title} ${e.ccls_code||''}`.toLowerCase().includes(q)
+      );
+      document.getElementById('tocOut').innerHTML = `<p style="color:var(--muted);font-size:12px">${rows.length} pages matched</p>
+        <table><tr><th>Page</th><th>Unit</th><th>Badge</th><th>Skill Title</th><th>CCLS</th></tr>
+        ${rows.map(r => `<tr><td><b>${r.physical_pdf_page}</b></td><td>${r.unit_name}</td><td>${r.is_review?'<span class="badge">'+r.badge_label+'</span>':r.badge_label}</td><td>${r.skill_title}</td><td>${r.ccls_code||'-'}</td></tr>`).join('')}
+        </table>`;
+    };
+    window.filterToc();
+  } else if (id === 'architecture') {
+    const book = await load('./api/book.json');
+    el.innerHTML = `<h2>03. Book Architecture (12 Units · 29 Reviews · 50 Answer Key Pages)</h2>
+      <div class="card"><table><tr><th>Unit</th><th>Subject Area</th><th>Page Range</th><th>Standards</th><th>Reviews</th></tr>
+      ${book.architecture.units.map(u => `<tr><td><b>${u.unit_name}</b></td><td>${u.subject_area}</td><td>${u.page_start}–${u.page_end} (${u.page_ids.length}p)</td><td>${u.standards.join(', ')||'-'}</td><td>${u.review_page_ids.length}</td></tr>`).join('')}
+      </table></div>`;
+  } else if (id === 'blueprint') {
+    const t = await load('./api/templates.json');
+    el.innerHTML = `<h2>04. Page Blueprint Templates (${t.templates.length})</h2>` +
+      t.templates.map(x => `<div class="card"><h3><span class="badge">${x.template_id}</span> ${x.template_name}</h3><p style="font-size:13px;color:var(--muted)">Examples: ${x.example_page_ids.join(', ')}</p><pre>${JSON.stringify(x.layout_regions_pt, null, 2)}</pre></div>`).join('');
+  } else if (id === 'design') {
+    const d = await load('./api/design.json');
+    el.innerHTML = `<h2>05. Design System (${d.design_system_id})</h2><pre>${JSON.stringify(d, null, 2)}</pre>`;
+  } else if (id === 'components') {
+    const c = await load('./api/components.json');
+    el.innerHTML = `<h2>06. Component Library (${c.components.length})</h2>
+      <div class="card"><table><tr><th>Component Type</th><th>Category</th><th>Render Method</th><th>Required Fields</th></tr>
+      ${c.components.map(x => `<tr><td><code>${x.component_type}</code></td><td>${x.category}</td><td>${x.render_method}</td><td>${x.required_fields.join(', ')}</td></tr>`).join('')}
+      </table></div>`;
+  } else if (id === 'learning') {
+    const s = await load('./api/standards.json');
+    el.innerHTML = `<h2>07. Learning Structure & CCLS Standards (${s.standards.total_standards})</h2>
+      <div class="grid">
+        <div class="card"><div class="k">Skill Pages</div><div class="v">${s.learning_structure.total_skill_pages}</div></div>
+        <div class="card"><div class="k">Review Pages</div><div class="v">${s.learning_structure.total_review_pages}</div></div>
+        <div class="card"><div class="k">CCLS Codes</div><div class="v">${s.standards.total_standards}</div></div>
+      </div>
+      <div class="card"><table><tr><th>CCLS</th><th>Units</th><th>Pages</th><th>Reviews</th></tr>
+      ${s.standards.standards.map(st => `<tr><td><span class="badge">${st.standard_code}</span></td><td>${st.units.join(', ')}</td><td>${st.related_page_ids.length}</td><td>${st.review_page_ids.length}</td></tr>`).join('')}
+      </table></div>`;
+  } else if (id === 'jsonref') {
+    const demo = await load('./api/demo-index.json');
+    el.innerHTML = `<h2>08. Static JSON API & Generated Page Blueprint Inspector</h2>
+      <div class="card">
+        <p>Select a generated Mode A page JSON:</p>
+        <select id="demoSel" onchange="loadDemoPage()">
+          ${demo.demo_pages.map(f => `<option value="${f}">${f}</option>`).join('')}
+        </select>
+      </div>
+      <pre id="demoJson">Loading...</pre>`;
+    window.loadDemoPage = async () => {
+      const f = document.getElementById('demoSel').value;
+      const d = await load('./api/pages-demo/' + f);
+      document.getElementById('demoJson').textContent = JSON.stringify(d, null, 2);
+    };
+    window.loadDemoPage();
+  } else if (id === 'contentgen') {
+    const rules = await load('./api/content-rules.json');
+    el.innerHTML = `<h2>09. Content Generation Rules & Generated Books</h2>
+      <div class="card" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <a class="btn" href="./downloads/LF_G1_new_theme_edition_matched.pdf" target="_blank">Open Ocean &amp; Space Explorers PDF (7p + 2×2 Answer Key)</a>
+        <a class="btn" href="./downloads/LF_G1_independent_repro_test.pdf" target="_blank">Open Phase 9 Blind Reproduction PDF (p.81)</a>
+      </div>
+      <div class="card"><h3>Slot &amp; Difficulty Rules</h3><pre>${JSON.stringify(rules, null, 2)}</pre></div>`;
+  } else if (id === 'preview') {
+    el.innerHTML = `<h2>10. Live Preview — Generated Edition-Matched Pages &amp; 2×2 Answer Key</h2>
+      <div class="preview-grid">
+        <div class="card"><h3>Page 16 — Nouns 1 (Ocean &amp; Space)</h3><img class="preview-img" src="./previews/new_theme_p16.png" /></div>
+        <div class="card"><h3>Page 38 — Nouns Review 4 (CCLS 1.1b)</h3><img class="preview-img" src="./previews/new_theme_p38.png" /></div>
+        <div class="card"><h3>Page 92 — Verbs 17 (Fill-Blank Cue)</h3><img class="preview-img" src="./previews/new_theme_p92.png" /></div>
+        <div class="card"><h3>Page 215 — Auto-Generated 2×2 Answer Key</h3><img class="preview-img" src="./previews/new_theme_ak_215.png" /></div>
+        <div class="card"><h3>Page 81 — Phase 9 Independent AI Test</h3><img class="preview-img" src="./previews/phase9_p81.png" /></div>
+      </div>`;
+  } else if (id === 'validation') {
+    const val = await load('./api/validation.json');
+    el.innerHTML = `<h2>11. Validation Dashboard (PHASE 2, 4, 6, 8, 9)</h2><pre>${JSON.stringify(val, null, 2)}</pre>`;
+  } else if (id === 'export') {
+    el.innerHTML = `<h2>12. Export &amp; AI Reference Downloads</h2>
+      <div class="card" style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="./api/export-reference-package.json" target="_blank">AI Reference Package (JSON)</a>
+        <a class="btn" href="./AI_MASTER_REFERENCE.md" target="_blank">AI_MASTER_REFERENCE.md</a>
+        <a class="btn" href="./downloads/LF_G1_new_theme_edition_matched.pdf" target="_blank">New-Theme PDF + 2×2 Answer Key</a>
+        <a class="btn" href="./downloads/LF_G1_independent_repro_test.pdf" target="_blank">Phase 9 Independent Repro PDF</a>
+      </div>`;
+  }
+}
+
+go('overview');
+</script>
+</body>
+</html>

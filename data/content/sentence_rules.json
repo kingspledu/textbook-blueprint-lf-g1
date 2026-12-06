@@ -1,0 +1,11 @@
+{
+  "rules_version": "2.0.0",
+  "grade_level": "Grade 1",
+  "max_words_per_sentence": 12,
+  "recommended_words_per_sentence": [4, 9],
+  "grammar_constraints": [
+    "Simple active-voice clauses (SVO or SV+PP)",
+    "Single target grammar concept tested per item",
+    "Standard American English punctuation and capitalization"
+  ]
+}

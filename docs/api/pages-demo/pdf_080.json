@@ -1,0 +1,391 @@
+{
+  "page_id": "LF_G1_PDF_080",
+  "physical_pdf_page": 80,
+  "printed_page_number": 80,
+  "parity": "even",
+  "section_id": "MAIN_CONTENT",
+  "unit_id": "VERBS",
+  "page_type": "skill_sentence_rewrite",
+  "template_id": "SKILL_SENTENCE_REWRITE_V1",
+  "source_asset_id": "SOURCE_PAGE_080",
+  "page_dimensions": {
+    "width_pt": 566.4,
+    "height_pt": 778.8,
+    "width_mm": 199.81,
+    "height_mm": 274.74
+  },
+  "learning_objectives": [
+    {
+      "skill_id": "VERBS_06",
+      "skill_name": "Use Present Tense Verbs",
+      "learning_objective": "Rewrite past tense verbs as present tense verbs."
+    }
+  ],
+  "standards": [
+    {
+      "standard_code": "CCLS 1.1e",
+      "verification_status": "verified"
+    }
+  ],
+  "reading_order": [
+    "COMP_080_HEADER",
+    "COMP_080_CONCEPT",
+    "COMP_080_INST",
+    "COMP_080_Q1",
+    "COMP_080_Q2",
+    "COMP_080_Q3",
+    "COMP_080_Q4",
+    "COMP_080_Q5",
+    "COMP_080_ILLUS",
+    "COMP_080_FOOTER"
+  ],
+  "components": [
+    {
+      "component_id": "COMP_080_HEADER",
+      "component_type": "skill_header",
+      "bbox_pt": {
+        "x": 0,
+        "y": 0,
+        "width": 566.4,
+        "height": 80
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 0,
+        "width": 2360,
+        "height": 333
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 0.1026
+      },
+      "data": {
+        "unit_name": "Verbs",
+        "badge_text": "6",
+        "show_name_line": true
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_080_CONCEPT",
+      "component_type": "concept_box",
+      "bbox_pt": {
+        "x": 15,
+        "y": 65,
+        "width": 518,
+        "height": 97
+      },
+      "bbox_px": {
+        "x": 63,
+        "y": 271,
+        "width": 2158,
+        "height": 404
+      },
+      "bbox_normalized": {
+        "x": 0.0267,
+        "y": 0.0835,
+        "width": 0.9144,
+        "height": 0.1245
+      },
+      "data": {
+        "rules": [
+          {
+            "text": {
+              "raw_ocr_text": "A verb can tell about what is happening now.",
+              "verified_text": "A verb can tell about what is happening now.",
+              "normalized_text": "A verb can tell about what is happening now.",
+              "verification_status": "verified",
+              "verification_method": "direct_visual_inspection_against_300dpi_scan"
+            },
+            "bold_words": [
+              "verb"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "sentence": "We sail across the bay.",
+            "bold_word": "sail"
+          },
+          {
+            "sentence": "The rover rolls over rocks.",
+            "bold_word": "rolls"
+          }
+        ]
+      },
+      "content_slot_ids": [
+        "SLOT_080_RULE"
+      ]
+    },
+    {
+      "component_id": "COMP_080_INST",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 15,
+        "y": 184,
+        "width": 518,
+        "height": 38
+      },
+      "bbox_px": {
+        "x": 63,
+        "y": 767,
+        "width": 2158,
+        "height": 158
+      },
+      "bbox_normalized": {
+        "x": 0.0267,
+        "y": 0.2364,
+        "width": 0.9144,
+        "height": 0.0487
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Read the sentence. Rewrite the verb to tell what is happening now.\nThe first one has been done for you.",
+          "verified_text": "Read the sentence. Rewrite the verb to tell what is happening now.\nThe first one has been done for you.",
+          "normalized_text": "Read the sentence. Rewrite the verb to tell what is happening now. The first one has been done for you.",
+          "verification_status": "verified",
+          "verification_method": "direct_visual_inspection_against_300dpi_scan"
+        }
+      },
+      "content_slot_ids": [
+        "SLOT_080_INST"
+      ]
+    },
+    {
+      "component_id": "COMP_080_Q1",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {
+        "x": 32,
+        "y": 246,
+        "width": 480,
+        "height": 62
+      },
+      "bbox_px": {
+        "x": 133,
+        "y": 1025,
+        "width": 2000,
+        "height": 258
+      },
+      "bbox_normalized": {
+        "x": 0.0564,
+        "y": 0.3159,
+        "width": 0.8475,
+        "height": 0.0795
+      },
+      "data": {
+        "question_id": "PAGE_080_Q01",
+        "item_number": 1,
+        "prompt_sentence": "I floated in the space cabin.",
+        "underlined_word": "floated",
+        "rewrite_prefix": "I",
+        "rewrite_suffix": "in the space cabin.",
+        "modeled_answer": "float"
+      },
+      "content_slot_ids": [
+        "SLOT_080_Q01"
+      ]
+    },
+    {
+      "component_id": "COMP_080_Q2",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {
+        "x": 32,
+        "y": 330,
+        "width": 340,
+        "height": 62
+      },
+      "bbox_px": {
+        "x": 133,
+        "y": 1375,
+        "width": 1417,
+        "height": 258
+      },
+      "bbox_normalized": {
+        "x": 0.0564,
+        "y": 0.4237,
+        "width": 0.6004,
+        "height": 0.0795
+      },
+      "data": {
+        "question_id": "PAGE_080_Q02",
+        "item_number": 2,
+        "prompt_sentence": "I steered the yellow submarine.",
+        "underlined_word": "steered",
+        "rewrite_prefix": "I",
+        "rewrite_suffix": "the yellow submarine.",
+        "modeled_answer": null
+      },
+      "content_slot_ids": [
+        "SLOT_080_Q02"
+      ]
+    },
+    {
+      "component_id": "COMP_080_Q3",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {
+        "x": 32,
+        "y": 412,
+        "width": 310,
+        "height": 62
+      },
+      "bbox_px": {
+        "x": 133,
+        "y": 1717,
+        "width": 1292,
+        "height": 258
+      },
+      "bbox_normalized": {
+        "x": 0.0564,
+        "y": 0.5291,
+        "width": 0.5475,
+        "height": 0.0795
+      },
+      "data": {
+        "question_id": "PAGE_080_Q03",
+        "item_number": 3,
+        "prompt_sentence": "We landed on the dusty moon.",
+        "underlined_word": "landed",
+        "rewrite_prefix": "We",
+        "rewrite_suffix": "on the dusty moon.",
+        "modeled_answer": null
+      },
+      "content_slot_ids": [
+        "SLOT_080_Q03"
+      ]
+    },
+    {
+      "component_id": "COMP_080_Q4",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {
+        "x": 32,
+        "y": 496,
+        "width": 360,
+        "height": 62
+      },
+      "bbox_px": {
+        "x": 133,
+        "y": 2067,
+        "width": 1500,
+        "height": 258
+      },
+      "bbox_normalized": {
+        "x": 0.0564,
+        "y": 0.637,
+        "width": 0.6356,
+        "height": 0.0795
+      },
+      "data": {
+        "question_id": "PAGE_080_Q04",
+        "item_number": 4,
+        "prompt_sentence": "I spotted a bright green turtle.",
+        "underlined_word": "spotted",
+        "rewrite_prefix": "I",
+        "rewrite_suffix": "a bright green turtle.",
+        "modeled_answer": null
+      },
+      "content_slot_ids": [
+        "SLOT_080_Q04"
+      ]
+    },
+    {
+      "component_id": "COMP_080_Q5",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {
+        "x": 32,
+        "y": 578,
+        "width": 360,
+        "height": 62
+      },
+      "bbox_px": {
+        "x": 133,
+        "y": 2408,
+        "width": 1500,
+        "height": 258
+      },
+      "bbox_normalized": {
+        "x": 0.0564,
+        "y": 0.7421,
+        "width": 0.6356,
+        "height": 0.0795
+      },
+      "data": {
+        "question_id": "PAGE_080_Q05",
+        "item_number": 5,
+        "prompt_sentence": "We cheered for our crew.",
+        "underlined_word": "cheered",
+        "rewrite_prefix": "We",
+        "rewrite_suffix": "for our crew.",
+        "modeled_answer": null
+      },
+      "content_slot_ids": [
+        "SLOT_080_Q05"
+      ]
+    },
+    {
+      "component_id": "COMP_080_ILLUS",
+      "component_type": "illustration_box",
+      "bbox_pt": {
+        "x": 348,
+        "y": 338,
+        "width": 178,
+        "height": 134
+      },
+      "bbox_px": {
+        "x": 1450,
+        "y": 1408,
+        "width": 742,
+        "height": 558
+      },
+      "bbox_normalized": {
+        "x": 0.6144,
+        "y": 0.4339,
+        "width": 0.3144,
+        "height": 0.172
+      },
+      "data": {
+        "asset_id": "PLACEHOLDER_SUB",
+        "caption_or_description": "[New Art: Yellow submarine exploring coral]"
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_080_FOOTER",
+      "component_type": "skill_footer",
+      "bbox_pt": {
+        "x": 0,
+        "y": 734,
+        "width": 566.4,
+        "height": 44.8
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 3058,
+        "width": 2360,
+        "height": 187
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.9424,
+        "width": 1.0,
+        "height": 0.0576
+      },
+      "data": {
+        "printed_page_number": 80,
+        "skill_title": "Use Present Tense Verbs",
+        "ccls_code": "CCLS 1.1e",
+        "copyright_text": "Language Fundamentals • Edition-Matched Demo • Ocean & Space",
+        "parity": "even"
+      },
+      "content_slot_ids": []
+    }
+  ],
+  "asset_refs": [],
+  "verification": {
+    "ocr_status": "verified",
+    "layout_status": "verified",
+    "visual_status": "verified",
+    "overall_status": "passed"
+  }
+}

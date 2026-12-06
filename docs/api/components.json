@@ -1,0 +1,168 @@
+{
+  "library_version": "2.0.0",
+  "design_system_id": "LF_G1_DESIGN_V1",
+  "components": [
+    {
+      "component_type": "skill_header",
+      "category": "page_chrome",
+      "description": "Top Name line + right-aligned gray Unit Tab + overlapping rounded Lesson/Review pill badge",
+      "required_fields": [
+        "unit_name",
+        "badge_text"
+      ],
+      "optional_fields": [
+        "show_name_line"
+      ],
+      "render_method": "vector_chrome"
+    },
+    {
+      "component_type": "skill_footer",
+      "category": "page_chrome",
+      "description": "Mirrored even/odd gray pill bar with printed page number, optional CCLS circular badge, skill title, and Evan-Moor copyright",
+      "required_fields": [
+        "printed_page_number",
+        "skill_title",
+        "copyright_text",
+        "parity"
+      ],
+      "optional_fields": [
+        "ccls_code"
+      ],
+      "render_method": "vector_chrome"
+    },
+    {
+      "component_type": "concept_box",
+      "category": "instruction",
+      "description": "Full-width rounded box with thick gray stroke holding rule statements and formatted examples or 2-column example tables",
+      "required_fields": [
+        "rules"
+      ],
+      "optional_fields": [
+        "examples",
+        "example_table"
+      ],
+      "render_method": "vector_box_and_text"
+    },
+    {
+      "component_type": "instruction_prompt",
+      "category": "instruction",
+      "description": "Bold/semibold sans-serif task directions placed above an exercise section",
+      "required_fields": [
+        "text"
+      ],
+      "optional_fields": [
+        "bold_spans"
+      ],
+      "render_method": "rich_text_line"
+    },
+    {
+      "component_type": "picture_choice_card",
+      "category": "exercise",
+      "description": "Rounded card with item number, illustration slot, and 2 horizontal bubble-circle word choices",
+      "required_fields": [
+        "question_id",
+        "item_number",
+        "options"
+      ],
+      "optional_fields": [
+        "illustration_ref",
+        "illustration_placeholder_label"
+      ],
+      "render_method": "vector_card_and_bubbles"
+    },
+    {
+      "component_type": "sentence_rewrite_item",
+      "category": "exercise",
+      "description": "Numbered prompt sentence with underlined target word + rewrite line below (optional pre-filled modeled answer)",
+      "required_fields": [
+        "question_id",
+        "item_number",
+        "prompt_sentence",
+        "underlined_word",
+        "rewrite_prefix",
+        "rewrite_suffix"
+      ],
+      "optional_fields": [
+        "modeled_answer"
+      ],
+      "render_method": "rich_text_and_line"
+    },
+    {
+      "component_type": "fill_blank_baseword_item",
+      "category": "exercise",
+      "description": "Numbered sentence with inline blank line and bold base-word cue centered beneath the blank",
+      "required_fields": [
+        "question_id",
+        "item_number",
+        "prefix",
+        "base_word",
+        "suffix"
+      ],
+      "optional_fields": [
+        "blank_width_pt"
+      ],
+      "render_method": "rich_text_and_cue"
+    },
+    {
+      "component_type": "circle_sentence_item",
+      "category": "exercise",
+      "description": "Numbered sentence or fragment that students circle or identify",
+      "required_fields": [
+        "question_id",
+        "item_number",
+        "text"
+      ],
+      "optional_fields": [],
+      "render_method": "rich_text_line"
+    },
+    {
+      "component_type": "word_bank_box",
+      "category": "instruction",
+      "description": "Centered rounded-pill box displaying evenly spaced word choices",
+      "required_fields": [
+        "words"
+      ],
+      "optional_fields": [],
+      "render_method": "vector_pill_and_text"
+    },
+    {
+      "component_type": "mc_bubble_abc_item",
+      "category": "exercise",
+      "description": "Review multiple-choice item with circled A/B/C bubbles stacked vertically",
+      "required_fields": [
+        "question_id",
+        "item_number",
+        "prompt",
+        "choices"
+      ],
+      "optional_fields": [],
+      "render_method": "vector_abc_bubbles"
+    },
+    {
+      "component_type": "primary_writing_line_item",
+      "category": "exercise",
+      "description": "Numbered sentence with underlined target word on the left and 3-line primary writing guide (solid top/bottom, dashed middle) on the right",
+      "required_fields": [
+        "question_id",
+        "item_number",
+        "prompt",
+        "underlined_span"
+      ],
+      "optional_fields": [],
+      "render_method": "text_and_primary_guide"
+    },
+    {
+      "component_type": "illustration_box",
+      "category": "visual",
+      "description": "Positioned illustration frame referencing an extracted or newly generated asset",
+      "required_fields": [
+        "asset_id",
+        "bbox_pt"
+      ],
+      "optional_fields": [
+        "caption_or_description"
+      ],
+      "render_method": "image_or_placeholder"
+    }
+  ]
+}

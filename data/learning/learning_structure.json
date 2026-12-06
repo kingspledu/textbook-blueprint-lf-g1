@@ -1,0 +1,16 @@
+{
+  "book_id": "LF_G1",
+  "grade_level": "Grade 1",
+  "subject_areas": [
+    "HANDWRITING",
+    "GRAMMAR",
+    "MECHANICS",
+    "USAGE",
+    "VOCABULARY"
+  ],
+  "total_units": 12,
+  "total_skill_pages": 175,
+  "total_review_pages": 29,
+  "total_ccls_standards": 20,
+  "data_version": "2.0.0"
+}

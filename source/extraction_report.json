@@ -1,0 +1,12 @@
+{
+  "phase": "PHASE_0_AUDIT",
+  "audited_at": "2026-12-06T12:29:45.445755+00:00",
+  "total_pages_checked": 270,
+  "integrity_status": "passed",
+  "text_layer_pages": 0,
+  "anomalies": [],
+  "notes": [
+    "Page 92 falls between TOC ranges Verbs (75-91) and Adverbs (93-96); flagged as UNASSIGNED_GAP for direct visual inspection in Phase 1/4.",
+    "All printed_page_number fields remain blank until verified against actual page images."
+  ]
+}

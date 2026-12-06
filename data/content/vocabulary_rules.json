@@ -1,0 +1,10 @@
+{
+  "rules_version": "2.0.0",
+  "grade_level": "Grade 1",
+  "guidelines": [
+    "Use concrete, high-frequency Dolch/Fry Grade 1 words and decodable CVC/CVCe/digraph words",
+    "Avoid abstract multi-syllable academic jargon unless explicitly taught in Vocabulary units",
+    "Maintain balanced person/place/animal/thing coverage for Nouns",
+    "Keep distractor options plausible yet unambiguously distinct for 6-7 year olds"
+  ]
+}

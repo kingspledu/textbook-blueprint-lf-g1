@@ -1,0 +1,276 @@
+{
+  "data_version": "2.0.0",
+  "theme": "Ocean & Space Explorers — Grade 1",
+  "answers": [
+    {
+      "answer_id": "ANSWER_PAGE_016_Q01",
+      "question_id": "PAGE_016_Q01",
+      "answer_type": "multiple_choice",
+      "correct_answer": "diver",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_016_Q02",
+      "question_id": "PAGE_016_Q02",
+      "answer_type": "multiple_choice",
+      "correct_answer": "moon",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_016_Q03",
+      "question_id": "PAGE_016_Q03",
+      "answer_type": "multiple_choice",
+      "correct_answer": "whale",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_016_Q04",
+      "question_id": "PAGE_016_Q04",
+      "answer_type": "multiple_choice",
+      "correct_answer": "rocket",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q01",
+      "question_id": "PAGE_038_Q01",
+      "answer_type": "multiple_choice",
+      "correct_answer": "B",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q02",
+      "question_id": "PAGE_038_Q02",
+      "answer_type": "multiple_choice",
+      "correct_answer": "C",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q03",
+      "question_id": "PAGE_038_Q03",
+      "answer_type": "circle_words",
+      "correct_answer": "Leo, Friday",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q04",
+      "question_id": "PAGE_038_Q04",
+      "answer_type": "circle_words",
+      "correct_answer": "Space Museum, July",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q05",
+      "question_id": "PAGE_038_Q05",
+      "answer_type": "circle_words",
+      "correct_answer": "Blue Wave, Hawaii",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q06",
+      "question_id": "PAGE_038_Q06",
+      "answer_type": "short_text",
+      "correct_answer": "Mars",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q07",
+      "question_id": "PAGE_038_Q07",
+      "answer_type": "short_text",
+      "correct_answer": "Maya",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q01",
+      "question_id": "PAGE_080_Q01",
+      "answer_type": "short_text",
+      "correct_answer": "float",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q02",
+      "question_id": "PAGE_080_Q02",
+      "answer_type": "short_text",
+      "correct_answer": "steer",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q03",
+      "question_id": "PAGE_080_Q03",
+      "answer_type": "short_text",
+      "correct_answer": "land",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q04",
+      "question_id": "PAGE_080_Q04",
+      "answer_type": "short_text",
+      "correct_answer": "spot",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q05",
+      "question_id": "PAGE_080_Q05",
+      "answer_type": "short_text",
+      "correct_answer": "cheer",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q01",
+      "question_id": "PAGE_092_Q01",
+      "answer_type": "short_text",
+      "correct_answer": "leaps",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q02",
+      "question_id": "PAGE_092_Q02",
+      "answer_type": "short_text",
+      "correct_answer": "searches",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q03",
+      "question_id": "PAGE_092_Q03",
+      "answer_type": "short_text",
+      "correct_answer": "cracks",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q04",
+      "question_id": "PAGE_092_Q04",
+      "answer_type": "short_text",
+      "correct_answer": "watches",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q05",
+      "question_id": "PAGE_092_Q05",
+      "answer_type": "short_text",
+      "correct_answer": "washes",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q06",
+      "question_id": "PAGE_092_Q06",
+      "answer_type": "short_text",
+      "correct_answer": "flashes",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q01",
+      "question_id": "PAGE_102_Q01",
+      "answer_type": "boolean_circle",
+      "correct_answer": "circle",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q02",
+      "question_id": "PAGE_102_Q02",
+      "answer_type": "boolean_circle",
+      "correct_answer": "none",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q03",
+      "question_id": "PAGE_102_Q03",
+      "answer_type": "boolean_circle",
+      "correct_answer": "circle",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q04",
+      "question_id": "PAGE_102_Q04",
+      "answer_type": "boolean_circle",
+      "correct_answer": "none",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q05",
+      "question_id": "PAGE_102_Q05",
+      "answer_type": "boolean_circle",
+      "correct_answer": "circle",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q06",
+      "question_id": "PAGE_102_Q06",
+      "answer_type": "boolean_circle",
+      "correct_answer": "none",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q07",
+      "question_id": "PAGE_102_Q07",
+      "answer_type": "short_text",
+      "correct_answer": "whale",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q08",
+      "question_id": "PAGE_102_Q08",
+      "answer_type": "short_text",
+      "correct_answer": "rocket",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "LF_G1_PDF_216"
+    }
+  ]
+}

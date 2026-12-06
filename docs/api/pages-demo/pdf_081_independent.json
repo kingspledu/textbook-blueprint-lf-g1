@@ -1,0 +1,185 @@
+{
+  "page_id": "LF_G1_PDF_081",
+  "physical_pdf_page": 81,
+  "printed_page_number": 81,
+  "parity": "odd",
+  "section_id": "MAIN_CONTENT",
+  "unit_id": "VERBS",
+  "page_type": "skill_sentence_rewrite",
+  "template_id": "SKILL_SENTENCE_REWRITE_V1",
+  "source_asset_id": "INDEPENDENT_REPRO_081",
+  "page_dimensions": {
+    "width_pt": 566.4,
+    "height_pt": 778.8,
+    "width_mm": 199.81,
+    "height_mm": 274.74
+  },
+  "learning_objectives": [
+    "Use regular past tense verbs ending in -ed to convey a sense of past time."
+  ],
+  "standards": [
+    "CCLS 1.1e"
+  ],
+  "asset_refs": [],
+  "reading_order": [
+    "P081_HEADER",
+    "P081_CONCEPT_BOX",
+    "P081_INSTRUCTION",
+    "P081_ITEM_01",
+    "P081_ITEM_02",
+    "P081_ITEM_03",
+    "P081_ITEM_04",
+    "P081_ITEM_05",
+    "P081_FOOTER"
+  ],
+  "components": [
+    {
+      "component_id": "P081_HEADER",
+      "component_type": "skill_header",
+      "bbox_pt": {"x": 0.0, "y": 0.0, "width": 566.4, "height": 80.0},
+      "bbox_px": {"x": 0.0, "y": 0.0, "width": 2360.0, "height": 333.3},
+      "bbox_normalized": {"x": 0.0, "y": 0.0, "width": 1.0, "height": 0.1027},
+      "data": {
+        "unit_name": "Verbs",
+        "badge_text": "7",
+        "show_name_line": true
+      }
+    },
+    {
+      "component_id": "P081_CONCEPT_BOX",
+      "component_type": "concept_box",
+      "bbox_pt": {"x": 15.0, "y": 65.0, "width": 518.0, "height": 97.0},
+      "bbox_px": {"x": 62.5, "y": 270.8, "width": 2158.3, "height": 404.2},
+      "bbox_normalized": {"x": 0.0265, "y": 0.0835, "width": 0.9145, "height": 0.1246},
+      "data": {
+        "rules": [
+          {
+            "text": {
+              "verified_text": "Add -ed to most verbs to tell about the past."
+            },
+            "bold_words": ["-ed", "verbs", "past"]
+          }
+        ],
+        "examples": [
+          {
+            "sentence": "We plant seeds in the backyard garden.",
+            "bold_word": "plant"
+          },
+          {
+            "sentence": "Yesterday, we planted seeds in the backyard garden.",
+            "bold_word": "planted"
+          }
+        ]
+      }
+    },
+    {
+      "component_id": "P081_INSTRUCTION",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {"x": 15.0, "y": 182.0, "width": 518.0, "height": 40.0},
+      "bbox_px": {"x": 62.5, "y": 758.3, "width": 2158.3, "height": 166.7},
+      "bbox_normalized": {"x": 0.0265, "y": 0.2337, "width": 0.9145, "height": 0.0514},
+      "data": {
+        "text": {
+          "verified_text": "Change each underlined verb to tell about the past.\nWrite the new verb on the line."
+        },
+        "bold_spans": ["underlined", "past"]
+      }
+    },
+    {
+      "component_id": "P081_ITEM_01",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {"x": 32.0, "y": 242.0, "width": 495.0, "height": 76.0},
+      "bbox_px": {"x": 133.3, "y": 1008.3, "width": 2062.5, "height": 316.7},
+      "bbox_normalized": {"x": 0.0565, "y": 0.3107, "width": 0.8739, "height": 0.0976},
+      "data": {
+        "question_id": "PAGE_081_Q01",
+        "item_number": 1,
+        "prompt_sentence": "I plant red tomatoes with Dino.",
+        "underlined_word": "plant",
+        "rewrite_prefix": "I",
+        "modeled_answer": "planted",
+        "rewrite_suffix": "red tomatoes with Dino."
+      }
+    },
+    {
+      "component_id": "P081_ITEM_02",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {"x": 32.0, "y": 330.0, "width": 495.0, "height": 76.0},
+      "bbox_px": {"x": 133.3, "y": 1375.0, "width": 2062.5, "height": 316.7},
+      "bbox_normalized": {"x": 0.0565, "y": 0.4237, "width": 0.8739, "height": 0.0976},
+      "data": {
+        "question_id": "PAGE_081_Q02",
+        "item_number": 2,
+        "prompt_sentence": "Two small dinos jump over the hose.",
+        "underlined_word": "jump",
+        "rewrite_prefix": "Two small dinos",
+        "rewrite_suffix": "over the hose."
+      }
+    },
+    {
+      "component_id": "P081_ITEM_03",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {"x": 32.0, "y": 418.0, "width": 495.0, "height": 76.0},
+      "bbox_px": {"x": 133.3, "y": 1741.7, "width": 2062.5, "height": 316.7},
+      "bbox_normalized": {"x": 0.0565, "y": 0.5367, "width": 0.8739, "height": 0.0976},
+      "data": {
+        "question_id": "PAGE_081_Q03",
+        "item_number": 3,
+        "prompt_sentence": "We water the tall yellow sunflowers.",
+        "underlined_word": "water",
+        "rewrite_prefix": "We",
+        "rewrite_suffix": "the tall yellow sunflowers."
+      }
+    },
+    {
+      "component_id": "P081_ITEM_04",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {"x": 32.0, "y": 506.0, "width": 495.0, "height": 76.0},
+      "bbox_px": {"x": 133.3, "y": 2108.3, "width": 2062.5, "height": 316.7},
+      "bbox_normalized": {"x": 0.0565, "y": 0.6497, "width": 0.8739, "height": 0.0976},
+      "data": {
+        "question_id": "PAGE_081_Q04",
+        "item_number": 4,
+        "prompt_sentence": "My dino pals help dig in the dirt.",
+        "underlined_word": "help",
+        "rewrite_prefix": "My dino pals",
+        "rewrite_suffix": "dig in the dirt."
+      }
+    },
+    {
+      "component_id": "P081_ITEM_05",
+      "component_type": "sentence_rewrite_item",
+      "bbox_pt": {"x": 32.0, "y": 594.0, "width": 495.0, "height": 76.0},
+      "bbox_px": {"x": 133.3, "y": 2475.0, "width": 2062.5, "height": 316.7},
+      "bbox_normalized": {"x": 0.0565, "y": 0.7627, "width": 0.8739, "height": 0.0976},
+      "data": {
+        "question_id": "PAGE_081_Q05",
+        "item_number": 5,
+        "prompt_sentence": "They play near the garden gate.",
+        "underlined_word": "play",
+        "rewrite_prefix": "They",
+        "rewrite_suffix": "near the garden gate."
+      }
+    },
+    {
+      "component_id": "P081_FOOTER",
+      "component_type": "skill_footer",
+      "bbox_pt": {"x": 0.0, "y": 734.0, "width": 566.4, "height": 44.8},
+      "bbox_px": {"x": 0.0, "y": 3058.3, "width": 2360.0, "height": 186.7},
+      "bbox_normalized": {"x": 0.0, "y": 0.9425, "width": 1.0, "height": 0.0575},
+      "data": {
+        "printed_page_number": 81,
+        "skill_title": "Use Past Tense Verbs",
+        "ccls_code": "CCLS 1.1e",
+        "copyright_text": "© Evan-Moor Corp. • EMC 2881 • Language Fundamentals",
+        "parity": "odd"
+      }
+    }
+  ],
+  "verification": {
+    "ocr_status": "verified",
+    "layout_status": "verified",
+    "visual_status": "pending",
+    "overall_status": "in_progress"
+  }
+}

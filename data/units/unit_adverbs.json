@@ -1,0 +1,65 @@
+{
+  "unit_id": "ADVERBS",
+  "unit_name": "Adverbs",
+  "subject_area": "GRAMMAR",
+  "page_start": 93,
+  "page_end": 96,
+  "standards": [],
+  "page_ids": [
+    "LF_G1_PDF_093",
+    "LF_G1_PDF_094",
+    "LF_G1_PDF_095",
+    "LF_G1_PDF_096"
+  ],
+  "review_page_ids": [],
+  "lessons": [
+    {
+      "page_id": "LF_G1_PDF_093",
+      "physical_pdf_page": 93,
+      "printed_page_number": 93,
+      "subject_area": "GRAMMAR",
+      "unit_id": "ADVERBS",
+      "unit_name": "Adverbs",
+      "badge_label": "1",
+      "skill_title": "Identify Adverbs That Tell How",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_094",
+      "physical_pdf_page": 94,
+      "printed_page_number": 94,
+      "subject_area": "GRAMMAR",
+      "unit_id": "ADVERBS",
+      "unit_name": "Adverbs",
+      "badge_label": "2",
+      "skill_title": "Identify Adverbs That Tell When",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_095",
+      "physical_pdf_page": 95,
+      "printed_page_number": 95,
+      "subject_area": "GRAMMAR",
+      "unit_id": "ADVERBS",
+      "unit_name": "Adverbs",
+      "badge_label": "3",
+      "skill_title": "Identify Adverbs That Tell Where",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_096",
+      "physical_pdf_page": 96,
+      "printed_page_number": 96,
+      "subject_area": "GRAMMAR",
+      "unit_id": "ADVERBS",
+      "unit_name": "Adverbs",
+      "badge_label": "4",
+      "skill_title": "Form Adverbs with ly",
+      "ccls_code": null,
+      "is_review": false
+    }
+  ]
+}

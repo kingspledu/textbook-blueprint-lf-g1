@@ -1,0 +1,451 @@
+{
+  "page_id": "LF_G1_PDF_092",
+  "physical_pdf_page": 92,
+  "printed_page_number": 92,
+  "parity": "even",
+  "section_id": "MAIN_CONTENT",
+  "unit_id": "VERBS",
+  "page_type": "skill_fill_blank_baseword",
+  "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+  "source_asset_id": "SOURCE_PAGE_092",
+  "page_dimensions": {
+    "width_pt": 566.4,
+    "height_pt": 778.8,
+    "width_mm": 199.81,
+    "height_mm": 274.74
+  },
+  "learning_objectives": [
+    {
+      "skill_id": "VERBS_17",
+      "skill_name": "Use Noun-Verb Agreement",
+      "learning_objective": "Add -s or -es to verbs ending in ch or sh for singular noun-verb agreement."
+    }
+  ],
+  "standards": [],
+  "reading_order": [
+    "COMP_092_HEADER",
+    "COMP_092_CONCEPT",
+    "COMP_092_INST",
+    "COMP_092_Q1",
+    "COMP_092_Q2",
+    "COMP_092_Q3",
+    "COMP_092_Q4",
+    "COMP_092_Q5",
+    "COMP_092_Q6",
+    "COMP_092_ILLUS",
+    "COMP_092_FOOTER"
+  ],
+  "components": [
+    {
+      "component_id": "COMP_092_HEADER",
+      "component_type": "skill_header",
+      "bbox_pt": {
+        "x": 0,
+        "y": 0,
+        "width": 566.4,
+        "height": 80
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 0,
+        "width": 2360,
+        "height": 333
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 0.1026
+      },
+      "data": {
+        "unit_name": "Verbs",
+        "badge_text": "17",
+        "show_name_line": true
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_092_CONCEPT",
+      "component_type": "concept_box",
+      "bbox_pt": {
+        "x": 18,
+        "y": 65,
+        "width": 520,
+        "height": 142
+      },
+      "bbox_px": {
+        "x": 75,
+        "y": 271,
+        "width": 2167,
+        "height": 592
+      },
+      "bbox_normalized": {
+        "x": 0.0318,
+        "y": 0.0835,
+        "width": 0.9182,
+        "height": 0.1824
+      },
+      "data": {
+        "rules": [
+          {
+            "text": {
+              "raw_ocr_text": "When a verb ends in ch or sh, add es instead of s.",
+              "verified_text": "When a verb ends in ch or sh, add es instead of s.",
+              "normalized_text": "When a verb ends in ch or sh, add es instead of s.",
+              "verification_status": "verified",
+              "verification_method": "direct_visual_inspection_against_300dpi_scan"
+            },
+            "bold_words": [
+              "ch",
+              "sh",
+              "es",
+              "s"
+            ]
+          }
+        ],
+        "example_table": {
+          "columns": [
+            {
+              "header": "Add s",
+              "rows": [
+                {
+                  "sentence": "The diver swims down.",
+                  "bold_word": "swims"
+                },
+                {
+                  "sentence": "A rocket climbs up.",
+                  "bold_word": "climbs"
+                },
+                {
+                  "sentence": "The star glows.",
+                  "bold_word": "glows"
+                }
+              ]
+            },
+            {
+              "header": "Add es",
+              "rows": [
+                {
+                  "sentence": "The wave splashes us.",
+                  "bold_word": "splashes"
+                },
+                {
+                  "sentence": "He watches the moon.",
+                  "bold_word": "watches"
+                },
+                {
+                  "sentence": "The ship launches fast.",
+                  "bold_word": "launches"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "content_slot_ids": [
+        "SLOT_092_RULE",
+        "SLOT_092_TABLE"
+      ]
+    },
+    {
+      "component_id": "COMP_092_INST",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 18,
+        "y": 228,
+        "width": 520,
+        "height": 22
+      },
+      "bbox_px": {
+        "x": 75,
+        "y": 950,
+        "width": 2167,
+        "height": 92
+      },
+      "bbox_normalized": {
+        "x": 0.0318,
+        "y": 0.2928,
+        "width": 0.9182,
+        "height": 0.0284
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Read the sentence. Add s or es to the verb to finish the sentence.",
+          "verified_text": "Read the sentence. Add s or es to the verb to finish the sentence.",
+          "normalized_text": "Read the sentence. Add s or es to the verb to finish the sentence.",
+          "verification_status": "verified",
+          "verification_method": "direct_visual_inspection_against_300dpi_scan"
+        },
+        "bold_spans": [
+          "s",
+          "es"
+        ]
+      },
+      "content_slot_ids": [
+        "SLOT_092_INST"
+      ]
+    },
+    {
+      "component_id": "COMP_092_Q1",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 274,
+        "width": 480,
+        "height": 42
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1142,
+        "width": 2000,
+        "height": 175
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.3519,
+        "width": 0.8475,
+        "height": 0.0539
+      },
+      "data": {
+        "question_id": "PAGE_092_Q01",
+        "item_number": 1,
+        "prefix": "A dolphin",
+        "base_word": "leap",
+        "suffix": "over the blue wave.",
+        "blank_width_pt": 140
+      },
+      "content_slot_ids": [
+        "SLOT_092_Q01"
+      ]
+    },
+    {
+      "component_id": "COMP_092_Q2",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 340,
+        "width": 480,
+        "height": 42
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1417,
+        "width": 2000,
+        "height": 175
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.4367,
+        "width": 0.8475,
+        "height": 0.0539
+      },
+      "data": {
+        "question_id": "PAGE_092_Q02",
+        "item_number": 2,
+        "prefix": "The rover",
+        "base_word": "search",
+        "suffix": "for water on Mars.",
+        "blank_width_pt": 140
+      },
+      "content_slot_ids": [
+        "SLOT_092_Q02"
+      ]
+    },
+    {
+      "component_id": "COMP_092_Q3",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 404,
+        "width": 480,
+        "height": 42
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1683,
+        "width": 2000,
+        "height": 175
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.5186,
+        "width": 0.8475,
+        "height": 0.0539
+      },
+      "data": {
+        "question_id": "PAGE_092_Q03",
+        "item_number": 3,
+        "prefix": "A sea otter",
+        "base_word": "crack",
+        "suffix": "a clam shell.",
+        "blank_width_pt": 140
+      },
+      "content_slot_ids": [
+        "SLOT_092_Q03"
+      ]
+    },
+    {
+      "component_id": "COMP_092_Q4",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 470,
+        "width": 480,
+        "height": 42
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1958,
+        "width": 2000,
+        "height": 175
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.6034,
+        "width": 0.8475,
+        "height": 0.0539
+      },
+      "data": {
+        "question_id": "PAGE_092_Q04",
+        "item_number": 4,
+        "prefix": "The pilot",
+        "base_word": "watch",
+        "suffix": "the glowing stars.",
+        "blank_width_pt": 140
+      },
+      "content_slot_ids": [
+        "SLOT_092_Q04"
+      ]
+    },
+    {
+      "component_id": "COMP_092_Q5",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 536,
+        "width": 300,
+        "height": 42
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 2233,
+        "width": 1250,
+        "height": 175
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.6881,
+        "width": 0.5297,
+        "height": 0.0539
+      },
+      "data": {
+        "question_id": "PAGE_092_Q05",
+        "item_number": 5,
+        "prefix": "A warm wave",
+        "base_word": "wash",
+        "suffix": "by.",
+        "blank_width_pt": 140
+      },
+      "content_slot_ids": [
+        "SLOT_092_Q05"
+      ]
+    },
+    {
+      "component_id": "COMP_092_Q6",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 602,
+        "width": 340,
+        "height": 42
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 2508,
+        "width": 1417,
+        "height": 175
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.7729,
+        "width": 0.6004,
+        "height": 0.0539
+      },
+      "data": {
+        "question_id": "PAGE_092_Q06",
+        "item_number": 6,
+        "prefix": "The comet",
+        "base_word": "flash",
+        "suffix": "past.",
+        "blank_width_pt": 140
+      },
+      "content_slot_ids": [
+        "SLOT_092_Q06"
+      ]
+    },
+    {
+      "component_id": "COMP_092_ILLUS",
+      "component_type": "illustration_box",
+      "bbox_pt": {
+        "x": 302,
+        "y": 515,
+        "width": 242,
+        "height": 222
+      },
+      "bbox_px": {
+        "x": 1258,
+        "y": 2146,
+        "width": 1008,
+        "height": 925
+      },
+      "bbox_normalized": {
+        "x": 0.5331,
+        "y": 0.6613,
+        "width": 0.4271,
+        "height": 0.2851
+      },
+      "data": {
+        "asset_id": "PLACEHOLDER_DOLPHIN",
+        "caption_or_description": "[New Art: Dolphin leaping under starry sky]"
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_092_FOOTER",
+      "component_type": "skill_footer",
+      "bbox_pt": {
+        "x": 0,
+        "y": 734,
+        "width": 566.4,
+        "height": 44.8
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 3058,
+        "width": 2360,
+        "height": 187
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.9424,
+        "width": 1.0,
+        "height": 0.0576
+      },
+      "data": {
+        "printed_page_number": 92,
+        "skill_title": "Use Noun-Verb Agreement",
+        "ccls_code": null,
+        "copyright_text": "Language Fundamentals • Edition-Matched Demo • Ocean & Space",
+        "parity": "even"
+      },
+      "content_slot_ids": []
+    }
+  ],
+  "asset_refs": [],
+  "verification": {
+    "ocr_status": "verified",
+    "layout_status": "verified",
+    "visual_status": "verified",
+    "overall_status": "passed"
+  }
+}

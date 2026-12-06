@@ -1,0 +1,551 @@
+{
+  "page_id": "LF_G1_PDF_102",
+  "physical_pdf_page": 102,
+  "printed_page_number": 102,
+  "parity": "even",
+  "section_id": "MAIN_CONTENT",
+  "unit_id": "SENTENCES",
+  "page_type": "skill_mixed_circle_wordbank",
+  "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+  "source_asset_id": "SOURCE_PAGE_102",
+  "page_dimensions": {
+    "width_pt": 566.4,
+    "height_pt": 778.8,
+    "width_mm": 199.81,
+    "height_mm": 274.74
+  },
+  "learning_objectives": [
+    {
+      "skill_id": "SENTENCES_01",
+      "skill_name": "Identify Sentences",
+      "learning_objective": "Distinguish complete sentences from sentence fragments and complete sentences using a word bank."
+    }
+  ],
+  "standards": [],
+  "reading_order": [
+    "COMP_102_HEADER",
+    "COMP_102_CONCEPT",
+    "COMP_102_INST1",
+    "COMP_102_Q1",
+    "COMP_102_Q2",
+    "COMP_102_Q3",
+    "COMP_102_Q4",
+    "COMP_102_Q5",
+    "COMP_102_Q6",
+    "COMP_102_ILLUS",
+    "COMP_102_INST2",
+    "COMP_102_WB",
+    "COMP_102_Q7",
+    "COMP_102_Q8",
+    "COMP_102_FOOTER"
+  ],
+  "components": [
+    {
+      "component_id": "COMP_102_HEADER",
+      "component_type": "skill_header",
+      "bbox_pt": {
+        "x": 0,
+        "y": 0,
+        "width": 566.4,
+        "height": 80
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 0,
+        "width": 2360,
+        "height": 333
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 0.1026
+      },
+      "data": {
+        "unit_name": "Sentences",
+        "badge_text": "1",
+        "show_name_line": true
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_102_CONCEPT",
+      "component_type": "concept_box",
+      "bbox_pt": {
+        "x": 17,
+        "y": 66,
+        "width": 518,
+        "height": 126
+      },
+      "bbox_px": {
+        "x": 71,
+        "y": 275,
+        "width": 2158,
+        "height": 525
+      },
+      "bbox_normalized": {
+        "x": 0.0301,
+        "y": 0.0847,
+        "width": 0.9144,
+        "height": 0.1618
+      },
+      "data": {
+        "rules": [
+          {
+            "text": {
+              "raw_ocr_text": "A sentence tells a complete thought or idea.",
+              "verified_text": "A sentence tells a complete thought or idea.",
+              "normalized_text": "A sentence tells a complete thought or idea.",
+              "verification_status": "verified",
+              "verification_method": "direct_visual_inspection_against_300dpi_scan"
+            },
+            "bold_words": [
+              "sentence"
+            ]
+          }
+        ],
+        "example_table": {
+          "columns": [
+            {
+              "header": "This is a sentence.",
+              "rows": [
+                {
+                  "sentence": "The ship has sails.",
+                  "bold_word": null
+                },
+                {
+                  "sentence": "We see stars at night.",
+                  "bold_word": null
+                }
+              ]
+            },
+            {
+              "header": "This is not a sentence.",
+              "rows": [
+                {
+                  "sentence": "The big ship.",
+                  "bold_word": null
+                },
+                {
+                  "sentence": "At night.",
+                  "bold_word": null
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "content_slot_ids": [
+        "SLOT_102_RULE",
+        "SLOT_102_TABLE"
+      ]
+    },
+    {
+      "component_id": "COMP_102_INST1",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 17,
+        "y": 214,
+        "width": 240,
+        "height": 22
+      },
+      "bbox_px": {
+        "x": 71,
+        "y": 892,
+        "width": 1000,
+        "height": 92
+      },
+      "bbox_normalized": {
+        "x": 0.0301,
+        "y": 0.2749,
+        "width": 0.4237,
+        "height": 0.0284
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Circle the sentences.",
+          "verified_text": "Circle the sentences.",
+          "normalized_text": "Circle the sentences.",
+          "verification_status": "verified",
+          "verification_method": "direct_visual_inspection_against_300dpi_scan"
+        }
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_102_Q1",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 258,
+        "width": 220,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1075,
+        "width": 917,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.3313,
+        "width": 0.3886,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_102_Q01",
+        "item_number": 1,
+        "text": "The ocean is deep."
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q01"
+      ]
+    },
+    {
+      "component_id": "COMP_102_Q2",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 300,
+        "width": 220,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1250,
+        "width": 917,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.3852,
+        "width": 0.3886,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_102_Q02",
+        "item_number": 2,
+        "text": "Under the waves."
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q02"
+      ]
+    },
+    {
+      "component_id": "COMP_102_Q3",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 344,
+        "width": 240,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1433,
+        "width": 1000,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.4416,
+        "width": 0.4237,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_102_Q03",
+        "item_number": 3,
+        "text": "Our rocket flies high."
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q03"
+      ]
+    },
+    {
+      "component_id": "COMP_102_Q4",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 388,
+        "width": 220,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1617,
+        "width": 917,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.4983,
+        "width": 0.3886,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_102_Q04",
+        "item_number": 4,
+        "text": "Shiny moon rocks."
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q04"
+      ]
+    },
+    {
+      "component_id": "COMP_102_Q5",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 432,
+        "width": 220,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1800,
+        "width": 917,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.5547,
+        "width": 0.3886,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_102_Q05",
+        "item_number": 5,
+        "text": "The dolphins jump."
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q05"
+      ]
+    },
+    {
+      "component_id": "COMP_102_Q6",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 476,
+        "width": 220,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 1983,
+        "width": 917,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.6111,
+        "width": 0.3886,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_102_Q06",
+        "item_number": 6,
+        "text": "In the dark sky."
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q06"
+      ]
+    },
+    {
+      "component_id": "COMP_102_ILLUS",
+      "component_type": "illustration_box",
+      "bbox_pt": {
+        "x": 268,
+        "y": 210,
+        "width": 266,
+        "height": 308
+      },
+      "bbox_px": {
+        "x": 1117,
+        "y": 875,
+        "width": 1108,
+        "height": 1283
+      },
+      "bbox_normalized": {
+        "x": 0.4733,
+        "y": 0.2696,
+        "width": 0.4695,
+        "height": 0.3954
+      },
+      "data": {
+        "asset_id": "PLACEHOLDER_SPACE",
+        "caption_or_description": "[New Art: Planet, rocket, ocean wave, submarine]"
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_102_INST2",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 17,
+        "y": 526,
+        "width": 480,
+        "height": 22
+      },
+      "bbox_px": {
+        "x": 71,
+        "y": 2192,
+        "width": 2000,
+        "height": 92
+      },
+      "bbox_normalized": {
+        "x": 0.0301,
+        "y": 0.6755,
+        "width": 0.8475,
+        "height": 0.0284
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Write a word from the box to make a sentence.",
+          "verified_text": "Write a word from the box to make a sentence.",
+          "normalized_text": "Write a word from the box to make a sentence.",
+          "verification_status": "verified",
+          "verification_method": "ai_generated_edition_matched"
+        }
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_102_WB",
+      "component_type": "word_bank_box",
+      "bbox_pt": {
+        "x": 138,
+        "y": 554,
+        "width": 284,
+        "height": 34
+      },
+      "bbox_px": {
+        "x": 575,
+        "y": 2308,
+        "width": 1183,
+        "height": 142
+      },
+      "bbox_normalized": {
+        "x": 0.2436,
+        "y": 0.7112,
+        "width": 0.5013,
+        "height": 0.0438
+      },
+      "data": {
+        "words": [
+          "moon",
+          "whale",
+          "rocket",
+          "coral"
+        ]
+      },
+      "content_slot_ids": [
+        "SLOT_102_WORDBANK"
+      ]
+    },
+    {
+      "component_id": "COMP_102_Q7",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 38,
+        "y": 616,
+        "width": 450,
+        "height": 28
+      },
+      "bbox_px": {
+        "x": 158,
+        "y": 2567,
+        "width": 1875,
+        "height": 117
+      },
+      "bbox_normalized": {
+        "x": 0.0669,
+        "y": 0.7911,
+        "width": 0.7945,
+        "height": 0.0361
+      },
+      "data": {
+        "question_id": "PAGE_102_Q07",
+        "item_number": 7,
+        "prefix": "The huge blue",
+        "base_word": null,
+        "suffix": "swims.",
+        "blank_width_pt": 148
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q07"
+      ]
+    },
+    {
+      "component_id": "COMP_102_Q8",
+      "component_type": "fill_blank_baseword_item",
+      "bbox_pt": {
+        "x": 38,
+        "y": 660,
+        "width": 450,
+        "height": 28
+      },
+      "bbox_px": {
+        "x": 158,
+        "y": 2750,
+        "width": 1875,
+        "height": 117
+      },
+      "bbox_normalized": {
+        "x": 0.0669,
+        "y": 0.8475,
+        "width": 0.7945,
+        "height": 0.0361
+      },
+      "data": {
+        "question_id": "PAGE_102_Q08",
+        "item_number": 8,
+        "prefix": "Our shiny",
+        "base_word": null,
+        "suffix": "lands.",
+        "blank_width_pt": 148
+      },
+      "content_slot_ids": [
+        "SLOT_102_Q08"
+      ]
+    },
+    {
+      "component_id": "COMP_102_FOOTER",
+      "component_type": "skill_footer",
+      "bbox_pt": {
+        "x": 0,
+        "y": 734,
+        "width": 566.4,
+        "height": 44.8
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 3058,
+        "width": 2360,
+        "height": 187
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.9424,
+        "width": 1.0,
+        "height": 0.0576
+      },
+      "data": {
+        "printed_page_number": 102,
+        "skill_title": "Identify Sentences",
+        "ccls_code": null,
+        "copyright_text": "Language Fundamentals • Edition-Matched Demo • Ocean & Space",
+        "parity": "even"
+      },
+      "content_slot_ids": []
+    }
+  ],
+  "asset_refs": [],
+  "verification": {
+    "ocr_status": "verified",
+    "layout_status": "verified",
+    "visual_status": "verified",
+    "overall_status": "passed"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "unit_id": "USAGE",
+  "unit_name": "Usage",
+  "subject_area": "USAGE",
+  "page_start": 161,
+  "page_end": 165,
+  "standards": [],
+  "page_ids": [
+    "LF_G1_PDF_161",
+    "LF_G1_PDF_162",
+    "LF_G1_PDF_163",
+    "LF_G1_PDF_164",
+    "LF_G1_PDF_165"
+  ],
+  "review_page_ids": [],
+  "lessons": [
+    {
+      "page_id": "LF_G1_PDF_161",
+      "physical_pdf_page": 161,
+      "printed_page_number": 161,
+      "subject_area": "USAGE",
+      "unit_id": "USAGE",
+      "unit_name": "Usage",
+      "badge_label": "1",
+      "skill_title": "Identify Double Negatives",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_162",
+      "physical_pdf_page": 162,
+      "printed_page_number": 162,
+      "subject_area": "USAGE",
+      "unit_id": "USAGE",
+      "unit_name": "Usage",
+      "badge_label": "2",
+      "skill_title": "Identify Double Negatives",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_163",
+      "physical_pdf_page": 163,
+      "printed_page_number": 163,
+      "subject_area": "USAGE",
+      "unit_id": "USAGE",
+      "unit_name": "Usage",
+      "badge_label": "3",
+      "skill_title": "Use Articles",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_164",
+      "physical_pdf_page": 164,
+      "printed_page_number": 164,
+      "subject_area": "USAGE",
+      "unit_id": "USAGE",
+      "unit_name": "Usage",
+      "badge_label": "4",
+      "skill_title": "Use Commonly Confused Words",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_165",
+      "physical_pdf_page": 165,
+      "printed_page_number": 165,
+      "subject_area": "USAGE",
+      "unit_id": "USAGE",
+      "unit_name": "Usage",
+      "badge_label": "5",
+      "skill_title": "Use Commonly Confused Words",
+      "ccls_code": null,
+      "is_review": false
+    }
+  ]
+}

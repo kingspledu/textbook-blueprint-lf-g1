@@ -1,0 +1,217 @@
+{
+  "structural_pilot": {
+    "phase": "PHASE_2_STRUCTURAL_VALIDATION",
+    "validated_at": "2026-12-06T12:35:39.058632+00:00",
+    "pages_validated": 5,
+    "components_registered": 12,
+    "templates_registered": 7,
+    "assets_validated": 7,
+    "questions_linked": 30,
+    "answers_validated": 30,
+    "error_count": 0,
+    "status": "passed",
+    "errors": []
+  },
+  "structural_full": {
+    "phase": "PHASE_8_FULL_QA",
+    "validated_at": "2026-12-06T12:50:32.691380+00:00",
+    "total_digitized_pages": 270,
+    "schema_validation_errors": 0,
+    "schema_errors_sample": [],
+    "pdf_postflight": [
+      {
+        "file": "output/final_pdf/LF_G1_pilot_5pages.pdf",
+        "exists": true,
+        "page_count": 5,
+        "expected_pages": 5,
+        "distinct_sizes_pt": [
+          [
+            566.4,
+            778.8
+          ]
+        ],
+        "size_match_edition": true,
+        "status": "passed"
+      },
+      {
+        "file": "output/final_pdf/LF_G1_new_theme_edition_matched.pdf",
+        "exists": true,
+        "page_count": 7,
+        "expected_pages": 7,
+        "distinct_sizes_pt": [
+          [
+            566.4,
+            778.8
+          ]
+        ],
+        "size_match_edition": true,
+        "status": "passed"
+      },
+      {
+        "file": "output/final_pdf/LF_G1_independent_repro_test.pdf",
+        "exists": true,
+        "page_count": 1,
+        "expected_pages": 1,
+        "distinct_sizes_pt": [
+          [
+            566.4,
+            778.8
+          ]
+        ],
+        "size_match_edition": true,
+        "status": "passed"
+      }
+    ],
+    "api_smoke_test": {
+      "status": "passed",
+      "endpoints_tested": 13,
+      "details": {
+        "/api/book": {
+          "http_status": 200,
+          "keys": [
+            "metadata",
+            "architecture",
+            "manifest",
+            "toc_count"
+          ]
+        },
+        "/api/pages": {
+          "http_status": 200,
+          "keys": [
+            "total",
+            "pages"
+          ]
+        },
+        "/api/pages/016": {
+          "http_status": 200,
+          "keys": [
+            "page_id",
+            "physical_pdf_page",
+            "printed_page_number",
+            "parity",
+            "section_id"
+          ]
+        },
+        "/api/units": {
+          "http_status": 200,
+          "keys": [
+            "total",
+            "units"
+          ]
+        },
+        "/api/units/nouns": {
+          "http_status": 200,
+          "keys": [
+            "unit_id",
+            "unit_name",
+            "subject_area",
+            "page_start",
+            "page_end"
+          ]
+        },
+        "/api/templates": {
+          "http_status": 200,
+          "keys": [
+            "templates_version",
+            "design_system_id",
+            "page_dimensions_pt",
+            "shared_chrome",
+            "templates"
+          ]
+        },
+        "/api/components": {
+          "http_status": 200,
+          "keys": [
+            "library_version",
+            "design_system_id",
+            "components"
+          ]
+        },
+        "/api/design": {
+          "http_status": 200,
+          "keys": [
+            "design_system_id",
+            "data_version",
+            "source_measurement_basis",
+            "page",
+            "margins_pt"
+          ]
+        },
+        "/api/standards": {
+          "http_status": 200,
+          "keys": [
+            "learning_structure",
+            "standards",
+            "review_map"
+          ]
+        },
+        "/api/search?q=noun": {
+          "http_status": 200,
+          "keys": [
+            "query",
+            "total",
+            "hits"
+          ]
+        },
+        "/api/assets": {
+          "http_status": 200,
+          "keys": [
+            "book_id",
+            "copyright_holder_observed",
+            "selected_mode",
+            "policy",
+            "assets"
+          ]
+        },
+        "/api/answers": {
+          "http_status": 200,
+          "keys": [
+            "pilot",
+            "master"
+          ]
+        },
+        "/api/export/reference-package": {
+          "http_status": 200,
+          "keys": [
+            "package_version",
+            "book_metadata",
+            "book_architecture",
+            "design_tokens",
+            "page_templates"
+          ]
+        }
+      }
+    },
+    "overall_status": "passed"
+  },
+  "ocr_report": {
+    "phase": "PHASE_4_OCR_270_PAGES",
+    "generated_at": "2026-12-06T12:49:01.187394+00:00",
+    "total_pages": 270,
+    "ocr_files_found": 270,
+    "verified_pages": 5,
+    "machine_extracted_pages": 265,
+    "needs_review_pages": 0,
+    "total_lines": 13550,
+    "total_chars": 263735,
+    "status": "passed"
+  },
+  "content_report": {
+    "phase": "PHASE_6_CONTENT_VALIDATION",
+    "validated_at": "2026-12-06T12:46:17.405996+00:00",
+    "pages_checked": 5,
+    "questions_checked": 30,
+    "issue_count": 0,
+    "status": "passed",
+    "issues": []
+  },
+  "phase9_report": {
+    "phase": "PHASE_6_CONTENT_VALIDATION",
+    "validated_at": "2026-12-06T12:49:43.161433+00:00",
+    "pages_checked": 1,
+    "questions_checked": 5,
+    "issue_count": 0,
+    "status": "passed",
+    "issues": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "rules_version": "2.0.0",
+  "patterns": [
+    {"template_id": "SKILL_PICTURE_CHOICE_2X2_V1", "question_count": 4, "options_per_question": 2, "answer_type": "multiple_choice"},
+    {"template_id": "SKILL_SENTENCE_REWRITE_V1", "question_count": 5, "modeled_first_item": true, "answer_type": "short_text"},
+    {"template_id": "SKILL_FILL_BLANK_BASEWORD_V1", "question_count": 6, "base_word_cue": true, "answer_type": "short_text"},
+    {"template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1", "question_count": 8, "parts": 2, "word_bank_size": 4, "answer_type": "mixed"},
+    {"template_id": "REVIEW_MULTI_SECTION_V1", "question_count": 7, "parts": 3, "has_concept_box": false, "answer_type": "mixed"}
+  ]
+}

@@ -1,0 +1,1337 @@
+{
+  "book_id": "LF_G1",
+  "title": "Language Fundamentals",
+  "grade_level": "Grade 1",
+  "total_physical_pages": 270,
+  "sections": {
+    "FRONT_MATTER": {
+      "pdf_start": 1,
+      "pdf_end": 10,
+      "pages": 10
+    },
+    "MAIN_CONTENT": {
+      "pdf_start": 11,
+      "pdf_end": 214,
+      "pages": 204,
+      "review_pages_count": 29
+    },
+    "ANSWER_KEY": {
+      "pdf_start": 215,
+      "pdf_end": 264,
+      "pages": 50
+    },
+    "DAILY_LANGUAGE_REVIEW_SAMPLE": {
+      "pdf_start": 265,
+      "pdf_end": 270,
+      "pages": 6
+    }
+  },
+  "units": [
+    {
+      "unit_id": "HANDWRITING",
+      "unit_name": "Print Alphabet",
+      "subject_area": "HANDWRITING",
+      "page_start": 11,
+      "page_end": 15,
+      "standards": [
+        "CCLS 1.1a"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_011",
+        "LF_G1_PDF_012",
+        "LF_G1_PDF_013",
+        "LF_G1_PDF_014",
+        "LF_G1_PDF_015"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_015"
+      ]
+    },
+    {
+      "unit_id": "NOUNS",
+      "unit_name": "Nouns",
+      "subject_area": "GRAMMAR",
+      "page_start": 16,
+      "page_end": 38,
+      "standards": [
+        "CCLS 1.1b",
+        "CCLS 1.1c"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_016",
+        "LF_G1_PDF_017",
+        "LF_G1_PDF_018",
+        "LF_G1_PDF_019",
+        "LF_G1_PDF_020",
+        "LF_G1_PDF_021",
+        "LF_G1_PDF_022",
+        "LF_G1_PDF_023",
+        "LF_G1_PDF_024",
+        "LF_G1_PDF_025",
+        "LF_G1_PDF_026",
+        "LF_G1_PDF_027",
+        "LF_G1_PDF_028",
+        "LF_G1_PDF_029",
+        "LF_G1_PDF_030",
+        "LF_G1_PDF_031",
+        "LF_G1_PDF_032",
+        "LF_G1_PDF_033",
+        "LF_G1_PDF_034",
+        "LF_G1_PDF_035",
+        "LF_G1_PDF_036",
+        "LF_G1_PDF_037",
+        "LF_G1_PDF_038"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_022",
+        "LF_G1_PDF_028",
+        "LF_G1_PDF_034",
+        "LF_G1_PDF_038"
+      ]
+    },
+    {
+      "unit_id": "ADJECTIVES",
+      "unit_name": "Adjectives",
+      "subject_area": "GRAMMAR",
+      "page_start": 39,
+      "page_end": 60,
+      "standards": [
+        "CCLS 1.1f",
+        "CCLS 1.1h"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_039",
+        "LF_G1_PDF_040",
+        "LF_G1_PDF_041",
+        "LF_G1_PDF_042",
+        "LF_G1_PDF_043",
+        "LF_G1_PDF_044",
+        "LF_G1_PDF_045",
+        "LF_G1_PDF_046",
+        "LF_G1_PDF_047",
+        "LF_G1_PDF_048",
+        "LF_G1_PDF_049",
+        "LF_G1_PDF_050",
+        "LF_G1_PDF_051",
+        "LF_G1_PDF_052",
+        "LF_G1_PDF_053",
+        "LF_G1_PDF_054",
+        "LF_G1_PDF_055",
+        "LF_G1_PDF_056",
+        "LF_G1_PDF_057",
+        "LF_G1_PDF_058",
+        "LF_G1_PDF_059",
+        "LF_G1_PDF_060"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_049",
+        "LF_G1_PDF_052",
+        "LF_G1_PDF_055"
+      ]
+    },
+    {
+      "unit_id": "PRONOUNS",
+      "unit_name": "Pronouns",
+      "subject_area": "GRAMMAR",
+      "page_start": 61,
+      "page_end": 74,
+      "standards": [
+        "CCLS 1.1d"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_061",
+        "LF_G1_PDF_062",
+        "LF_G1_PDF_063",
+        "LF_G1_PDF_064",
+        "LF_G1_PDF_065",
+        "LF_G1_PDF_066",
+        "LF_G1_PDF_067",
+        "LF_G1_PDF_068",
+        "LF_G1_PDF_069",
+        "LF_G1_PDF_070",
+        "LF_G1_PDF_071",
+        "LF_G1_PDF_072",
+        "LF_G1_PDF_073",
+        "LF_G1_PDF_074"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_068",
+        "LF_G1_PDF_071",
+        "LF_G1_PDF_074"
+      ]
+    },
+    {
+      "unit_id": "VERBS",
+      "unit_name": "Verbs",
+      "subject_area": "GRAMMAR",
+      "page_start": 75,
+      "page_end": 92,
+      "standards": [
+        "CCLS 1.1e"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_075",
+        "LF_G1_PDF_076",
+        "LF_G1_PDF_077",
+        "LF_G1_PDF_078",
+        "LF_G1_PDF_079",
+        "LF_G1_PDF_080",
+        "LF_G1_PDF_081",
+        "LF_G1_PDF_082",
+        "LF_G1_PDF_083",
+        "LF_G1_PDF_084",
+        "LF_G1_PDF_085",
+        "LF_G1_PDF_086",
+        "LF_G1_PDF_087",
+        "LF_G1_PDF_088",
+        "LF_G1_PDF_089",
+        "LF_G1_PDF_090",
+        "LF_G1_PDF_091",
+        "LF_G1_PDF_092"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_086"
+      ]
+    },
+    {
+      "unit_id": "ADVERBS",
+      "unit_name": "Adverbs",
+      "subject_area": "GRAMMAR",
+      "page_start": 93,
+      "page_end": 96,
+      "standards": [],
+      "page_ids": [
+        "LF_G1_PDF_093",
+        "LF_G1_PDF_094",
+        "LF_G1_PDF_095",
+        "LF_G1_PDF_096"
+      ],
+      "review_page_ids": []
+    },
+    {
+      "unit_id": "PREPOSITIONS",
+      "unit_name": "Prepositions",
+      "subject_area": "GRAMMAR",
+      "page_start": 97,
+      "page_end": 101,
+      "standards": [
+        "CCLS 1.1i"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_097",
+        "LF_G1_PDF_098",
+        "LF_G1_PDF_099",
+        "LF_G1_PDF_100",
+        "LF_G1_PDF_101"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_101"
+      ]
+    },
+    {
+      "unit_id": "SENTENCES",
+      "unit_name": "Sentences",
+      "subject_area": "GRAMMAR",
+      "page_start": 102,
+      "page_end": 127,
+      "standards": [
+        "CCLS 1.1j",
+        "CCLS 1.1g"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_102",
+        "LF_G1_PDF_103",
+        "LF_G1_PDF_104",
+        "LF_G1_PDF_105",
+        "LF_G1_PDF_106",
+        "LF_G1_PDF_107",
+        "LF_G1_PDF_108",
+        "LF_G1_PDF_109",
+        "LF_G1_PDF_110",
+        "LF_G1_PDF_111",
+        "LF_G1_PDF_112",
+        "LF_G1_PDF_113",
+        "LF_G1_PDF_114",
+        "LF_G1_PDF_115",
+        "LF_G1_PDF_116",
+        "LF_G1_PDF_117",
+        "LF_G1_PDF_118",
+        "LF_G1_PDF_119",
+        "LF_G1_PDF_120",
+        "LF_G1_PDF_121",
+        "LF_G1_PDF_122",
+        "LF_G1_PDF_123",
+        "LF_G1_PDF_124",
+        "LF_G1_PDF_125",
+        "LF_G1_PDF_126",
+        "LF_G1_PDF_127"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_120",
+        "LF_G1_PDF_121",
+        "LF_G1_PDF_124",
+        "LF_G1_PDF_127"
+      ]
+    },
+    {
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "subject_area": "MECHANICS",
+      "page_start": 128,
+      "page_end": 141,
+      "standards": [
+        "CCLS 1.2a"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_128",
+        "LF_G1_PDF_129",
+        "LF_G1_PDF_130",
+        "LF_G1_PDF_131",
+        "LF_G1_PDF_132",
+        "LF_G1_PDF_133",
+        "LF_G1_PDF_134",
+        "LF_G1_PDF_135",
+        "LF_G1_PDF_136",
+        "LF_G1_PDF_137",
+        "LF_G1_PDF_138",
+        "LF_G1_PDF_139",
+        "LF_G1_PDF_140",
+        "LF_G1_PDF_141"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_138",
+        "LF_G1_PDF_141"
+      ]
+    },
+    {
+      "unit_id": "PUNCTUATION",
+      "unit_name": "Punctuation",
+      "subject_area": "MECHANICS",
+      "page_start": 142,
+      "page_end": 160,
+      "standards": [
+        "CCLS 1.2b",
+        "CCLS 1.2c"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_142",
+        "LF_G1_PDF_143",
+        "LF_G1_PDF_144",
+        "LF_G1_PDF_145",
+        "LF_G1_PDF_146",
+        "LF_G1_PDF_147",
+        "LF_G1_PDF_148",
+        "LF_G1_PDF_149",
+        "LF_G1_PDF_150",
+        "LF_G1_PDF_151",
+        "LF_G1_PDF_152",
+        "LF_G1_PDF_153",
+        "LF_G1_PDF_154",
+        "LF_G1_PDF_155",
+        "LF_G1_PDF_156",
+        "LF_G1_PDF_157",
+        "LF_G1_PDF_158",
+        "LF_G1_PDF_159",
+        "LF_G1_PDF_160"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_144",
+        "LF_G1_PDF_147",
+        "LF_G1_PDF_150"
+      ]
+    },
+    {
+      "unit_id": "USAGE",
+      "unit_name": "Usage",
+      "subject_area": "USAGE",
+      "page_start": 161,
+      "page_end": 165,
+      "standards": [],
+      "page_ids": [
+        "LF_G1_PDF_161",
+        "LF_G1_PDF_162",
+        "LF_G1_PDF_163",
+        "LF_G1_PDF_164",
+        "LF_G1_PDF_165"
+      ],
+      "review_page_ids": []
+    },
+    {
+      "unit_id": "VOCABULARY",
+      "unit_name": "Vocabulary",
+      "subject_area": "VOCABULARY",
+      "page_start": 166,
+      "page_end": 214,
+      "standards": [
+        "CCLS 1.5d",
+        "CCLS 1.4a",
+        "CCLS 1.4b",
+        "CCLS 1.4c",
+        "CCLS 1.5a",
+        "CCLS 1.5b",
+        "CCLS 1.5c"
+      ],
+      "page_ids": [
+        "LF_G1_PDF_166",
+        "LF_G1_PDF_167",
+        "LF_G1_PDF_168",
+        "LF_G1_PDF_169",
+        "LF_G1_PDF_170",
+        "LF_G1_PDF_171",
+        "LF_G1_PDF_172",
+        "LF_G1_PDF_173",
+        "LF_G1_PDF_174",
+        "LF_G1_PDF_175",
+        "LF_G1_PDF_176",
+        "LF_G1_PDF_177",
+        "LF_G1_PDF_178",
+        "LF_G1_PDF_179",
+        "LF_G1_PDF_180",
+        "LF_G1_PDF_181",
+        "LF_G1_PDF_182",
+        "LF_G1_PDF_183",
+        "LF_G1_PDF_184",
+        "LF_G1_PDF_185",
+        "LF_G1_PDF_186",
+        "LF_G1_PDF_187",
+        "LF_G1_PDF_188",
+        "LF_G1_PDF_189",
+        "LF_G1_PDF_190",
+        "LF_G1_PDF_191",
+        "LF_G1_PDF_192",
+        "LF_G1_PDF_193",
+        "LF_G1_PDF_194",
+        "LF_G1_PDF_195",
+        "LF_G1_PDF_196",
+        "LF_G1_PDF_197",
+        "LF_G1_PDF_198",
+        "LF_G1_PDF_199",
+        "LF_G1_PDF_200",
+        "LF_G1_PDF_201",
+        "LF_G1_PDF_202",
+        "LF_G1_PDF_203",
+        "LF_G1_PDF_204",
+        "LF_G1_PDF_205",
+        "LF_G1_PDF_206",
+        "LF_G1_PDF_207",
+        "LF_G1_PDF_208",
+        "LF_G1_PDF_209",
+        "LF_G1_PDF_210",
+        "LF_G1_PDF_211",
+        "LF_G1_PDF_212",
+        "LF_G1_PDF_213",
+        "LF_G1_PDF_214"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_178",
+        "LF_G1_PDF_191",
+        "LF_G1_PDF_197",
+        "LF_G1_PDF_202",
+        "LF_G1_PDF_206",
+        "LF_G1_PDF_210",
+        "LF_G1_PDF_214"
+      ]
+    }
+  ],
+  "answer_key_mapping": [
+    {
+      "answer_key_page_id": "LF_G1_PDF_215",
+      "physical_pdf_page": 215,
+      "printed_page_number": 215,
+      "covered_student_pages": [
+        "LF_G1_PDF_016",
+        "LF_G1_PDF_017",
+        "LF_G1_PDF_018",
+        "LF_G1_PDF_019"
+      ],
+      "covered_page_numbers": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_216",
+      "physical_pdf_page": 216,
+      "printed_page_number": 216,
+      "covered_student_pages": [
+        "LF_G1_PDF_020",
+        "LF_G1_PDF_021",
+        "LF_G1_PDF_022",
+        "LF_G1_PDF_023"
+      ],
+      "covered_page_numbers": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_217",
+      "physical_pdf_page": 217,
+      "printed_page_number": 217,
+      "covered_student_pages": [
+        "LF_G1_PDF_024",
+        "LF_G1_PDF_025",
+        "LF_G1_PDF_026",
+        "LF_G1_PDF_027"
+      ],
+      "covered_page_numbers": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_218",
+      "physical_pdf_page": 218,
+      "printed_page_number": 218,
+      "covered_student_pages": [
+        "LF_G1_PDF_028",
+        "LF_G1_PDF_029",
+        "LF_G1_PDF_030",
+        "LF_G1_PDF_031"
+      ],
+      "covered_page_numbers": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_219",
+      "physical_pdf_page": 219,
+      "printed_page_number": 219,
+      "covered_student_pages": [
+        "LF_G1_PDF_032",
+        "LF_G1_PDF_033",
+        "LF_G1_PDF_034",
+        "LF_G1_PDF_035"
+      ],
+      "covered_page_numbers": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_220",
+      "physical_pdf_page": 220,
+      "printed_page_number": 220,
+      "covered_student_pages": [
+        "LF_G1_PDF_036",
+        "LF_G1_PDF_037",
+        "LF_G1_PDF_038",
+        "LF_G1_PDF_039"
+      ],
+      "covered_page_numbers": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_221",
+      "physical_pdf_page": 221,
+      "printed_page_number": 221,
+      "covered_student_pages": [
+        "LF_G1_PDF_040",
+        "LF_G1_PDF_041",
+        "LF_G1_PDF_042",
+        "LF_G1_PDF_043"
+      ],
+      "covered_page_numbers": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_222",
+      "physical_pdf_page": 222,
+      "printed_page_number": 222,
+      "covered_student_pages": [
+        "LF_G1_PDF_044",
+        "LF_G1_PDF_045",
+        "LF_G1_PDF_046",
+        "LF_G1_PDF_047"
+      ],
+      "covered_page_numbers": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_223",
+      "physical_pdf_page": 223,
+      "printed_page_number": 223,
+      "covered_student_pages": [
+        "LF_G1_PDF_048",
+        "LF_G1_PDF_049",
+        "LF_G1_PDF_050",
+        "LF_G1_PDF_051"
+      ],
+      "covered_page_numbers": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_224",
+      "physical_pdf_page": 224,
+      "printed_page_number": 224,
+      "covered_student_pages": [
+        "LF_G1_PDF_052",
+        "LF_G1_PDF_053",
+        "LF_G1_PDF_054",
+        "LF_G1_PDF_055"
+      ],
+      "covered_page_numbers": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_225",
+      "physical_pdf_page": 225,
+      "printed_page_number": 225,
+      "covered_student_pages": [
+        "LF_G1_PDF_056",
+        "LF_G1_PDF_057",
+        "LF_G1_PDF_058",
+        "LF_G1_PDF_059"
+      ],
+      "covered_page_numbers": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_226",
+      "physical_pdf_page": 226,
+      "printed_page_number": 226,
+      "covered_student_pages": [
+        "LF_G1_PDF_060",
+        "LF_G1_PDF_061",
+        "LF_G1_PDF_062",
+        "LF_G1_PDF_063"
+      ],
+      "covered_page_numbers": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_227",
+      "physical_pdf_page": 227,
+      "printed_page_number": 227,
+      "covered_student_pages": [
+        "LF_G1_PDF_064",
+        "LF_G1_PDF_065",
+        "LF_G1_PDF_066",
+        "LF_G1_PDF_067"
+      ],
+      "covered_page_numbers": [
+        64,
+        65,
+        66,
+        67
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_228",
+      "physical_pdf_page": 228,
+      "printed_page_number": 228,
+      "covered_student_pages": [
+        "LF_G1_PDF_068",
+        "LF_G1_PDF_069",
+        "LF_G1_PDF_070",
+        "LF_G1_PDF_071"
+      ],
+      "covered_page_numbers": [
+        68,
+        69,
+        70,
+        71
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_229",
+      "physical_pdf_page": 229,
+      "printed_page_number": 229,
+      "covered_student_pages": [
+        "LF_G1_PDF_072",
+        "LF_G1_PDF_073",
+        "LF_G1_PDF_074",
+        "LF_G1_PDF_075"
+      ],
+      "covered_page_numbers": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_230",
+      "physical_pdf_page": 230,
+      "printed_page_number": 230,
+      "covered_student_pages": [
+        "LF_G1_PDF_076",
+        "LF_G1_PDF_077",
+        "LF_G1_PDF_078",
+        "LF_G1_PDF_079"
+      ],
+      "covered_page_numbers": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_231",
+      "physical_pdf_page": 231,
+      "printed_page_number": 231,
+      "covered_student_pages": [
+        "LF_G1_PDF_080",
+        "LF_G1_PDF_081",
+        "LF_G1_PDF_082",
+        "LF_G1_PDF_083"
+      ],
+      "covered_page_numbers": [
+        80,
+        81,
+        82,
+        83
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_232",
+      "physical_pdf_page": 232,
+      "printed_page_number": 232,
+      "covered_student_pages": [
+        "LF_G1_PDF_084",
+        "LF_G1_PDF_085",
+        "LF_G1_PDF_086",
+        "LF_G1_PDF_087"
+      ],
+      "covered_page_numbers": [
+        84,
+        85,
+        86,
+        87
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_233",
+      "physical_pdf_page": 233,
+      "printed_page_number": 233,
+      "covered_student_pages": [
+        "LF_G1_PDF_088",
+        "LF_G1_PDF_089",
+        "LF_G1_PDF_090",
+        "LF_G1_PDF_091"
+      ],
+      "covered_page_numbers": [
+        88,
+        89,
+        90,
+        91
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_234",
+      "physical_pdf_page": 234,
+      "printed_page_number": 234,
+      "covered_student_pages": [
+        "LF_G1_PDF_092",
+        "LF_G1_PDF_093",
+        "LF_G1_PDF_094",
+        "LF_G1_PDF_095"
+      ],
+      "covered_page_numbers": [
+        92,
+        93,
+        94,
+        95
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_235",
+      "physical_pdf_page": 235,
+      "printed_page_number": 235,
+      "covered_student_pages": [
+        "LF_G1_PDF_096",
+        "LF_G1_PDF_097",
+        "LF_G1_PDF_098",
+        "LF_G1_PDF_099"
+      ],
+      "covered_page_numbers": [
+        96,
+        97,
+        98,
+        99
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_236",
+      "physical_pdf_page": 236,
+      "printed_page_number": 236,
+      "covered_student_pages": [
+        "LF_G1_PDF_100",
+        "LF_G1_PDF_101",
+        "LF_G1_PDF_102",
+        "LF_G1_PDF_103"
+      ],
+      "covered_page_numbers": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_237",
+      "physical_pdf_page": 237,
+      "printed_page_number": 237,
+      "covered_student_pages": [
+        "LF_G1_PDF_104",
+        "LF_G1_PDF_105",
+        "LF_G1_PDF_106",
+        "LF_G1_PDF_107"
+      ],
+      "covered_page_numbers": [
+        104,
+        105,
+        106,
+        107
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_238",
+      "physical_pdf_page": 238,
+      "printed_page_number": 238,
+      "covered_student_pages": [
+        "LF_G1_PDF_108",
+        "LF_G1_PDF_109",
+        "LF_G1_PDF_110",
+        "LF_G1_PDF_111"
+      ],
+      "covered_page_numbers": [
+        108,
+        109,
+        110,
+        111
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_239",
+      "physical_pdf_page": 239,
+      "printed_page_number": 239,
+      "covered_student_pages": [
+        "LF_G1_PDF_112",
+        "LF_G1_PDF_113",
+        "LF_G1_PDF_114",
+        "LF_G1_PDF_115"
+      ],
+      "covered_page_numbers": [
+        112,
+        113,
+        114,
+        115
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_240",
+      "physical_pdf_page": 240,
+      "printed_page_number": 240,
+      "covered_student_pages": [
+        "LF_G1_PDF_116",
+        "LF_G1_PDF_117",
+        "LF_G1_PDF_118",
+        "LF_G1_PDF_119"
+      ],
+      "covered_page_numbers": [
+        116,
+        117,
+        118,
+        119
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_241",
+      "physical_pdf_page": 241,
+      "printed_page_number": 241,
+      "covered_student_pages": [
+        "LF_G1_PDF_120",
+        "LF_G1_PDF_121",
+        "LF_G1_PDF_122",
+        "LF_G1_PDF_123"
+      ],
+      "covered_page_numbers": [
+        120,
+        121,
+        122,
+        123
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_242",
+      "physical_pdf_page": 242,
+      "printed_page_number": 242,
+      "covered_student_pages": [
+        "LF_G1_PDF_124",
+        "LF_G1_PDF_125",
+        "LF_G1_PDF_126",
+        "LF_G1_PDF_127"
+      ],
+      "covered_page_numbers": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_243",
+      "physical_pdf_page": 243,
+      "printed_page_number": 243,
+      "covered_student_pages": [
+        "LF_G1_PDF_128",
+        "LF_G1_PDF_129",
+        "LF_G1_PDF_130",
+        "LF_G1_PDF_131"
+      ],
+      "covered_page_numbers": [
+        128,
+        129,
+        130,
+        131
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_244",
+      "physical_pdf_page": 244,
+      "printed_page_number": 244,
+      "covered_student_pages": [
+        "LF_G1_PDF_132",
+        "LF_G1_PDF_133",
+        "LF_G1_PDF_134",
+        "LF_G1_PDF_135"
+      ],
+      "covered_page_numbers": [
+        132,
+        133,
+        134,
+        135
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_245",
+      "physical_pdf_page": 245,
+      "printed_page_number": 245,
+      "covered_student_pages": [
+        "LF_G1_PDF_136",
+        "LF_G1_PDF_137",
+        "LF_G1_PDF_138",
+        "LF_G1_PDF_139"
+      ],
+      "covered_page_numbers": [
+        136,
+        137,
+        138,
+        139
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_246",
+      "physical_pdf_page": 246,
+      "printed_page_number": 246,
+      "covered_student_pages": [
+        "LF_G1_PDF_140",
+        "LF_G1_PDF_141",
+        "LF_G1_PDF_142",
+        "LF_G1_PDF_143"
+      ],
+      "covered_page_numbers": [
+        140,
+        141,
+        142,
+        143
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_247",
+      "physical_pdf_page": 247,
+      "printed_page_number": 247,
+      "covered_student_pages": [
+        "LF_G1_PDF_144",
+        "LF_G1_PDF_145",
+        "LF_G1_PDF_146",
+        "LF_G1_PDF_147"
+      ],
+      "covered_page_numbers": [
+        144,
+        145,
+        146,
+        147
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_248",
+      "physical_pdf_page": 248,
+      "printed_page_number": 248,
+      "covered_student_pages": [
+        "LF_G1_PDF_148",
+        "LF_G1_PDF_149",
+        "LF_G1_PDF_150",
+        "LF_G1_PDF_151"
+      ],
+      "covered_page_numbers": [
+        148,
+        149,
+        150,
+        151
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_249",
+      "physical_pdf_page": 249,
+      "printed_page_number": 249,
+      "covered_student_pages": [
+        "LF_G1_PDF_152",
+        "LF_G1_PDF_153",
+        "LF_G1_PDF_154",
+        "LF_G1_PDF_155"
+      ],
+      "covered_page_numbers": [
+        152,
+        153,
+        154,
+        155
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_250",
+      "physical_pdf_page": 250,
+      "printed_page_number": 250,
+      "covered_student_pages": [
+        "LF_G1_PDF_156",
+        "LF_G1_PDF_157",
+        "LF_G1_PDF_158",
+        "LF_G1_PDF_159"
+      ],
+      "covered_page_numbers": [
+        156,
+        157,
+        158,
+        159
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_251",
+      "physical_pdf_page": 251,
+      "printed_page_number": 251,
+      "covered_student_pages": [
+        "LF_G1_PDF_160",
+        "LF_G1_PDF_161",
+        "LF_G1_PDF_162",
+        "LF_G1_PDF_163"
+      ],
+      "covered_page_numbers": [
+        160,
+        161,
+        162,
+        163
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_252",
+      "physical_pdf_page": 252,
+      "printed_page_number": 252,
+      "covered_student_pages": [
+        "LF_G1_PDF_164",
+        "LF_G1_PDF_165",
+        "LF_G1_PDF_166",
+        "LF_G1_PDF_167"
+      ],
+      "covered_page_numbers": [
+        164,
+        165,
+        166,
+        167
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_253",
+      "physical_pdf_page": 253,
+      "printed_page_number": 253,
+      "covered_student_pages": [
+        "LF_G1_PDF_168",
+        "LF_G1_PDF_169",
+        "LF_G1_PDF_170",
+        "LF_G1_PDF_171"
+      ],
+      "covered_page_numbers": [
+        168,
+        169,
+        170,
+        171
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_254",
+      "physical_pdf_page": 254,
+      "printed_page_number": 254,
+      "covered_student_pages": [
+        "LF_G1_PDF_172",
+        "LF_G1_PDF_173",
+        "LF_G1_PDF_174",
+        "LF_G1_PDF_175"
+      ],
+      "covered_page_numbers": [
+        172,
+        173,
+        174,
+        175
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_255",
+      "physical_pdf_page": 255,
+      "printed_page_number": 255,
+      "covered_student_pages": [
+        "LF_G1_PDF_176",
+        "LF_G1_PDF_177",
+        "LF_G1_PDF_178",
+        "LF_G1_PDF_179"
+      ],
+      "covered_page_numbers": [
+        176,
+        177,
+        178,
+        179
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_256",
+      "physical_pdf_page": 256,
+      "printed_page_number": 256,
+      "covered_student_pages": [
+        "LF_G1_PDF_180",
+        "LF_G1_PDF_181",
+        "LF_G1_PDF_182",
+        "LF_G1_PDF_183"
+      ],
+      "covered_page_numbers": [
+        180,
+        181,
+        182,
+        183
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_257",
+      "physical_pdf_page": 257,
+      "printed_page_number": 257,
+      "covered_student_pages": [
+        "LF_G1_PDF_184",
+        "LF_G1_PDF_185",
+        "LF_G1_PDF_186",
+        "LF_G1_PDF_187"
+      ],
+      "covered_page_numbers": [
+        184,
+        185,
+        186,
+        187
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_258",
+      "physical_pdf_page": 258,
+      "printed_page_number": 258,
+      "covered_student_pages": [
+        "LF_G1_PDF_188",
+        "LF_G1_PDF_189",
+        "LF_G1_PDF_190",
+        "LF_G1_PDF_191"
+      ],
+      "covered_page_numbers": [
+        188,
+        189,
+        190,
+        191
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_259",
+      "physical_pdf_page": 259,
+      "printed_page_number": 259,
+      "covered_student_pages": [
+        "LF_G1_PDF_192",
+        "LF_G1_PDF_193",
+        "LF_G1_PDF_194",
+        "LF_G1_PDF_195"
+      ],
+      "covered_page_numbers": [
+        192,
+        193,
+        194,
+        195
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_260",
+      "physical_pdf_page": 260,
+      "printed_page_number": 260,
+      "covered_student_pages": [
+        "LF_G1_PDF_196",
+        "LF_G1_PDF_197",
+        "LF_G1_PDF_198",
+        "LF_G1_PDF_199"
+      ],
+      "covered_page_numbers": [
+        196,
+        197,
+        198,
+        199
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_261",
+      "physical_pdf_page": 261,
+      "printed_page_number": 261,
+      "covered_student_pages": [
+        "LF_G1_PDF_200",
+        "LF_G1_PDF_201",
+        "LF_G1_PDF_202",
+        "LF_G1_PDF_203"
+      ],
+      "covered_page_numbers": [
+        200,
+        201,
+        202,
+        203
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_262",
+      "physical_pdf_page": 262,
+      "printed_page_number": 262,
+      "covered_student_pages": [
+        "LF_G1_PDF_204",
+        "LF_G1_PDF_205",
+        "LF_G1_PDF_206",
+        "LF_G1_PDF_207"
+      ],
+      "covered_page_numbers": [
+        204,
+        205,
+        206,
+        207
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_263",
+      "physical_pdf_page": 263,
+      "printed_page_number": 263,
+      "covered_student_pages": [
+        "LF_G1_PDF_208",
+        "LF_G1_PDF_209",
+        "LF_G1_PDF_210",
+        "LF_G1_PDF_211"
+      ],
+      "covered_page_numbers": [
+        208,
+        209,
+        210,
+        211
+      ],
+      "grid_layout": "2x2"
+    },
+    {
+      "answer_key_page_id": "LF_G1_PDF_264",
+      "physical_pdf_page": 264,
+      "printed_page_number": 264,
+      "covered_student_pages": [
+        "LF_G1_PDF_212",
+        "LF_G1_PDF_213",
+        "LF_G1_PDF_214"
+      ],
+      "covered_page_numbers": [
+        212,
+        213,
+        214
+      ],
+      "grid_layout": "2x2"
+    }
+  ],
+  "data_version": "2.0.0"
+}

@@ -1,0 +1,354 @@
+{
+  "page_id": "LF_G1_PDF_016",
+  "physical_pdf_page": 16,
+  "printed_page_number": 16,
+  "parity": "even",
+  "section_id": "MAIN_CONTENT",
+  "unit_id": "NOUNS",
+  "page_type": "skill_picture_choice_2x2",
+  "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+  "source_asset_id": "SOURCE_PAGE_016",
+  "page_dimensions": {
+    "width_pt": 566.4,
+    "height_pt": 778.8,
+    "width_mm": 199.81,
+    "height_mm": 274.74
+  },
+  "learning_objectives": [
+    {
+      "skill_id": "NOUNS_01",
+      "skill_name": "Identify Nouns",
+      "learning_objective": "Identify a noun as a naming word for a person, place, animal, or thing."
+    }
+  ],
+  "standards": [],
+  "reading_order": [
+    "COMP_016_HEADER",
+    "COMP_016_CONCEPT",
+    "COMP_016_INST",
+    "COMP_016_Q1",
+    "COMP_016_Q2",
+    "COMP_016_Q3",
+    "COMP_016_Q4",
+    "COMP_016_FOOTER"
+  ],
+  "components": [
+    {
+      "component_id": "COMP_016_HEADER",
+      "component_type": "skill_header",
+      "bbox_pt": {
+        "x": 0,
+        "y": 0,
+        "width": 566.4,
+        "height": 80
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 0,
+        "width": 2360,
+        "height": 333
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 0.1026
+      },
+      "data": {
+        "unit_name": "Nouns",
+        "badge_text": "1",
+        "show_name_line": true
+      },
+      "content_slot_ids": [
+        "SLOT_016_UNIT",
+        "SLOT_016_BADGE"
+      ]
+    },
+    {
+      "component_id": "COMP_016_CONCEPT",
+      "component_type": "concept_box",
+      "bbox_pt": {
+        "x": 14,
+        "y": 65,
+        "width": 520,
+        "height": 126
+      },
+      "bbox_px": {
+        "x": 58,
+        "y": 271,
+        "width": 2167,
+        "height": 525
+      },
+      "bbox_normalized": {
+        "x": 0.0246,
+        "y": 0.0835,
+        "width": 0.9182,
+        "height": 0.1618
+      },
+      "data": {
+        "rules": [
+          {
+            "text": {
+              "raw_ocr_text": "A noun is a naming word.",
+              "verified_text": "A noun is a naming word.",
+              "normalized_text": "A noun is a naming word.",
+              "verification_status": "verified",
+              "verification_method": "direct_visual_inspection_against_300dpi_scan"
+            },
+            "bold_words": [
+              "noun"
+            ]
+          },
+          {
+            "text": {
+              "raw_ocr_text": "A noun can name a person, place, animal, or thing.",
+              "verified_text": "A noun can name a person, place, animal, or thing.",
+              "normalized_text": "A noun can name a person, place, animal, or thing.",
+              "verification_status": "verified",
+              "verification_method": "direct_visual_inspection_against_300dpi_scan"
+            },
+            "bold_words": []
+          }
+        ],
+        "example_pairs_2x2": [
+          {
+            "label": "person:",
+            "sentence": "The diver swims fast.",
+            "bold_word": "diver"
+          },
+          {
+            "label": "animal:",
+            "sentence": "The whale dives.",
+            "bold_word": "whale"
+          },
+          {
+            "label": "place:",
+            "sentence": "The reef is bright.",
+            "bold_word": "reef"
+          },
+          {
+            "label": "thing:",
+            "sentence": "The helmet is white.",
+            "bold_word": "helmet"
+          }
+        ]
+      },
+      "content_slot_ids": [
+        "SLOT_016_RULE_1",
+        "SLOT_016_RULE_2",
+        "SLOT_016_EXAMPLES"
+      ]
+    },
+    {
+      "component_id": "COMP_016_INST",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 14,
+        "y": 212,
+        "width": 520,
+        "height": 22
+      },
+      "bbox_px": {
+        "x": 58,
+        "y": 883,
+        "width": 2167,
+        "height": 92
+      },
+      "bbox_normalized": {
+        "x": 0.0246,
+        "y": 0.2721,
+        "width": 0.9182,
+        "height": 0.0284
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Look at the picture. Read the words. Fill in the circle next to the noun.",
+          "verified_text": "Look at the picture. Read the words. Fill in the circle next to the noun.",
+          "normalized_text": "Look at the picture. Read the words. Fill in the circle next to the noun.",
+          "verification_status": "verified",
+          "verification_method": "direct_visual_inspection_against_300dpi_scan"
+        }
+      },
+      "content_slot_ids": [
+        "SLOT_016_INST"
+      ]
+    },
+    {
+      "component_id": "COMP_016_Q1",
+      "component_type": "picture_choice_card",
+      "bbox_pt": {
+        "x": 14,
+        "y": 244,
+        "width": 252,
+        "height": 200
+      },
+      "bbox_px": {
+        "x": 58,
+        "y": 1017,
+        "width": 1050,
+        "height": 833
+      },
+      "bbox_normalized": {
+        "x": 0.0246,
+        "y": 0.3134,
+        "width": 0.4449,
+        "height": 0.2567
+      },
+      "data": {
+        "question_id": "PAGE_016_Q01",
+        "item_number": 1,
+        "illustration_ref": null,
+        "options": [
+          "swim",
+          "diver"
+        ],
+        "illustration_placeholder_label": "[New Art: Scuba diver swimming]"
+      },
+      "content_slot_ids": [
+        "SLOT_016_Q01"
+      ]
+    },
+    {
+      "component_id": "COMP_016_Q2",
+      "component_type": "picture_choice_card",
+      "bbox_pt": {
+        "x": 284,
+        "y": 244,
+        "width": 252,
+        "height": 200
+      },
+      "bbox_px": {
+        "x": 1183,
+        "y": 1017,
+        "width": 1050,
+        "height": 833
+      },
+      "bbox_normalized": {
+        "x": 0.5013,
+        "y": 0.3134,
+        "width": 0.4449,
+        "height": 0.2567
+      },
+      "data": {
+        "question_id": "PAGE_016_Q02",
+        "item_number": 2,
+        "illustration_ref": null,
+        "options": [
+          "moon",
+          "cold"
+        ],
+        "illustration_placeholder_label": "[New Art: Cratered moon]"
+      },
+      "content_slot_ids": [
+        "SLOT_016_Q02"
+      ]
+    },
+    {
+      "component_id": "COMP_016_Q3",
+      "component_type": "picture_choice_card",
+      "bbox_pt": {
+        "x": 14,
+        "y": 464,
+        "width": 252,
+        "height": 200
+      },
+      "bbox_px": {
+        "x": 58,
+        "y": 1933,
+        "width": 1050,
+        "height": 833
+      },
+      "bbox_normalized": {
+        "x": 0.0246,
+        "y": 0.5957,
+        "width": 0.4449,
+        "height": 0.2567
+      },
+      "data": {
+        "question_id": "PAGE_016_Q03",
+        "item_number": 3,
+        "illustration_ref": null,
+        "options": [
+          "float",
+          "whale"
+        ],
+        "illustration_placeholder_label": "[New Art: Blue whale]"
+      },
+      "content_slot_ids": [
+        "SLOT_016_Q03"
+      ]
+    },
+    {
+      "component_id": "COMP_016_Q4",
+      "component_type": "picture_choice_card",
+      "bbox_pt": {
+        "x": 284,
+        "y": 464,
+        "width": 252,
+        "height": 200
+      },
+      "bbox_px": {
+        "x": 1183,
+        "y": 1933,
+        "width": 1050,
+        "height": 833
+      },
+      "bbox_normalized": {
+        "x": 0.5013,
+        "y": 0.5957,
+        "width": 0.4449,
+        "height": 0.2567
+      },
+      "data": {
+        "question_id": "PAGE_016_Q04",
+        "item_number": 4,
+        "illustration_ref": null,
+        "options": [
+          "rocket",
+          "blast"
+        ],
+        "illustration_placeholder_label": "[New Art: Space rocket]"
+      },
+      "content_slot_ids": [
+        "SLOT_016_Q04"
+      ]
+    },
+    {
+      "component_id": "COMP_016_FOOTER",
+      "component_type": "skill_footer",
+      "bbox_pt": {
+        "x": 0,
+        "y": 734,
+        "width": 566.4,
+        "height": 44.8
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 3058,
+        "width": 2360,
+        "height": 187
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.9424,
+        "width": 1.0,
+        "height": 0.0576
+      },
+      "data": {
+        "printed_page_number": 16,
+        "skill_title": "Identify Nouns",
+        "ccls_code": null,
+        "copyright_text": "Language Fundamentals • Edition-Matched Demo • Ocean & Space",
+        "parity": "even"
+      },
+      "content_slot_ids": []
+    }
+  ],
+  "asset_refs": [],
+  "verification": {
+    "ocr_status": "verified",
+    "layout_status": "verified",
+    "visual_status": "verified",
+    "overall_status": "passed"
+  }
+}

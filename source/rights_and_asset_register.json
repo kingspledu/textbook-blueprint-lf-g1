@@ -1,0 +1,90 @@
+{
+  "book_id": "LF_G1",
+  "copyright_holder_observed": "Evan-Moor Corp. (per TEXTBOOK_BLUEPRINT_v2.0.md Section 19)",
+  "selected_mode": "Mode A: Edition-Matched",
+  "policy": {
+    "source_text_reuse": "reference_analysis_only_replace_in_generated_book",
+    "source_illustration_reuse": "verify_before_distribution_replace_with_original_assets",
+    "fonts": "substitute_with_licensed_or_open_source_fonts_and_log"
+  },
+  "assets": [
+    {
+      "asset_id": "ILLUS_016_01",
+      "source_page_id": "LF_G1_PDF_016",
+      "file_path": "assets/illustrations/ILLUS_016_01.png",
+      "width_px": 542,
+      "height_px": 584,
+      "aspect_ratio": 0.9281,
+      "asset_type": "illustration_reference_crop",
+      "license_status": "source_reference_only",
+      "reuse_permission": "replace_before_commercial_distribution"
+    },
+    {
+      "asset_id": "ILLUS_016_02",
+      "source_page_id": "LF_G1_PDF_016",
+      "file_path": "assets/illustrations/ILLUS_016_02.png",
+      "width_px": 858,
+      "height_px": 604,
+      "aspect_ratio": 1.4205,
+      "asset_type": "illustration_reference_crop",
+      "license_status": "source_reference_only",
+      "reuse_permission": "replace_before_commercial_distribution"
+    },
+    {
+      "asset_id": "ILLUS_016_03",
+      "source_page_id": "LF_G1_PDF_016",
+      "file_path": "assets/illustrations/ILLUS_016_03.png",
+      "width_px": 634,
+      "height_px": 534,
+      "aspect_ratio": 1.1873,
+      "asset_type": "illustration_reference_crop",
+      "license_status": "source_reference_only",
+      "reuse_permission": "replace_before_commercial_distribution"
+    },
+    {
+      "asset_id": "ILLUS_016_04",
+      "source_page_id": "LF_G1_PDF_016",
+      "file_path": "assets/illustrations/ILLUS_016_04.png",
+      "width_px": 525,
+      "height_px": 517,
+      "aspect_ratio": 1.0155,
+      "asset_type": "illustration_reference_crop",
+      "license_status": "source_reference_only",
+      "reuse_permission": "replace_before_commercial_distribution"
+    },
+    {
+      "asset_id": "ILLUS_080_01",
+      "source_page_id": "LF_G1_PDF_080",
+      "file_path": "assets/illustrations/ILLUS_080_01.png",
+      "width_px": 742,
+      "height_px": 559,
+      "aspect_ratio": 1.3274,
+      "asset_type": "illustration_reference_crop",
+      "license_status": "source_reference_only",
+      "reuse_permission": "replace_before_commercial_distribution"
+    },
+    {
+      "asset_id": "ILLUS_092_01",
+      "source_page_id": "LF_G1_PDF_092",
+      "file_path": "assets/illustrations/ILLUS_092_01.png",
+      "width_px": 1009,
+      "height_px": 925,
+      "aspect_ratio": 1.0908,
+      "asset_type": "illustration_reference_crop",
+      "license_status": "source_reference_only",
+      "reuse_permission": "replace_before_commercial_distribution"
+    },
+    {
+      "asset_id": "ILLUS_102_01",
+      "source_page_id": "LF_G1_PDF_102",
+      "file_path": "assets/illustrations/ILLUS_102_01.png",
+      "width_px": 1108,
+      "height_px": 1283,
+      "aspect_ratio": 0.8636,
+      "asset_type": "illustration_reference_crop",
+      "license_status": "source_reference_only",
+      "reuse_permission": "replace_before_commercial_distribution"
+    }
+  ],
+  "updated_at": "2026-12-06T12:29:45.445755+00:00"
+}

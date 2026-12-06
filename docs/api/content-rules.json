@@ -1,0 +1,113 @@
+{
+  "content_generation_rules": {
+    "rules_version": "2.0.0",
+    "target_grade": "Grade 1",
+    "mode": "Edition-Matched",
+    "fixed_invariants": [
+      "page_size_pt: 566.4 x 778.8",
+      "template_id must be in data/architecture/page_templates.json",
+      "component count and question count must match source template",
+      "every question_id (PAGE_NNN_QMM) must have a linked answer_id (ANSWER_PAGE_NNN_QMM)",
+      "overflow_allowed: false — shorten text rather than altering layout or font size"
+    ],
+    "conflict_resolution_order": [
+      "1. Shorten sentence or vocabulary while preserving Grade 1 clarity",
+      "2. Generate an alternate sentence meeting the same learning objective",
+      "3. Adjust phrasing without changing difficulty or question type",
+      "4. Flag as needs_manual_review if still overflowing"
+    ],
+    "slot_limits": {
+      "concept_rule_line": {
+        "max_characters": 72,
+        "max_words": 15,
+        "max_lines": 1,
+        "max_width_pt": 430.0
+      },
+      "instruction_prompt": {
+        "max_characters": 95,
+        "max_words": 18,
+        "max_lines": 2,
+        "max_width_pt": 518.0
+      },
+      "exercise_sentence": {
+        "max_characters": 75,
+        "max_words": 14,
+        "max_lines": 1,
+        "max_width_pt": 460.0
+      },
+      "picture_choice_option": {
+        "max_characters": 14,
+        "max_words": 2,
+        "max_lines": 1,
+        "max_width_pt": 85.0
+      },
+      "word_bank_item": {
+        "max_characters": 14,
+        "max_words": 1,
+        "max_lines": 1,
+        "max_width_pt": 68.0
+      }
+    }
+  },
+  "vocabulary_rules": {
+    "rules_version": "2.0.0",
+    "grade_level": "Grade 1",
+    "guidelines": [
+      "Use concrete, high-frequency Dolch/Fry Grade 1 words and decodable CVC/CVCe/digraph words",
+      "Avoid abstract multi-syllable academic jargon unless explicitly taught in Vocabulary units",
+      "Maintain balanced person/place/animal/thing coverage for Nouns",
+      "Keep distractor options plausible yet unambiguously distinct for 6-7 year olds"
+    ]
+  },
+  "sentence_rules": {
+    "rules_version": "2.0.0",
+    "grade_level": "Grade 1",
+    "max_words_per_sentence": 12,
+    "recommended_words_per_sentence": [
+      4,
+      9
+    ],
+    "grammar_constraints": [
+      "Simple active-voice clauses (SVO or SV+PP)",
+      "Single target grammar concept tested per item",
+      "Standard American English punctuation and capitalization"
+    ]
+  },
+  "exercise_patterns": {
+    "rules_version": "2.0.0",
+    "patterns": [
+      {
+        "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+        "question_count": 4,
+        "options_per_question": 2,
+        "answer_type": "multiple_choice"
+      },
+      {
+        "template_id": "SKILL_SENTENCE_REWRITE_V1",
+        "question_count": 5,
+        "modeled_first_item": true,
+        "answer_type": "short_text"
+      },
+      {
+        "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+        "question_count": 6,
+        "base_word_cue": true,
+        "answer_type": "short_text"
+      },
+      {
+        "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+        "question_count": 8,
+        "parts": 2,
+        "word_bank_size": 4,
+        "answer_type": "mixed"
+      },
+      {
+        "template_id": "REVIEW_MULTI_SECTION_V1",
+        "question_count": 7,
+        "parts": 3,
+        "has_concept_box": false,
+        "answer_type": "mixed"
+      }
+    ]
+  }
+}

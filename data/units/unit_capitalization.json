@@ -1,0 +1,200 @@
+{
+  "unit_id": "CAPITALIZATION",
+  "unit_name": "Capitalization",
+  "subject_area": "MECHANICS",
+  "page_start": 128,
+  "page_end": 141,
+  "standards": [
+    "CCLS 1.2a"
+  ],
+  "page_ids": [
+    "LF_G1_PDF_128",
+    "LF_G1_PDF_129",
+    "LF_G1_PDF_130",
+    "LF_G1_PDF_131",
+    "LF_G1_PDF_132",
+    "LF_G1_PDF_133",
+    "LF_G1_PDF_134",
+    "LF_G1_PDF_135",
+    "LF_G1_PDF_136",
+    "LF_G1_PDF_137",
+    "LF_G1_PDF_138",
+    "LF_G1_PDF_139",
+    "LF_G1_PDF_140",
+    "LF_G1_PDF_141"
+  ],
+  "review_page_ids": [
+    "LF_G1_PDF_138",
+    "LF_G1_PDF_141"
+  ],
+  "lessons": [
+    {
+      "page_id": "LF_G1_PDF_128",
+      "physical_pdf_page": 128,
+      "printed_page_number": 128,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "1",
+      "skill_title": "Use a Capital Letter at the Beginning of a Sentence",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_129",
+      "physical_pdf_page": 129,
+      "printed_page_number": 129,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "2",
+      "skill_title": "Use a Capital Letter at the Beginning of a Sentence",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_130",
+      "physical_pdf_page": 130,
+      "printed_page_number": 130,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "3",
+      "skill_title": "Capitalize the Days of the Week",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_131",
+      "physical_pdf_page": 131,
+      "printed_page_number": 131,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "4",
+      "skill_title": "Capitalize the Months of the Year",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_132",
+      "physical_pdf_page": 132,
+      "printed_page_number": 132,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "5",
+      "skill_title": "Capitalize the Names of Holidays",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_133",
+      "physical_pdf_page": 133,
+      "printed_page_number": 133,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "6",
+      "skill_title": "Capitalize the Names of Places",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_134",
+      "physical_pdf_page": 134,
+      "printed_page_number": 134,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "7",
+      "skill_title": "Capitalize the Names of Places",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_135",
+      "physical_pdf_page": 135,
+      "printed_page_number": 135,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "8",
+      "skill_title": "Capitalize the Titles of Books and Magazines",
+      "ccls_code": null,
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_136",
+      "physical_pdf_page": 136,
+      "printed_page_number": 136,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "9",
+      "skill_title": "Capitalize Dates",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_137",
+      "physical_pdf_page": 137,
+      "printed_page_number": 137,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "10",
+      "skill_title": "Capitalize Dates",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_138",
+      "physical_pdf_page": 138,
+      "printed_page_number": 138,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "Review 1",
+      "skill_title": "Capitalize Dates",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": true
+    },
+    {
+      "page_id": "LF_G1_PDF_139",
+      "physical_pdf_page": 139,
+      "printed_page_number": 139,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "11",
+      "skill_title": "Capitalize Names of People",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_140",
+      "physical_pdf_page": 140,
+      "printed_page_number": 140,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "12",
+      "skill_title": "Capitalize Names of People",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false
+    },
+    {
+      "page_id": "LF_G1_PDF_141",
+      "physical_pdf_page": 141,
+      "printed_page_number": 141,
+      "subject_area": "MECHANICS",
+      "unit_id": "CAPITALIZATION",
+      "unit_name": "Capitalization",
+      "badge_label": "Review 2",
+      "skill_title": "Capitalize Names of People",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": true
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "book_id": "LF_G1",
+  "source_pages": [
+    6,
+    7
+  ],
+  "total_standards": 20,
+  "standards": [
+    {
+      "standard_code": "CCLS 1.1a",
+      "related_page_ids": [
+        "LF_G1_PDF_011",
+        "LF_G1_PDF_012",
+        "LF_G1_PDF_013",
+        "LF_G1_PDF_014",
+        "LF_G1_PDF_015"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_015"
+      ],
+      "units": [
+        "HANDWRITING"
+      ],
+      "skills": [
+        "Print All Upper- and Lowercase Letters, Traditional Manuscript",
+        "Print All Upper- and Lowercase Letters, Modern Manuscript",
+        "Print All Upper- and Lowercase Letters, Traditional or Modern Manuscript"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1b",
+      "related_page_ids": [
+        "LF_G1_PDF_018",
+        "LF_G1_PDF_019",
+        "LF_G1_PDF_020",
+        "LF_G1_PDF_021",
+        "LF_G1_PDF_022",
+        "LF_G1_PDF_031",
+        "LF_G1_PDF_032",
+        "LF_G1_PDF_033",
+        "LF_G1_PDF_034",
+        "LF_G1_PDF_035",
+        "LF_G1_PDF_036",
+        "LF_G1_PDF_037",
+        "LF_G1_PDF_038"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_022",
+        "LF_G1_PDF_034",
+        "LF_G1_PDF_038"
+      ],
+      "units": [
+        "NOUNS"
+      ],
+      "skills": [
+        "Use Common Nouns",
+        "Use Possessive Nouns",
+        "Use Proper Nouns"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1c",
+      "related_page_ids": [
+        "LF_G1_PDF_025",
+        "LF_G1_PDF_026",
+        "LF_G1_PDF_027",
+        "LF_G1_PDF_028"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_028"
+      ],
+      "units": [
+        "NOUNS"
+      ],
+      "skills": [
+        "Use Singular and Plural Nouns with Matching Verbs"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1f",
+      "related_page_ids": [
+        "LF_G1_PDF_047",
+        "LF_G1_PDF_048",
+        "LF_G1_PDF_049"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_049"
+      ],
+      "units": [
+        "ADJECTIVES"
+      ],
+      "skills": [
+        "Use Frequently Occurring Adjectives"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1h",
+      "related_page_ids": [
+        "LF_G1_PDF_050",
+        "LF_G1_PDF_051",
+        "LF_G1_PDF_052",
+        "LF_G1_PDF_053",
+        "LF_G1_PDF_054",
+        "LF_G1_PDF_055"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_052",
+        "LF_G1_PDF_055"
+      ],
+      "units": [
+        "ADJECTIVES"
+      ],
+      "skills": [
+        "Use Determiners (demonstratives)",
+        "Use Determiners (articles)"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1d",
+      "related_page_ids": [
+        "LF_G1_PDF_066",
+        "LF_G1_PDF_067",
+        "LF_G1_PDF_068",
+        "LF_G1_PDF_069",
+        "LF_G1_PDF_070",
+        "LF_G1_PDF_071",
+        "LF_G1_PDF_072",
+        "LF_G1_PDF_073",
+        "LF_G1_PDF_074"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_068",
+        "LF_G1_PDF_071",
+        "LF_G1_PDF_074"
+      ],
+      "units": [
+        "PRONOUNS"
+      ],
+      "skills": [
+        "Use Personal Pronouns",
+        "Use Possessive Pronouns",
+        "Use Indefinite Pronouns"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1e",
+      "related_page_ids": [
+        "LF_G1_PDF_079",
+        "LF_G1_PDF_080",
+        "LF_G1_PDF_081",
+        "LF_G1_PDF_082",
+        "LF_G1_PDF_083",
+        "LF_G1_PDF_084",
+        "LF_G1_PDF_085",
+        "LF_G1_PDF_086"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_086"
+      ],
+      "units": [
+        "VERBS"
+      ],
+      "skills": [
+        "Use Present Tense Verbs",
+        "Use Past Tense Verbs",
+        "Use Future Tense Verbs",
+        "Use Present, Past, and Future Tense Verbs"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1i",
+      "related_page_ids": [
+        "LF_G1_PDF_098",
+        "LF_G1_PDF_099",
+        "LF_G1_PDF_100",
+        "LF_G1_PDF_101"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_101"
+      ],
+      "units": [
+        "PREPOSITIONS"
+      ],
+      "skills": [
+        "Use Frequently Occurring Prepositions"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1j",
+      "related_page_ids": [
+        "LF_G1_PDF_112",
+        "LF_G1_PDF_113",
+        "LF_G1_PDF_114",
+        "LF_G1_PDF_115",
+        "LF_G1_PDF_116",
+        "LF_G1_PDF_117",
+        "LF_G1_PDF_118",
+        "LF_G1_PDF_119",
+        "LF_G1_PDF_120",
+        "LF_G1_PDF_121",
+        "LF_G1_PDF_125",
+        "LF_G1_PDF_126",
+        "LF_G1_PDF_127"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_120",
+        "LF_G1_PDF_121",
+        "LF_G1_PDF_127"
+      ],
+      "units": [
+        "SENTENCES"
+      ],
+      "skills": [
+        "Produce Declarative Sentences",
+        "Produce Interrogative Sentences",
+        "Produce Exclamatory Sentences",
+        "Produce Imperative Sentences",
+        "Produce Declarative, Interrogative, Imperative, and Exclamatory Sentences",
+        "Produce Compound Sentences"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.1g",
+      "related_page_ids": [
+        "LF_G1_PDF_122",
+        "LF_G1_PDF_123",
+        "LF_G1_PDF_124"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_124"
+      ],
+      "units": [
+        "SENTENCES"
+      ],
+      "skills": [
+        "Use Frequently Occurring Conjunctions"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.2a",
+      "related_page_ids": [
+        "LF_G1_PDF_136",
+        "LF_G1_PDF_137",
+        "LF_G1_PDF_138",
+        "LF_G1_PDF_139",
+        "LF_G1_PDF_140",
+        "LF_G1_PDF_141"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_138",
+        "LF_G1_PDF_141"
+      ],
+      "units": [
+        "CAPITALIZATION"
+      ],
+      "skills": [
+        "Capitalize Dates",
+        "Capitalize Names of People"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.2b",
+      "related_page_ids": [
+        "LF_G1_PDF_142",
+        "LF_G1_PDF_143",
+        "LF_G1_PDF_144"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_144"
+      ],
+      "units": [
+        "PUNCTUATION"
+      ],
+      "skills": [
+        "Use End Punctuation for Sentences"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.2c",
+      "related_page_ids": [
+        "LF_G1_PDF_145",
+        "LF_G1_PDF_146",
+        "LF_G1_PDF_147",
+        "LF_G1_PDF_148",
+        "LF_G1_PDF_149",
+        "LF_G1_PDF_150"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_147",
+        "LF_G1_PDF_150"
+      ],
+      "units": [
+        "PUNCTUATION"
+      ],
+      "skills": [
+        "Use Commas in Dates",
+        "Use Commas to Separate Single Words in a Series"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.5d",
+      "related_page_ids": [
+        "LF_G1_PDF_174",
+        "LF_G1_PDF_175",
+        "LF_G1_PDF_176",
+        "LF_G1_PDF_177",
+        "LF_G1_PDF_178"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_178"
+      ],
+      "units": [
+        "VOCABULARY"
+      ],
+      "skills": [
+        "Distinguish Shades of Meaning Among Verbs",
+        "Distinguish Shades of Meaning Among Adjectives",
+        "Distinguish Shades of Meaning Among Verbs and Adjectives"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.4a",
+      "related_page_ids": [
+        "LF_G1_PDF_187",
+        "LF_G1_PDF_188",
+        "LF_G1_PDF_189",
+        "LF_G1_PDF_190",
+        "LF_G1_PDF_191"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_191"
+      ],
+      "units": [
+        "VOCABULARY"
+      ],
+      "skills": [
+        "Use Context as a Clue to the Meaning of a Word"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.4b",
+      "related_page_ids": [
+        "LF_G1_PDF_192",
+        "LF_G1_PDF_193",
+        "LF_G1_PDF_194",
+        "LF_G1_PDF_195",
+        "LF_G1_PDF_196",
+        "LF_G1_PDF_197"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_197"
+      ],
+      "units": [
+        "VOCABULARY"
+      ],
+      "skills": [
+        "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.4c",
+      "related_page_ids": [
+        "LF_G1_PDF_198",
+        "LF_G1_PDF_199",
+        "LF_G1_PDF_200",
+        "LF_G1_PDF_201",
+        "LF_G1_PDF_202"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_202"
+      ],
+      "units": [
+        "VOCABULARY"
+      ],
+      "skills": [
+        "Identify Root Words/Base Words and Their Inflectional Forms"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.5a",
+      "related_page_ids": [
+        "LF_G1_PDF_203",
+        "LF_G1_PDF_204",
+        "LF_G1_PDF_205",
+        "LF_G1_PDF_206"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_206"
+      ],
+      "units": [
+        "VOCABULARY"
+      ],
+      "skills": [
+        "Sort Words into Categories"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.5b",
+      "related_page_ids": [
+        "LF_G1_PDF_207",
+        "LF_G1_PDF_208",
+        "LF_G1_PDF_209",
+        "LF_G1_PDF_210"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_210"
+      ],
+      "units": [
+        "VOCABULARY"
+      ],
+      "skills": [
+        "Define Words by Category and Attributes"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "standard_code": "CCLS 1.5c",
+      "related_page_ids": [
+        "LF_G1_PDF_211",
+        "LF_G1_PDF_212",
+        "LF_G1_PDF_213",
+        "LF_G1_PDF_214"
+      ],
+      "review_page_ids": [
+        "LF_G1_PDF_214"
+      ],
+      "units": [
+        "VOCABULARY"
+      ],
+      "skills": [
+        "Identify Real-Life Connections Between Words and Their Use"
+      ],
+      "verification_status": "verified"
+    }
+  ]
+}

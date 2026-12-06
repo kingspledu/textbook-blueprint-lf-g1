@@ -1,0 +1,49 @@
+{
+  "book_id": "LF_G1",
+  "title": "Language Fundamentals",
+  "grade_level": "Grade 1",
+  "production_mode": "Mode A: Edition-Matched",
+  "target_scope": "ALL_270_PAGES",
+  "source_file": {
+    "original_file_name": "Language Fundamentals Grade 1.pdf",
+    "workspace_relative_path": "source/original.pdf",
+    "size_bytes": 109493947,
+    "sha256": "1772661d29eaad24763677d83bf4b8de33358c564d833dd9e89accf3d5fb783b",
+    "pdf_metadata": {
+      "format": "PDF 1.4",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "Created By SAMSUNG MFP",
+      "producer": "Created By SAMSUNG MFP (PDF - 300X300 dpi)",
+      "creationDate": "D:20261206133044+00'00'",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "verified_properties": {
+    "total_physical_pages": 270,
+    "distinct_page_sizes_pt": [
+      [
+        566.4,
+        778.8
+      ]
+    ],
+    "distinct_image_sizes_px": [
+      [
+        2360,
+        3245
+      ]
+    ],
+    "distinct_image_formats": [
+      "jpeg"
+    ],
+    "pages_with_text_layer": 0,
+    "text_layer_available": false,
+    "anomaly_count": 0
+  },
+  "audited_at": "2026-12-06T12:29:45.445755+00:00",
+  "data_version": "2.0.0"
+}

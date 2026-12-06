@@ -1,0 +1,177 @@
+{
+  "design_system_id": "LF_G1_DESIGN_V1",
+  "data_version": "2.0.0",
+  "source_measurement_basis": "Direct OpenCV pixel & color sampling on LF_G1 pilot pages (pdf_011, pdf_016, pdf_038, pdf_080, pdf_092, pdf_102, pdf_215, pdf_265) at 300 dpi (1 px = 0.24 pt)",
+  "page": {
+    "width_pt": 566.4,
+    "height_pt": 778.8,
+    "width_mm": 199.81,
+    "height_mm": 274.74,
+    "width_px_300dpi": 2360,
+    "height_px_300dpi": 3245,
+    "coordinate_origin": "top_left",
+    "interior_color_mode": "grayscale",
+    "cover_color_mode": "rgb"
+  },
+  "margins_pt": {
+    "top": 18.0,
+    "bottom": 18.0,
+    "left_even": 16.0,
+    "right_even": 32.0,
+    "left_odd": 24.0,
+    "right_odd": 24.0,
+    "content_left_pt": 18.0,
+    "content_width_pt": 518.4
+  },
+  "typography": {
+    "unit_tab_title": {
+      "visual_classification": "Bold Humanist Sans-Serif",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibrib.ttf",
+      "font_size_pt": 14.5,
+      "font_weight": "bold",
+      "line_height": 1.15
+    },
+    "lesson_badge_number": {
+      "visual_classification": "Bold Book Serif",
+      "substitute_font_family": "Georgia",
+      "substitute_font_file": "C:/Windows/Fonts/georgiab.ttf",
+      "font_size_pt": 18.0,
+      "font_weight": "bold",
+      "line_height": 1.0
+    },
+    "concept_rule": {
+      "visual_classification": "Clean Sans-Serif (Regular + Bold emphasis)",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibri.ttf",
+      "substitute_font_bold_file": "C:/Windows/Fonts/calibrib.ttf",
+      "font_size_pt": 14.5,
+      "font_weight": "regular",
+      "line_height": 1.35
+    },
+    "concept_example": {
+      "visual_classification": "Book Serif",
+      "substitute_font_family": "Georgia",
+      "substitute_font_file": "C:/Windows/Fonts/georgia.ttf",
+      "substitute_font_bold_file": "C:/Windows/Fonts/georgiab.ttf",
+      "font_size_pt": 12.0,
+      "font_weight": "regular",
+      "line_height": 1.4
+    },
+    "instruction_prompt": {
+      "visual_classification": "Medium/SemiBold Sans-Serif",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibri.ttf",
+      "substitute_font_bold_file": "C:/Windows/Fonts/calibrib.ttf",
+      "font_size_pt": 13.0,
+      "font_weight": "semibold",
+      "line_height": 1.3
+    },
+    "exercise_sentence": {
+      "visual_classification": "Book Serif",
+      "substitute_font_family": "Georgia",
+      "substitute_font_file": "C:/Windows/Fonts/georgia.ttf",
+      "substitute_font_bold_file": "C:/Windows/Fonts/georgiab.ttf",
+      "font_size_pt": 13.5,
+      "font_weight": "regular",
+      "line_height": 1.45
+    },
+    "word_bank_item": {
+      "visual_classification": "Clean Sans-Serif",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibri.ttf",
+      "font_size_pt": 14.5,
+      "font_weight": "regular",
+      "line_height": 1.2
+    },
+    "handwriting_sample": {
+      "visual_classification": "Grade 1 Manuscript",
+      "substitute_font_family": "Segoe Print",
+      "substitute_font_file": "C:/Windows/Fonts/segoepr.ttf",
+      "font_size_pt": 18.0,
+      "font_weight": "regular",
+      "line_height": 1.2
+    },
+    "name_label": {
+      "visual_classification": "Small Sans-Serif",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibri.ttf",
+      "font_size_pt": 10.0,
+      "font_weight": "regular",
+      "line_height": 1.1
+    },
+    "footer_skill": {
+      "visual_classification": "Small Sans-Serif",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibri.ttf",
+      "font_size_pt": 9.5,
+      "font_weight": "regular",
+      "line_height": 1.15
+    },
+    "footer_page_number": {
+      "visual_classification": "Bold Sans-Serif",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibrib.ttf",
+      "font_size_pt": 11.0,
+      "font_weight": "bold",
+      "line_height": 1.0
+    },
+    "footer_copyright": {
+      "visual_classification": "Small Sans-Serif",
+      "substitute_font_family": "Calibri",
+      "substitute_font_file": "C:/Windows/Fonts/calibri.ttf",
+      "font_size_pt": 8.5,
+      "font_weight": "regular",
+      "line_height": 1.1
+    },
+    "ccls_badge": {
+      "visual_classification": "Bold Condensed Sans-Serif",
+      "substitute_font_family": "Arial",
+      "substitute_font_file": "C:/Windows/Fonts/arialbd.ttf",
+      "font_size_pt": 7.5,
+      "font_weight": "bold",
+      "line_height": 1.05
+    }
+  },
+  "colors": {
+    "background": "#FFFFFF",
+    "text_primary_clean": "#2B2B2B",
+    "text_primary_scan_measured": "#4F5051",
+    "unit_tab_fill": "#CACCD0",
+    "footer_bar_fill": "#C9CCD0",
+    "concept_box_stroke": "#808285",
+    "lesson_badge_fill": "#FFFFFF",
+    "lesson_badge_stroke": "#77787B",
+    "ccls_badge_fill": "#414042",
+    "ccls_badge_text": "#FFFFFF",
+    "rule_line_stroke": "#4D4D4F",
+    "dotted_guide_stroke": "#808285",
+    "card_border_stroke": "#58595B",
+    "answer_circle_stroke": "#414042",
+    "answer_circle_filled": "#414042"
+  },
+  "strokes_and_radii_pt": {
+    "concept_box_stroke_pt": 2.4,
+    "concept_box_radius_pt": 16.0,
+    "lesson_badge_stroke_pt": 2.0,
+    "lesson_badge_radius_pt": 14.0,
+    "question_card_stroke_pt": 1.0,
+    "question_card_radius_pt": 12.0,
+    "word_bank_stroke_pt": 1.0,
+    "word_bank_radius_pt": 10.0,
+    "writing_line_stroke_pt": 0.75,
+    "dotted_midline_stroke_pt": 0.6,
+    "dotted_midline_dash_pt": [
+      3.0,
+      2.5
+    ],
+    "footer_bar_radius_pt": 8.0
+  },
+  "spacing_pt": {
+    "header_to_concept_gap_pt": 12.0,
+    "concept_to_instruction_gap_pt": 22.0,
+    "instruction_to_exercise_gap_pt": 18.0,
+    "question_vertical_gap_pt": 28.0,
+    "footer_height_pt": 22.0
+  }
+}

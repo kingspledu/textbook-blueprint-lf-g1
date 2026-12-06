@@ -1,0 +1,66 @@
+{
+  "answers_version": "2.0.0",
+  "book_id": "LF_G1",
+  "answers": [
+    {
+      "answer_id": "ANSWER_PAGE_081_Q01",
+      "question_id": "PAGE_081_Q01",
+      "answer_type": "sentence_rewrite",
+      "correct_answer": "planted",
+      "accepted_variants": [
+        "I planted red tomatoes with Dino."
+      ],
+      "explanation": "Add -ed to the regular verb 'plant' to form the past tense 'planted' (modeled example).",
+      "source_page_id": "LF_G1_PDF_081",
+      "answer_key_page_id": "LF_G1_PDF_232"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_081_Q02",
+      "question_id": "PAGE_081_Q02",
+      "answer_type": "sentence_rewrite",
+      "correct_answer": "jumped",
+      "accepted_variants": [
+        "Two small dinos jumped over the hose."
+      ],
+      "explanation": "Add -ed to the regular verb 'jump' to form the past tense 'jumped'.",
+      "source_page_id": "LF_G1_PDF_081",
+      "answer_key_page_id": "LF_G1_PDF_232"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_081_Q03",
+      "question_id": "PAGE_081_Q03",
+      "answer_type": "sentence_rewrite",
+      "correct_answer": "watered",
+      "accepted_variants": [
+        "We watered the tall yellow sunflowers."
+      ],
+      "explanation": "Add -ed to the regular verb 'water' to form the past tense 'watered'.",
+      "source_page_id": "LF_G1_PDF_081",
+      "answer_key_page_id": "LF_G1_PDF_232"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_081_Q04",
+      "question_id": "PAGE_081_Q04",
+      "answer_type": "sentence_rewrite",
+      "correct_answer": "helped",
+      "accepted_variants": [
+        "My dino pals helped dig in the dirt."
+      ],
+      "explanation": "Add -ed to the regular verb 'help' to form the past tense 'helped'.",
+      "source_page_id": "LF_G1_PDF_081",
+      "answer_key_page_id": "LF_G1_PDF_232"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_081_Q05",
+      "question_id": "PAGE_081_Q05",
+      "answer_type": "sentence_rewrite",
+      "correct_answer": "played",
+      "accepted_variants": [
+        "They played near the garden gate."
+      ],
+      "explanation": "Add -ed to the regular verb 'play' to form the past tense 'played'.",
+      "source_page_id": "LF_G1_PDF_081",
+      "answer_key_page_id": "LF_G1_PDF_232"
+    }
+  ]
+}

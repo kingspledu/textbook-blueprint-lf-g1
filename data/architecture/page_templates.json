@@ -1,0 +1,141 @@
+{
+  "templates_version": "2.0.0",
+  "design_system_id": "LF_G1_DESIGN_V1",
+  "page_dimensions_pt": {
+    "width_pt": 566.4,
+    "height_pt": 778.8
+  },
+  "shared_chrome": {
+    "skill_header": {
+      "name_label_pt": {"x": 16.0, "y": 38.0, "width": 265.0, "height": 14.0},
+      "unit_tab_pt": {"x": 425.0, "y": 0.0, "width": 110.0, "height": 62.0},
+      "lesson_badge_pt": {"x": 438.0, "y": 46.0, "width": 84.0, "height": 34.0}
+    },
+    "skill_footer_even": {
+      "bar_pt": {"x": 0.0, "y": 742.0, "width": 288.0, "height": 22.0},
+      "page_num_pt": {"x": 12.0, "y": 746.0, "width": 24.0, "height": 14.0},
+      "ccls_badge_center_pt": {"cx": 64.0, "cy": 753.0, "r": 16.0},
+      "skill_label_pt": {"x": 86.0, "y": 747.0, "width": 190.0, "height": 12.0},
+      "copyright_pt": {"x": 300.0, "y": 748.0, "width": 246.0, "height": 12.0}
+    },
+    "skill_footer_odd": {
+      "copyright_pt": {"x": 18.0, "y": 748.0, "width": 246.0, "height": 12.0},
+      "bar_pt": {"x": 270.0, "y": 742.0, "width": 296.4, "height": 22.0},
+      "skill_label_pt": {"x": 284.0, "y": 745.0, "width": 188.0, "height": 18.0},
+      "ccls_badge_center_pt": {"cx": 496.0, "cy": 753.0, "r": 16.0},
+      "page_num_pt": {"x": 526.0, "y": 746.0, "width": 24.0, "height": 14.0}
+    }
+  },
+  "templates": [
+    {
+      "template_id": "SKILL_PICTURE_CHOICE_2X2_V1",
+      "template_name": "Skill Page — 2x2 Picture Multiple Choice Cards",
+      "applicable_page_types": ["skill_picture_choice_2x2"],
+      "layout_regions_pt": {
+        "header": {"x": 0.0, "y": 0.0, "width": 566.4, "height": 80.0},
+        "concept_box": {"x": 14.0, "y": 65.0, "width": 520.0, "height": 126.0},
+        "instruction": {"x": 14.0, "y": 212.0, "width": 520.0, "height": 22.0},
+        "exercise_grid": {"x": 14.0, "y": 244.0, "width": 522.0, "height": 424.0},
+        "footer": {"x": 0.0, "y": 734.0, "width": 566.4, "height": 44.8}
+      },
+      "fixed_components": ["skill_header", "concept_box_frame", "card_grid_2x2", "skill_footer"],
+      "variable_slots": ["unit_name", "lesson_number", "concept_rules", "concept_examples", "instruction_text", "card_1..4_illustration", "card_1..4_options", "footer_skill_name", "footer_page_number"],
+      "example_page_ids": ["LF_G1_PDF_016"]
+    },
+    {
+      "template_id": "SKILL_SENTENCE_REWRITE_V1",
+      "template_name": "Skill Page — Sentence Rewrite with Modeled Example",
+      "applicable_page_types": ["skill_sentence_rewrite"],
+      "layout_regions_pt": {
+        "header": {"x": 0.0, "y": 0.0, "width": 566.4, "height": 80.0},
+        "concept_box": {"x": 15.0, "y": 65.0, "width": 518.0, "height": 97.0},
+        "instruction": {"x": 15.0, "y": 182.0, "width": 518.0, "height": 40.0},
+        "exercise_list": {"x": 32.0, "y": 242.0, "width": 495.0, "height": 440.0},
+        "illustration_inset": {"x": 350.0, "y": 335.0, "width": 175.0, "height": 145.0},
+        "footer": {"x": 0.0, "y": 734.0, "width": 566.4, "height": 44.8}
+      },
+      "fixed_components": ["skill_header", "concept_box_frame", "numbered_rewrite_items", "skill_footer"],
+      "variable_slots": ["unit_name", "lesson_number", "concept_rules", "concept_examples", "instruction_text", "items_1..5", "inset_illustration", "ccls_code", "footer_skill_name"],
+      "example_page_ids": ["LF_G1_PDF_080"]
+    },
+    {
+      "template_id": "SKILL_FILL_BLANK_BASEWORD_V1",
+      "template_name": "Skill Page — Fill in the Blank with Base Word Cue",
+      "applicable_page_types": ["skill_fill_blank_baseword"],
+      "layout_regions_pt": {
+        "header": {"x": 0.0, "y": 0.0, "width": 566.4, "height": 80.0},
+        "concept_box": {"x": 18.0, "y": 65.0, "width": 520.0, "height": 142.0},
+        "instruction": {"x": 18.0, "y": 226.0, "width": 520.0, "height": 22.0},
+        "exercise_list": {"x": 36.0, "y": 268.0, "width": 495.0, "height": 420.0},
+        "illustration_inset": {"x": 300.0, "y": 510.0, "width": 245.0, "height": 225.0},
+        "footer": {"x": 0.0, "y": 734.0, "width": 566.4, "height": 44.8}
+      },
+      "fixed_components": ["skill_header", "concept_box_frame", "two_col_example_table", "fill_blank_items", "skill_footer"],
+      "variable_slots": ["unit_name", "lesson_number", "concept_rule", "example_table_cols", "instruction_text", "items_1..6", "inset_illustration", "footer_skill_name"],
+      "example_page_ids": ["LF_G1_PDF_092"]
+    },
+    {
+      "template_id": "SKILL_MIXED_CIRCLE_WORDBANK_V1",
+      "template_name": "Skill Page — Circle Items + Word Bank Completion",
+      "applicable_page_types": ["skill_mixed_circle_wordbank"],
+      "layout_regions_pt": {
+        "header": {"x": 0.0, "y": 0.0, "width": 566.4, "height": 80.0},
+        "concept_box": {"x": 17.0, "y": 66.0, "width": 518.0, "height": 126.0},
+        "part1_instruction": {"x": 17.0, "y": 212.0, "width": 518.0, "height": 22.0},
+        "part1_items": {"x": 34.0, "y": 248.0, "width": 240.0, "height": 260.0},
+        "part1_illustrations": {"x": 270.0, "y": 210.0, "width": 265.0, "height": 310.0},
+        "part2_instruction": {"x": 17.0, "y": 524.0, "width": 518.0, "height": 22.0},
+        "word_bank": {"x": 138.0, "y": 554.0, "width": 284.0, "height": 36.0},
+        "part2_items": {"x": 36.0, "y": 612.0, "width": 480.0, "height": 85.0},
+        "footer": {"x": 0.0, "y": 734.0, "width": 566.4, "height": 44.8}
+      },
+      "fixed_components": ["skill_header", "concept_box_frame", "word_bank_pill", "skill_footer"],
+      "variable_slots": ["unit_name", "lesson_number", "concept_rule", "example_table", "part1_instruction", "part1_items_1..6", "part2_instruction", "word_bank_words", "part2_items_7..8"],
+      "example_page_ids": ["LF_G1_PDF_102"]
+    },
+    {
+      "template_id": "REVIEW_MULTI_SECTION_V1",
+      "template_name": "Review Page — Multi-Section Assessment (No Concept Box)",
+      "applicable_page_types": ["review_multi_section"],
+      "layout_regions_pt": {
+        "header": {"x": 0.0, "y": 0.0, "width": 566.4, "height": 86.0},
+        "section_1_mc": {"x": 18.0, "y": 90.0, "width": 516.0, "height": 245.0},
+        "section_2_circle": {"x": 18.0, "y": 346.0, "width": 516.0, "height": 165.0},
+        "section_3_write": {"x": 18.0, "y": 526.0, "width": 516.0, "height": 185.0},
+        "footer": {"x": 0.0, "y": 734.0, "width": 566.4, "height": 44.8}
+      },
+      "fixed_components": ["skill_header", "mc_bubble_abc", "circle_sentences", "primary_3line_guide", "skill_footer"],
+      "variable_slots": ["unit_name", "review_label", "section_1_items", "section_2_items", "section_3_items", "ccls_code", "footer_skill_name"],
+      "example_page_ids": ["LF_G1_PDF_038"]
+    },
+    {
+      "template_id": "ANSWER_KEY_2X2_V1",
+      "template_name": "Answer Key — 2x2 Reduced Page Grid",
+      "applicable_page_types": ["answer_key_2x2_grid"],
+      "layout_regions_pt": {
+        "header": {"x": 0.0, "y": 14.0, "width": 566.4, "height": 30.0},
+        "cell_tl": {"x": 10.0, "y": 68.0, "width": 244.0, "height": 320.0},
+        "cell_tr": {"x": 288.0, "y": 68.0, "width": 244.0, "height": 320.0},
+        "cell_bl": {"x": 10.0, "y": 424.0, "width": 244.0, "height": 320.0},
+        "cell_br": {"x": 288.0, "y": 424.0, "width": 244.0, "height": 320.0},
+        "footer": {"x": 0.0, "y": 744.0, "width": 566.4, "height": 28.0}
+      },
+      "fixed_components": ["answer_key_header", "reduced_page_frame_2x2", "answer_key_footer"],
+      "variable_slots": ["cell_1..4_page_label", "cell_1..4_reduced_page_with_answers", "answer_key_page_number"],
+      "example_page_ids": ["LF_G1_PDF_215"]
+    },
+    {
+      "template_id": "DLR_HALF_PAGE_2UP_V1",
+      "template_name": "Daily Language Review — 2-Up Stacked Half-Page",
+      "applicable_page_types": ["daily_language_review_sample"],
+      "layout_regions_pt": {
+        "day_top": {"x": 12.0, "y": 16.0, "width": 542.0, "height": 355.0},
+        "day_bottom": {"x": 12.0, "y": 390.0, "width": 542.0, "height": 350.0},
+        "footer": {"x": 12.0, "y": 744.0, "width": 542.0, "height": 24.0}
+      },
+      "fixed_components": ["dlr_week_day_banner", "dlr_exercise_block", "dlr_sample_footer"],
+      "variable_slots": ["week_number", "day_top_number", "day_top_items", "day_bottom_number", "day_bottom_items", "footer_page_number"],
+      "example_page_ids": ["LF_G1_PDF_265"]
+    }
+  ]
+}

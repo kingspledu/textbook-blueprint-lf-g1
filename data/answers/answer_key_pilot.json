@@ -1,0 +1,276 @@
+{
+  "data_version": "2.0.0",
+  "scope": "PILOT_5_PAGES",
+  "answers": [
+    {
+      "answer_id": "ANSWER_PAGE_016_Q01",
+      "question_id": "PAGE_016_Q01",
+      "answer_type": "multiple_choice",
+      "correct_answer": "boy",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_016_Q02",
+      "question_id": "PAGE_016_Q02",
+      "answer_type": "multiple_choice",
+      "correct_answer": "park",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_016_Q03",
+      "question_id": "PAGE_016_Q03",
+      "answer_type": "multiple_choice",
+      "correct_answer": "dog",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_016_Q04",
+      "question_id": "PAGE_016_Q04",
+      "answer_type": "multiple_choice",
+      "correct_answer": "book",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_016",
+      "answer_key_page_id": "LF_G1_PDF_215"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q01",
+      "question_id": "PAGE_038_Q01",
+      "answer_type": "multiple_choice",
+      "correct_answer": "B",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q02",
+      "question_id": "PAGE_038_Q02",
+      "answer_type": "multiple_choice",
+      "correct_answer": "C",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q03",
+      "question_id": "PAGE_038_Q03",
+      "answer_type": "circle_words",
+      "correct_answer": "Sparky’s, Saturday",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q04",
+      "question_id": "PAGE_038_Q04",
+      "answer_type": "circle_words",
+      "correct_answer": "Memorial Day, May",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q05",
+      "question_id": "PAGE_038_Q05",
+      "answer_type": "circle_words",
+      "correct_answer": "New York City, Big Ed’s Burgers",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q06",
+      "question_id": "PAGE_038_Q06",
+      "answer_type": "short_text",
+      "correct_answer": "Labor Day",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_038_Q07",
+      "question_id": "PAGE_038_Q07",
+      "answer_type": "short_text",
+      "correct_answer": "Sue",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_038",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q01",
+      "question_id": "PAGE_080_Q01",
+      "answer_type": "short_text",
+      "correct_answer": "walk",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q02",
+      "question_id": "PAGE_080_Q02",
+      "answer_type": "short_text",
+      "correct_answer": "work",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q03",
+      "question_id": "PAGE_080_Q03",
+      "answer_type": "short_text",
+      "correct_answer": "play",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q04",
+      "question_id": "PAGE_080_Q04",
+      "answer_type": "short_text",
+      "correct_answer": "talk",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_080_Q05",
+      "question_id": "PAGE_080_Q05",
+      "answer_type": "short_text",
+      "correct_answer": "want",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_080",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q01",
+      "question_id": "PAGE_092_Q01",
+      "answer_type": "short_text",
+      "correct_answer": "visits",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q02",
+      "question_id": "PAGE_092_Q02",
+      "answer_type": "short_text",
+      "correct_answer": "searches",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q03",
+      "question_id": "PAGE_092_Q03",
+      "answer_type": "short_text",
+      "correct_answer": "finds",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q04",
+      "question_id": "PAGE_092_Q04",
+      "answer_type": "short_text",
+      "correct_answer": "munches",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q05",
+      "question_id": "PAGE_092_Q05",
+      "answer_type": "short_text",
+      "correct_answer": "hushes",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_092_Q06",
+      "question_id": "PAGE_092_Q06",
+      "answer_type": "short_text",
+      "correct_answer": "dashes",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_092",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q01",
+      "question_id": "PAGE_102_Q01",
+      "answer_type": "boolean_circle",
+      "correct_answer": "circle",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q02",
+      "question_id": "PAGE_102_Q02",
+      "answer_type": "boolean_circle",
+      "correct_answer": "none",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q03",
+      "question_id": "PAGE_102_Q03",
+      "answer_type": "boolean_circle",
+      "correct_answer": "circle",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q04",
+      "question_id": "PAGE_102_Q04",
+      "answer_type": "boolean_circle",
+      "correct_answer": "none",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q05",
+      "question_id": "PAGE_102_Q05",
+      "answer_type": "boolean_circle",
+      "correct_answer": "circle",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q06",
+      "question_id": "PAGE_102_Q06",
+      "answer_type": "boolean_circle",
+      "correct_answer": "none",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q07",
+      "question_id": "PAGE_102_Q07",
+      "answer_type": "short_text",
+      "correct_answer": "summer",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    },
+    {
+      "answer_id": "ANSWER_PAGE_102_Q08",
+      "question_id": "PAGE_102_Q08",
+      "answer_type": "short_text",
+      "correct_answer": "winter",
+      "accepted_variants": [],
+      "source_page_id": "LF_G1_PDF_102",
+      "answer_key_page_id": "TO_BE_MAPPED"
+    }
+  ]
+}

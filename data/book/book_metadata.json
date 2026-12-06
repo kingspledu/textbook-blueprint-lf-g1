@@ -1,0 +1,42 @@
+{
+  "book_id": "LF_G1",
+  "title": "Language Fundamentals",
+  "grade_level": "Grade 1",
+  "production_mode": "Edition-Matched",
+  "source_document": {
+    "file_name": "Language Fundamentals Grade 1.pdf",
+    "sha256": "1772661d29eaad24763677d83bf4b8de33358c564d833dd9e89accf3d5fb783b",
+    "total_physical_pages": 270,
+    "page_width_pt": 566.4,
+    "page_height_pt": 778.8,
+    "page_width_mm": 199.81,
+    "page_height_mm": 274.74,
+    "image_width_px": 2360,
+    "image_height_px": 3245,
+    "dpi": 300,
+    "text_layer_available": false
+  },
+  "page_ranges": [
+    {
+      "range_id": "FRONT_MATTER",
+      "pdf_start": 1,
+      "pdf_end": 10
+    },
+    {
+      "range_id": "MAIN_CONTENT",
+      "pdf_start": 11,
+      "pdf_end": 214
+    },
+    {
+      "range_id": "ANSWER_KEY",
+      "pdf_start": 215,
+      "pdf_end": 264
+    },
+    {
+      "range_id": "DAILY_LANGUAGE_REVIEW_SAMPLE",
+      "pdf_start": 265,
+      "pdf_end": 270
+    }
+  ],
+  "data_version": "2.0.0"
+}

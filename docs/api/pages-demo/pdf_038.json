@@ -1,0 +1,447 @@
+{
+  "page_id": "LF_G1_PDF_038",
+  "physical_pdf_page": 38,
+  "printed_page_number": 38,
+  "parity": "even",
+  "section_id": "MAIN_CONTENT",
+  "unit_id": "NOUNS",
+  "page_type": "review_multi_section",
+  "template_id": "REVIEW_MULTI_SECTION_V1",
+  "source_asset_id": "SOURCE_PAGE_038",
+  "page_dimensions": {
+    "width_pt": 566.4,
+    "height_pt": 778.8,
+    "width_mm": 199.81,
+    "height_mm": 274.74
+  },
+  "learning_objectives": [
+    {
+      "skill_id": "NOUNS_REV4",
+      "skill_name": "Use Proper Nouns",
+      "learning_objective": "Identify and correctly capitalize proper nouns."
+    }
+  ],
+  "standards": [
+    {
+      "standard_code": "CCLS 1.1b",
+      "verification_status": "verified"
+    }
+  ],
+  "reading_order": [
+    "COMP_038_HEADER",
+    "COMP_038_INST1",
+    "COMP_038_Q1",
+    "COMP_038_Q2",
+    "COMP_038_INST2",
+    "COMP_038_Q3",
+    "COMP_038_Q4",
+    "COMP_038_Q5",
+    "COMP_038_INST3",
+    "COMP_038_Q6",
+    "COMP_038_Q7",
+    "COMP_038_FOOTER"
+  ],
+  "components": [
+    {
+      "component_id": "COMP_038_HEADER",
+      "component_type": "skill_header",
+      "bbox_pt": {
+        "x": 0,
+        "y": 0,
+        "width": 566.4,
+        "height": 84
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 0,
+        "width": 2360,
+        "height": 350
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 0.1079
+      },
+      "data": {
+        "unit_name": "Nouns",
+        "badge_text": "Review 4",
+        "show_name_line": true
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_038_INST1",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 18,
+        "y": 92,
+        "width": 516,
+        "height": 20
+      },
+      "bbox_px": {
+        "x": 75,
+        "y": 383,
+        "width": 2150,
+        "height": 83
+      },
+      "bbox_normalized": {
+        "x": 0.0318,
+        "y": 0.118,
+        "width": 0.911,
+        "height": 0.0256
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Fill in the circle by the correct answer.",
+          "verified_text": "Fill in the circle by the correct answer.",
+          "normalized_text": "Fill in the circle by the correct answer.",
+          "verification_status": "verified",
+          "verification_method": "direct_visual_inspection_against_300dpi_scan"
+        }
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_038_Q1",
+      "component_type": "mc_bubble_abc_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 134,
+        "width": 480,
+        "height": 90
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 558,
+        "width": 2000,
+        "height": 375
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.172,
+        "width": 0.8475,
+        "height": 0.1156
+      },
+      "data": {
+        "question_id": "PAGE_038_Q01",
+        "item_number": 1,
+        "prompt": "A proper noun begins with a ______.",
+        "choices": [
+          {
+            "label": "A",
+            "text": "lowercase letter"
+          },
+          {
+            "label": "B",
+            "text": "capital letter"
+          },
+          {
+            "label": "C",
+            "text": "number"
+          }
+        ]
+      },
+      "content_slot_ids": [
+        "SLOT_038_Q01"
+      ]
+    },
+    {
+      "component_id": "COMP_038_Q2",
+      "component_type": "mc_bubble_abc_item",
+      "bbox_pt": {
+        "x": 36,
+        "y": 236,
+        "width": 480,
+        "height": 90
+      },
+      "bbox_px": {
+        "x": 150,
+        "y": 983,
+        "width": 2000,
+        "height": 375
+      },
+      "bbox_normalized": {
+        "x": 0.0636,
+        "y": 0.3029,
+        "width": 0.8475,
+        "height": 0.1156
+      },
+      "data": {
+        "question_id": "PAGE_038_Q02",
+        "item_number": 2,
+        "prompt": "Which are proper nouns?",
+        "choices": [
+          {
+            "label": "A",
+            "text": "star, ocean, ship, cloud"
+          },
+          {
+            "label": "B",
+            "text": "planet, diver, crab, boat"
+          },
+          {
+            "label": "C",
+            "text": "Monday, Capt. Vega, Mars, Pacific"
+          }
+        ]
+      },
+      "content_slot_ids": [
+        "SLOT_038_Q02"
+      ]
+    },
+    {
+      "component_id": "COMP_038_INST2",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 18,
+        "y": 348,
+        "width": 516,
+        "height": 20
+      },
+      "bbox_px": {
+        "x": 75,
+        "y": 1450,
+        "width": 2150,
+        "height": 83
+      },
+      "bbox_normalized": {
+        "x": 0.0318,
+        "y": 0.4468,
+        "width": 0.911,
+        "height": 0.0256
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Read the sentence. Circle the proper nouns.",
+          "verified_text": "Read the sentence. Circle the proper nouns.",
+          "normalized_text": "Read the sentence. Circle the proper nouns.",
+          "verification_status": "verified",
+          "verification_method": "direct_visual_inspection_against_300dpi_scan"
+        }
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_038_Q3",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 38,
+        "y": 390,
+        "width": 480,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 158,
+        "y": 1625,
+        "width": 2000,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0669,
+        "y": 0.5008,
+        "width": 0.8475,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_038_Q03",
+        "item_number": 3,
+        "text": "Astronaut Leo launched on Friday."
+      },
+      "content_slot_ids": [
+        "SLOT_038_Q03"
+      ]
+    },
+    {
+      "component_id": "COMP_038_Q4",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 38,
+        "y": 434,
+        "width": 480,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 158,
+        "y": 1808,
+        "width": 2000,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0669,
+        "y": 0.5572,
+        "width": 0.8475,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_038_Q04",
+        "item_number": 4,
+        "text": "The Space Museum opens in July."
+      },
+      "content_slot_ids": [
+        "SLOT_038_Q04"
+      ]
+    },
+    {
+      "component_id": "COMP_038_Q5",
+      "component_type": "circle_sentence_item",
+      "bbox_pt": {
+        "x": 38,
+        "y": 476,
+        "width": 480,
+        "height": 24
+      },
+      "bbox_px": {
+        "x": 158,
+        "y": 1983,
+        "width": 2000,
+        "height": 100
+      },
+      "bbox_normalized": {
+        "x": 0.0669,
+        "y": 0.6111,
+        "width": 0.8475,
+        "height": 0.0308
+      },
+      "data": {
+        "question_id": "PAGE_038_Q05",
+        "item_number": 5,
+        "text": "We sailed on the Blue Wave near Hawaii."
+      },
+      "content_slot_ids": [
+        "SLOT_038_Q05"
+      ]
+    },
+    {
+      "component_id": "COMP_038_INST3",
+      "component_type": "instruction_prompt",
+      "bbox_pt": {
+        "x": 18,
+        "y": 530,
+        "width": 516,
+        "height": 20
+      },
+      "bbox_px": {
+        "x": 75,
+        "y": 2208,
+        "width": 2150,
+        "height": 83
+      },
+      "bbox_normalized": {
+        "x": 0.0318,
+        "y": 0.6804,
+        "width": 0.911,
+        "height": 0.0256
+      },
+      "data": {
+        "text": {
+          "raw_ocr_text": "Read the sentence. Write the underlined word or words correctly on the line.",
+          "verified_text": "Read the sentence. Write the underlined word or words correctly on the line.",
+          "normalized_text": "Read the sentence. Write the underlined word or words correctly on the line.",
+          "verification_status": "verified",
+          "verification_method": "direct_visual_inspection_against_300dpi_scan"
+        }
+      },
+      "content_slot_ids": []
+    },
+    {
+      "component_id": "COMP_038_Q6",
+      "component_type": "primary_writing_line_item",
+      "bbox_pt": {
+        "x": 38,
+        "y": 566,
+        "width": 505,
+        "height": 50
+      },
+      "bbox_px": {
+        "x": 158,
+        "y": 2358,
+        "width": 2104,
+        "height": 208
+      },
+      "bbox_normalized": {
+        "x": 0.0669,
+        "y": 0.7267,
+        "width": 0.8915,
+        "height": 0.0641
+      },
+      "data": {
+        "question_id": "PAGE_038_Q06",
+        "item_number": 6,
+        "prompt": "Our club visits mars.",
+        "underlined_span": "mars"
+      },
+      "content_slot_ids": [
+        "SLOT_038_Q06"
+      ]
+    },
+    {
+      "component_id": "COMP_038_Q7",
+      "component_type": "primary_writing_line_item",
+      "bbox_pt": {
+        "x": 38,
+        "y": 632,
+        "width": 505,
+        "height": 50
+      },
+      "bbox_px": {
+        "x": 158,
+        "y": 2633,
+        "width": 2104,
+        "height": 208
+      },
+      "bbox_normalized": {
+        "x": 0.0669,
+        "y": 0.8114,
+        "width": 0.8915,
+        "height": 0.0641
+      },
+      "data": {
+        "question_id": "PAGE_038_Q07",
+        "item_number": 7,
+        "prompt": "I swam with my friend maya.",
+        "underlined_span": "maya"
+      },
+      "content_slot_ids": [
+        "SLOT_038_Q07"
+      ]
+    },
+    {
+      "component_id": "COMP_038_FOOTER",
+      "component_type": "skill_footer",
+      "bbox_pt": {
+        "x": 0,
+        "y": 734,
+        "width": 566.4,
+        "height": 44.8
+      },
+      "bbox_px": {
+        "x": 0,
+        "y": 3058,
+        "width": 2360,
+        "height": 187
+      },
+      "bbox_normalized": {
+        "x": 0.0,
+        "y": 0.9424,
+        "width": 1.0,
+        "height": 0.0576
+      },
+      "data": {
+        "printed_page_number": 38,
+        "skill_title": "Use Proper Nouns",
+        "ccls_code": "CCLS 1.1b",
+        "copyright_text": "Language Fundamentals • Edition-Matched Demo • Ocean & Space",
+        "parity": "even"
+      },
+      "content_slot_ids": []
+    }
+  ],
+  "asset_refs": [],
+  "verification": {
+    "ocr_status": "verified",
+    "layout_status": "verified",
+    "visual_status": "verified",
+    "overall_status": "passed"
+  }
+}
