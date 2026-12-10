@@ -1,0 +1,1842 @@
+{
+  "book_id": "LF_G1",
+  "total_skills": 204,
+  "skills": [
+    {
+      "skill_id": "HANDWRITING_011",
+      "page_id": "LF_G1_PDF_011",
+      "unit_id": "HANDWRITING",
+      "skill_name": "Print All Upper- and Lowercase Letters, Traditional Manuscript",
+      "ccls_code": "CCLS 1.1a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "HANDWRITING_012",
+      "page_id": "LF_G1_PDF_012",
+      "unit_id": "HANDWRITING",
+      "skill_name": "Print All Upper- and Lowercase Letters, Traditional Manuscript",
+      "ccls_code": "CCLS 1.1a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "HANDWRITING_013",
+      "page_id": "LF_G1_PDF_013",
+      "unit_id": "HANDWRITING",
+      "skill_name": "Print All Upper- and Lowercase Letters, Modern Manuscript",
+      "ccls_code": "CCLS 1.1a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "HANDWRITING_014",
+      "page_id": "LF_G1_PDF_014",
+      "unit_id": "HANDWRITING",
+      "skill_name": "Print All Upper- and Lowercase Letters, Modern Manuscript",
+      "ccls_code": "CCLS 1.1a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "HANDWRITING_015",
+      "page_id": "LF_G1_PDF_015",
+      "unit_id": "HANDWRITING",
+      "skill_name": "Print All Upper- and Lowercase Letters, Traditional or Modern Manuscript",
+      "ccls_code": "CCLS 1.1a",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_016",
+      "page_id": "LF_G1_PDF_016",
+      "unit_id": "NOUNS",
+      "skill_name": "Identify Nouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_017",
+      "page_id": "LF_G1_PDF_017",
+      "unit_id": "NOUNS",
+      "skill_name": "Identify Nouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_018",
+      "page_id": "LF_G1_PDF_018",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Common Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_019",
+      "page_id": "LF_G1_PDF_019",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Common Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_020",
+      "page_id": "LF_G1_PDF_020",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Common Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_021",
+      "page_id": "LF_G1_PDF_021",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Common Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_022",
+      "page_id": "LF_G1_PDF_022",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Common Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_023",
+      "page_id": "LF_G1_PDF_023",
+      "unit_id": "NOUNS",
+      "skill_name": "Identify Singular and Plural Nouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_024",
+      "page_id": "LF_G1_PDF_024",
+      "unit_id": "NOUNS",
+      "skill_name": "Identify Singular and Plural Nouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_025",
+      "page_id": "LF_G1_PDF_025",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Singular and Plural Nouns with Matching Verbs",
+      "ccls_code": "CCLS 1.1c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_026",
+      "page_id": "LF_G1_PDF_026",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Singular and Plural Nouns with Matching Verbs",
+      "ccls_code": "CCLS 1.1c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_027",
+      "page_id": "LF_G1_PDF_027",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Singular and Plural Nouns with Matching Verbs",
+      "ccls_code": "CCLS 1.1c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_028",
+      "page_id": "LF_G1_PDF_028",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Singular and Plural Nouns with Matching Verbs",
+      "ccls_code": "CCLS 1.1c",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_029",
+      "page_id": "LF_G1_PDF_029",
+      "unit_id": "NOUNS",
+      "skill_name": "Identify Irregular Plural Nouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_030",
+      "page_id": "LF_G1_PDF_030",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Irregular Plural Nouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_031",
+      "page_id": "LF_G1_PDF_031",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Possessive Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_032",
+      "page_id": "LF_G1_PDF_032",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Possessive Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_033",
+      "page_id": "LF_G1_PDF_033",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Possessive Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_034",
+      "page_id": "LF_G1_PDF_034",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Possessive Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_035",
+      "page_id": "LF_G1_PDF_035",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Proper Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_036",
+      "page_id": "LF_G1_PDF_036",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Proper Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_037",
+      "page_id": "LF_G1_PDF_037",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Proper Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "NOUNS_038",
+      "page_id": "LF_G1_PDF_038",
+      "unit_id": "NOUNS",
+      "skill_name": "Use Proper Nouns",
+      "ccls_code": "CCLS 1.1b",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_039",
+      "page_id": "LF_G1_PDF_039",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Identify Adjectives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_040",
+      "page_id": "LF_G1_PDF_040",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Identify Adjectives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_041",
+      "page_id": "LF_G1_PDF_041",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Descriptive Adjectives (sight)",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_042",
+      "page_id": "LF_G1_PDF_042",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Identify Descriptive Adjectives (number and sight)",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_043",
+      "page_id": "LF_G1_PDF_043",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Identify Descriptive Adjectives (sound and touch)",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_044",
+      "page_id": "LF_G1_PDF_044",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Identify Descriptive Adjectives (taste and smell)",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_045",
+      "page_id": "LF_G1_PDF_045",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Identify Adjective Placement",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_046",
+      "page_id": "LF_G1_PDF_046",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Place Adjectives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_047",
+      "page_id": "LF_G1_PDF_047",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Frequently Occurring Adjectives",
+      "ccls_code": "CCLS 1.1f",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_048",
+      "page_id": "LF_G1_PDF_048",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Frequently Occurring Adjectives",
+      "ccls_code": "CCLS 1.1f",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_049",
+      "page_id": "LF_G1_PDF_049",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Frequently Occurring Adjectives",
+      "ccls_code": "CCLS 1.1f",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_050",
+      "page_id": "LF_G1_PDF_050",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Determiners (demonstratives)",
+      "ccls_code": "CCLS 1.1h",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_051",
+      "page_id": "LF_G1_PDF_051",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Determiners (demonstratives)",
+      "ccls_code": "CCLS 1.1h",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_052",
+      "page_id": "LF_G1_PDF_052",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Determiners (demonstratives)",
+      "ccls_code": "CCLS 1.1h",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_053",
+      "page_id": "LF_G1_PDF_053",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Determiners (articles)",
+      "ccls_code": "CCLS 1.1h",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_054",
+      "page_id": "LF_G1_PDF_054",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Determiners (articles)",
+      "ccls_code": "CCLS 1.1h",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_055",
+      "page_id": "LF_G1_PDF_055",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Determiners (articles)",
+      "ccls_code": "CCLS 1.1h",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_056",
+      "page_id": "LF_G1_PDF_056",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Comparative Adjectives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_057",
+      "page_id": "LF_G1_PDF_057",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Superlative Adjectives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_058",
+      "page_id": "LF_G1_PDF_058",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Comparative and Superlative Adjectives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_059",
+      "page_id": "LF_G1_PDF_059",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Good, Better, and Best",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADJECTIVES_060",
+      "page_id": "LF_G1_PDF_060",
+      "unit_id": "ADJECTIVES",
+      "skill_name": "Use Bad, Worse, and Worst",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_061",
+      "page_id": "LF_G1_PDF_061",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Singular Pronouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_062",
+      "page_id": "LF_G1_PDF_062",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Singular Pronouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_063",
+      "page_id": "LF_G1_PDF_063",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Plural Pronouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_064",
+      "page_id": "LF_G1_PDF_064",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Plural Pronouns",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_065",
+      "page_id": "LF_G1_PDF_065",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Singular and Plural You",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_066",
+      "page_id": "LF_G1_PDF_066",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Personal Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_067",
+      "page_id": "LF_G1_PDF_067",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Personal Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_068",
+      "page_id": "LF_G1_PDF_068",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Personal Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_069",
+      "page_id": "LF_G1_PDF_069",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Possessive Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_070",
+      "page_id": "LF_G1_PDF_070",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Possessive Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_071",
+      "page_id": "LF_G1_PDF_071",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Possessive Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_072",
+      "page_id": "LF_G1_PDF_072",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Indefinite Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_073",
+      "page_id": "LF_G1_PDF_073",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Indefinite Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PRONOUNS_074",
+      "page_id": "LF_G1_PDF_074",
+      "unit_id": "PRONOUNS",
+      "skill_name": "Use Indefinite Pronouns",
+      "ccls_code": "CCLS 1.1d",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_075",
+      "page_id": "LF_G1_PDF_075",
+      "unit_id": "VERBS",
+      "skill_name": "Identify Verbs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_076",
+      "page_id": "LF_G1_PDF_076",
+      "unit_id": "VERBS",
+      "skill_name": "Identify Verbs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_077",
+      "page_id": "LF_G1_PDF_077",
+      "unit_id": "VERBS",
+      "skill_name": "Identify Singular and Plural Verbs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_078",
+      "page_id": "LF_G1_PDF_078",
+      "unit_id": "VERBS",
+      "skill_name": "Use Singular and Plural Verbs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_079",
+      "page_id": "LF_G1_PDF_079",
+      "unit_id": "VERBS",
+      "skill_name": "Use Present Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_080",
+      "page_id": "LF_G1_PDF_080",
+      "unit_id": "VERBS",
+      "skill_name": "Use Present Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_081",
+      "page_id": "LF_G1_PDF_081",
+      "unit_id": "VERBS",
+      "skill_name": "Use Past Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_082",
+      "page_id": "LF_G1_PDF_082",
+      "unit_id": "VERBS",
+      "skill_name": "Use Past Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_083",
+      "page_id": "LF_G1_PDF_083",
+      "unit_id": "VERBS",
+      "skill_name": "Use Future Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_084",
+      "page_id": "LF_G1_PDF_084",
+      "unit_id": "VERBS",
+      "skill_name": "Use Future Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_085",
+      "page_id": "LF_G1_PDF_085",
+      "unit_id": "VERBS",
+      "skill_name": "Use Present, Past, and Future Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_086",
+      "page_id": "LF_G1_PDF_086",
+      "unit_id": "VERBS",
+      "skill_name": "Use Present, Past, and Future Tense Verbs",
+      "ccls_code": "CCLS 1.1e",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_087",
+      "page_id": "LF_G1_PDF_087",
+      "unit_id": "VERBS",
+      "skill_name": "Use Irregular Verbs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_088",
+      "page_id": "LF_G1_PDF_088",
+      "unit_id": "VERBS",
+      "skill_name": "Use Irregular Verbs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_089",
+      "page_id": "LF_G1_PDF_089",
+      "unit_id": "VERBS",
+      "skill_name": "Use Is and Are",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_090",
+      "page_id": "LF_G1_PDF_090",
+      "unit_id": "VERBS",
+      "skill_name": "Use Is, Are, Was, and Were",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_091",
+      "page_id": "LF_G1_PDF_091",
+      "unit_id": "VERBS",
+      "skill_name": "Identify Noun-Verb Agreement",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VERBS_092",
+      "page_id": "LF_G1_PDF_092",
+      "unit_id": "VERBS",
+      "skill_name": "Use Noun-Verb Agreement",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADVERBS_093",
+      "page_id": "LF_G1_PDF_093",
+      "unit_id": "ADVERBS",
+      "skill_name": "Identify Adverbs That Tell How",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADVERBS_094",
+      "page_id": "LF_G1_PDF_094",
+      "unit_id": "ADVERBS",
+      "skill_name": "Identify Adverbs That Tell When",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADVERBS_095",
+      "page_id": "LF_G1_PDF_095",
+      "unit_id": "ADVERBS",
+      "skill_name": "Identify Adverbs That Tell Where",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "ADVERBS_096",
+      "page_id": "LF_G1_PDF_096",
+      "unit_id": "ADVERBS",
+      "skill_name": "Form Adverbs with ly",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PREPOSITIONS_097",
+      "page_id": "LF_G1_PDF_097",
+      "unit_id": "PREPOSITIONS",
+      "skill_name": "Identify Prepositions",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PREPOSITIONS_098",
+      "page_id": "LF_G1_PDF_098",
+      "unit_id": "PREPOSITIONS",
+      "skill_name": "Use Frequently Occurring Prepositions",
+      "ccls_code": "CCLS 1.1i",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PREPOSITIONS_099",
+      "page_id": "LF_G1_PDF_099",
+      "unit_id": "PREPOSITIONS",
+      "skill_name": "Use Frequently Occurring Prepositions",
+      "ccls_code": "CCLS 1.1i",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PREPOSITIONS_100",
+      "page_id": "LF_G1_PDF_100",
+      "unit_id": "PREPOSITIONS",
+      "skill_name": "Use Frequently Occurring Prepositions",
+      "ccls_code": "CCLS 1.1i",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PREPOSITIONS_101",
+      "page_id": "LF_G1_PDF_101",
+      "unit_id": "PREPOSITIONS",
+      "skill_name": "Use Frequently Occurring Prepositions",
+      "ccls_code": "CCLS 1.1i",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_102",
+      "page_id": "LF_G1_PDF_102",
+      "unit_id": "SENTENCES",
+      "skill_name": "Identify Sentences",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_103",
+      "page_id": "LF_G1_PDF_103",
+      "unit_id": "SENTENCES",
+      "skill_name": "Identify Sentences",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_104",
+      "page_id": "LF_G1_PDF_104",
+      "unit_id": "SENTENCES",
+      "skill_name": "Form Complete Sentences",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_105",
+      "page_id": "LF_G1_PDF_105",
+      "unit_id": "SENTENCES",
+      "skill_name": "Form Complete Sentences",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_106",
+      "page_id": "LF_G1_PDF_106",
+      "unit_id": "SENTENCES",
+      "skill_name": "Form Complete Sentences",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_107",
+      "page_id": "LF_G1_PDF_107",
+      "unit_id": "SENTENCES",
+      "skill_name": "Identify Subjects",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_108",
+      "page_id": "LF_G1_PDF_108",
+      "unit_id": "SENTENCES",
+      "skill_name": "Identify Subjects",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_109",
+      "page_id": "LF_G1_PDF_109",
+      "unit_id": "SENTENCES",
+      "skill_name": "Identify Predicates",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_110",
+      "page_id": "LF_G1_PDF_110",
+      "unit_id": "SENTENCES",
+      "skill_name": "Use Predicates",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_111",
+      "page_id": "LF_G1_PDF_111",
+      "unit_id": "SENTENCES",
+      "skill_name": "Match Subjects and Predicates",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_112",
+      "page_id": "LF_G1_PDF_112",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Declarative Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_113",
+      "page_id": "LF_G1_PDF_113",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Declarative Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_114",
+      "page_id": "LF_G1_PDF_114",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Interrogative Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_115",
+      "page_id": "LF_G1_PDF_115",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Interrogative Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_116",
+      "page_id": "LF_G1_PDF_116",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Exclamatory Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_117",
+      "page_id": "LF_G1_PDF_117",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Exclamatory Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_118",
+      "page_id": "LF_G1_PDF_118",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Imperative Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_119",
+      "page_id": "LF_G1_PDF_119",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Imperative Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_120",
+      "page_id": "LF_G1_PDF_120",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Declarative, Interrogative, Imperative, and Exclamatory Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_121",
+      "page_id": "LF_G1_PDF_121",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Declarative, Interrogative, Imperative, and Exclamatory Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_122",
+      "page_id": "LF_G1_PDF_122",
+      "unit_id": "SENTENCES",
+      "skill_name": "Use Frequently Occurring Conjunctions",
+      "ccls_code": "CCLS 1.1g",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_123",
+      "page_id": "LF_G1_PDF_123",
+      "unit_id": "SENTENCES",
+      "skill_name": "Use Frequently Occurring Conjunctions",
+      "ccls_code": "CCLS 1.1g",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_124",
+      "page_id": "LF_G1_PDF_124",
+      "unit_id": "SENTENCES",
+      "skill_name": "Use Frequently Occurring Conjunctions",
+      "ccls_code": "CCLS 1.1g",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_125",
+      "page_id": "LF_G1_PDF_125",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Compound Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_126",
+      "page_id": "LF_G1_PDF_126",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Compound Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "SENTENCES_127",
+      "page_id": "LF_G1_PDF_127",
+      "unit_id": "SENTENCES",
+      "skill_name": "Produce Compound Sentences",
+      "ccls_code": "CCLS 1.1j",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_128",
+      "page_id": "LF_G1_PDF_128",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Use a Capital Letter at the Beginning of a Sentence",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_129",
+      "page_id": "LF_G1_PDF_129",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Use a Capital Letter at the Beginning of a Sentence",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_130",
+      "page_id": "LF_G1_PDF_130",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize the Days of the Week",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_131",
+      "page_id": "LF_G1_PDF_131",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize the Months of the Year",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_132",
+      "page_id": "LF_G1_PDF_132",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize the Names of Holidays",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_133",
+      "page_id": "LF_G1_PDF_133",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize the Names of Places",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_134",
+      "page_id": "LF_G1_PDF_134",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize the Names of Places",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_135",
+      "page_id": "LF_G1_PDF_135",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize the Titles of Books and Magazines",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_136",
+      "page_id": "LF_G1_PDF_136",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize Dates",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_137",
+      "page_id": "LF_G1_PDF_137",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize Dates",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_138",
+      "page_id": "LF_G1_PDF_138",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize Dates",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_139",
+      "page_id": "LF_G1_PDF_139",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize Names of People",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_140",
+      "page_id": "LF_G1_PDF_140",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize Names of People",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "CAPITALIZATION_141",
+      "page_id": "LF_G1_PDF_141",
+      "unit_id": "CAPITALIZATION",
+      "skill_name": "Capitalize Names of People",
+      "ccls_code": "CCLS 1.2a",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_142",
+      "page_id": "LF_G1_PDF_142",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use End Punctuation for Sentences",
+      "ccls_code": "CCLS 1.2b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_143",
+      "page_id": "LF_G1_PDF_143",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use End Punctuation for Sentences",
+      "ccls_code": "CCLS 1.2b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_144",
+      "page_id": "LF_G1_PDF_144",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use End Punctuation for Sentences",
+      "ccls_code": "CCLS 1.2b",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_145",
+      "page_id": "LF_G1_PDF_145",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas in Dates",
+      "ccls_code": "CCLS 1.2c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_146",
+      "page_id": "LF_G1_PDF_146",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas in Dates",
+      "ccls_code": "CCLS 1.2c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_147",
+      "page_id": "LF_G1_PDF_147",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas in Dates",
+      "ccls_code": "CCLS 1.2c",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_148",
+      "page_id": "LF_G1_PDF_148",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas to Separate Single Words in a Series",
+      "ccls_code": "CCLS 1.2c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_149",
+      "page_id": "LF_G1_PDF_149",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas to Separate Single Words in a Series",
+      "ccls_code": "CCLS 1.2c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_150",
+      "page_id": "LF_G1_PDF_150",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas to Separate Single Words in a Series",
+      "ccls_code": "CCLS 1.2c",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_151",
+      "page_id": "LF_G1_PDF_151",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas in the Greeting and Closing of a Letter",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_152",
+      "page_id": "LF_G1_PDF_152",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Commas in the Greeting and Closing of a Letter",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_153",
+      "page_id": "LF_G1_PDF_153",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Apostrophes in Contractions",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_154",
+      "page_id": "LF_G1_PDF_154",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Apostrophes in Contractions",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_155",
+      "page_id": "LF_G1_PDF_155",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Apostrophes in Contractions",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_156",
+      "page_id": "LF_G1_PDF_156",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Apostrophes with Singular Possessives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_157",
+      "page_id": "LF_G1_PDF_157",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Apostrophes with Singular Possessives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_158",
+      "page_id": "LF_G1_PDF_158",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Apostrophes with Plural Possessives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_159",
+      "page_id": "LF_G1_PDF_159",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Apostrophes with Plural Possessives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "PUNCTUATION_160",
+      "page_id": "LF_G1_PDF_160",
+      "unit_id": "PUNCTUATION",
+      "skill_name": "Use Colons in Time",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "USAGE_161",
+      "page_id": "LF_G1_PDF_161",
+      "unit_id": "USAGE",
+      "skill_name": "Identify Double Negatives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "USAGE_162",
+      "page_id": "LF_G1_PDF_162",
+      "unit_id": "USAGE",
+      "skill_name": "Identify Double Negatives",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "USAGE_163",
+      "page_id": "LF_G1_PDF_163",
+      "unit_id": "USAGE",
+      "skill_name": "Use Articles",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "USAGE_164",
+      "page_id": "LF_G1_PDF_164",
+      "unit_id": "USAGE",
+      "skill_name": "Use Commonly Confused Words",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "USAGE_165",
+      "page_id": "LF_G1_PDF_165",
+      "unit_id": "USAGE",
+      "skill_name": "Use Commonly Confused Words",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_166",
+      "page_id": "LF_G1_PDF_166",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Form Compound Words",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_167",
+      "page_id": "LF_G1_PDF_167",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Compound Words",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_168",
+      "page_id": "LF_G1_PDF_168",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Form Compound Words",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_169",
+      "page_id": "LF_G1_PDF_169",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Choose Homophones",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_170",
+      "page_id": "LF_G1_PDF_170",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Choose Homophones",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_171",
+      "page_id": "LF_G1_PDF_171",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Synonyms",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_172",
+      "page_id": "LF_G1_PDF_172",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Synonyms",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_173",
+      "page_id": "LF_G1_PDF_173",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Synonyms",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_174",
+      "page_id": "LF_G1_PDF_174",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Distinguish Shades of Meaning Among Verbs",
+      "ccls_code": "CCLS 1.5d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_175",
+      "page_id": "LF_G1_PDF_175",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Distinguish Shades of Meaning Among Verbs",
+      "ccls_code": "CCLS 1.5d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_176",
+      "page_id": "LF_G1_PDF_176",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Distinguish Shades of Meaning Among Adjectives",
+      "ccls_code": "CCLS 1.5d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_177",
+      "page_id": "LF_G1_PDF_177",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Distinguish Shades of Meaning Among Adjectives",
+      "ccls_code": "CCLS 1.5d",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_178",
+      "page_id": "LF_G1_PDF_178",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Distinguish Shades of Meaning Among Verbs and Adjectives",
+      "ccls_code": "CCLS 1.5d",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_179",
+      "page_id": "LF_G1_PDF_179",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Antonyms",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_180",
+      "page_id": "LF_G1_PDF_180",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Antonyms",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_181",
+      "page_id": "LF_G1_PDF_181",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Antonyms",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_182",
+      "page_id": "LF_G1_PDF_182",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Homographs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_183",
+      "page_id": "LF_G1_PDF_183",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Homographs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_184",
+      "page_id": "LF_G1_PDF_184",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Homographs",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_185",
+      "page_id": "LF_G1_PDF_185",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Contractions",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_186",
+      "page_id": "LF_G1_PDF_186",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Form Contractions",
+      "ccls_code": null,
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_187",
+      "page_id": "LF_G1_PDF_187",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Context as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_188",
+      "page_id": "LF_G1_PDF_188",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Context as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_189",
+      "page_id": "LF_G1_PDF_189",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Context as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_190",
+      "page_id": "LF_G1_PDF_190",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Context as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_191",
+      "page_id": "LF_G1_PDF_191",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Context as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4a",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_192",
+      "page_id": "LF_G1_PDF_192",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_193",
+      "page_id": "LF_G1_PDF_193",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_194",
+      "page_id": "LF_G1_PDF_194",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_195",
+      "page_id": "LF_G1_PDF_195",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_196",
+      "page_id": "LF_G1_PDF_196",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_197",
+      "page_id": "LF_G1_PDF_197",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Use Frequently Occurring Affixes as a Clue to the Meaning of a Word",
+      "ccls_code": "CCLS 1.4b",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_198",
+      "page_id": "LF_G1_PDF_198",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "ccls_code": "CCLS 1.4c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_199",
+      "page_id": "LF_G1_PDF_199",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "ccls_code": "CCLS 1.4c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_200",
+      "page_id": "LF_G1_PDF_200",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "ccls_code": "CCLS 1.4c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_201",
+      "page_id": "LF_G1_PDF_201",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "ccls_code": "CCLS 1.4c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_202",
+      "page_id": "LF_G1_PDF_202",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Root Words/Base Words and Their Inflectional Forms",
+      "ccls_code": "CCLS 1.4c",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_203",
+      "page_id": "LF_G1_PDF_203",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Sort Words into Categories",
+      "ccls_code": "CCLS 1.5a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_204",
+      "page_id": "LF_G1_PDF_204",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Sort Words into Categories",
+      "ccls_code": "CCLS 1.5a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_205",
+      "page_id": "LF_G1_PDF_205",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Sort Words into Categories",
+      "ccls_code": "CCLS 1.5a",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_206",
+      "page_id": "LF_G1_PDF_206",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Sort Words into Categories",
+      "ccls_code": "CCLS 1.5a",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_207",
+      "page_id": "LF_G1_PDF_207",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Define Words by Category and Attributes",
+      "ccls_code": "CCLS 1.5b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_208",
+      "page_id": "LF_G1_PDF_208",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Define Words by Category and Attributes",
+      "ccls_code": "CCLS 1.5b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_209",
+      "page_id": "LF_G1_PDF_209",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Define Words by Category and Attributes",
+      "ccls_code": "CCLS 1.5b",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_210",
+      "page_id": "LF_G1_PDF_210",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Define Words by Category and Attributes",
+      "ccls_code": "CCLS 1.5b",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_211",
+      "page_id": "LF_G1_PDF_211",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Real-Life Connections Between Words and Their Use",
+      "ccls_code": "CCLS 1.5c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_212",
+      "page_id": "LF_G1_PDF_212",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Real-Life Connections Between Words and Their Use",
+      "ccls_code": "CCLS 1.5c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_213",
+      "page_id": "LF_G1_PDF_213",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Real-Life Connections Between Words and Their Use",
+      "ccls_code": "CCLS 1.5c",
+      "is_review": false,
+      "grade_level": "Grade 1"
+    },
+    {
+      "skill_id": "VOCABULARY_214",
+      "page_id": "LF_G1_PDF_214",
+      "unit_id": "VOCABULARY",
+      "skill_name": "Identify Real-Life Connections Between Words and Their Use",
+      "ccls_code": "CCLS 1.5c",
+      "is_review": true,
+      "grade_level": "Grade 1"
+    }
+  ]
+}

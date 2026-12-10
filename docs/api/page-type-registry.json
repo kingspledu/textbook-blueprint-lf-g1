@@ -1,0 +1,104 @@
+{
+  "registry_id": "LF_G1_PAGE_TYPES_V1",
+  "data_version": "2.0.0",
+  "page_types": [
+    {
+      "page_type": "cover",
+      "section_id": "FRONT_MATTER",
+      "description": "Full-color textbook cover with title, grade badge, highlights, and unit list",
+      "confirmed_examples": [
+        "LF_G1_PDF_001"
+      ]
+    },
+    {
+      "page_type": "table_of_contents",
+      "section_id": "FRONT_MATTER",
+      "description": "2-column TOC with unit banners, CCLS circular badges, dotted leaders, and page numbers",
+      "confirmed_examples": [
+        "LF_G1_PDF_002",
+        "LF_G1_PDF_003"
+      ]
+    },
+    {
+      "page_type": "ccss_index",
+      "section_id": "FRONT_MATTER",
+      "description": "2-column Common Core Language Standards index grouped by CCLS code",
+      "confirmed_examples": [
+        "LF_G1_PDF_006"
+      ]
+    },
+    {
+      "page_type": "introduction",
+      "section_id": "FRONT_MATTER",
+      "description": "Gray top banner with prose, bulleted lists, and CCLS callout box",
+      "confirmed_examples": [
+        "LF_G1_PDF_008",
+        "LF_G1_PDF_009"
+      ]
+    },
+    {
+      "page_type": "skill_handwriting_grid",
+      "section_id": "MAIN_CONTENT",
+      "description": "Skill page with concept box + 4-column primary 3-line handwriting tracing grid",
+      "confirmed_examples": [
+        "LF_G1_PDF_011"
+      ]
+    },
+    {
+      "page_type": "skill_picture_choice_2x2",
+      "section_id": "MAIN_CONTENT",
+      "description": "Skill page with concept box + 2x2 rounded picture cards with bubble multiple-choice options",
+      "confirmed_examples": [
+        "LF_G1_PDF_016"
+      ]
+    },
+    {
+      "page_type": "skill_sentence_rewrite",
+      "section_id": "MAIN_CONTENT",
+      "description": "Skill page with concept box + numbered sentences with underlined target word and rewrite line (item 1 modeled)",
+      "confirmed_examples": [
+        "LF_G1_PDF_080"
+      ]
+    },
+    {
+      "page_type": "skill_fill_blank_baseword",
+      "section_id": "MAIN_CONTENT",
+      "description": "Skill page with 2-column example table in concept box + fill-in-the-blank sentences with base word under blank",
+      "confirmed_examples": [
+        "LF_G1_PDF_092"
+      ]
+    },
+    {
+      "page_type": "skill_mixed_circle_wordbank",
+      "section_id": "MAIN_CONTENT",
+      "description": "Skill page with concept box + Part 1 circle sentences alongside illustrations + Part 2 word bank fill-in-the-blank",
+      "confirmed_examples": [
+        "LF_G1_PDF_102"
+      ]
+    },
+    {
+      "page_type": "review_multi_section",
+      "section_id": "MAIN_CONTENT",
+      "description": "Review page without concept box; Review badge in header; multiple assessment sections (bubble A/B/C, circle, 3-line writing)",
+      "confirmed_examples": [
+        "LF_G1_PDF_038"
+      ]
+    },
+    {
+      "page_type": "answer_key_2x2_grid",
+      "section_id": "ANSWER_KEY",
+      "description": "2x2 grid of 4 reduced student pages with Page N labels and overlaid answers",
+      "confirmed_examples": [
+        "LF_G1_PDF_215"
+      ]
+    },
+    {
+      "page_type": "daily_language_review_sample",
+      "section_id": "DAILY_LANGUAGE_REVIEW_SAMPLE",
+      "description": "Two stacked half-page Week/Day daily review blocks with EMC 579 sample footer",
+      "confirmed_examples": [
+        "LF_G1_PDF_265"
+      ]
+    }
+  ]
+}

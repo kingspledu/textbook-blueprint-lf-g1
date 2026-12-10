@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://textbook-blueprint.local/schemas/page.schema.json",
+  "title": "PageBlueprint",
+  "type": "object",
+  "required": [
+    "page_id",
+    "physical_pdf_page",
+    "printed_page_number",
+    "section_id",
+    "page_type",
+    "template_id",
+    "source_asset_id",
+    "page_dimensions",
+    "reading_order",
+    "components",
+    "verification"
+  ],
+  "properties": {
+    "page_id": {"type": "string", "pattern": "^[A-Z0-9_]+_PDF_[0-9]{3}$"},
+    "physical_pdf_page": {"type": "integer", "minimum": 1},
+    "printed_page_number": {"type": ["integer", "string", "null"]},
+    "parity": {"type": "string", "enum": ["even", "odd"]},
+    "section_id": {"type": "string"},
+    "unit_id": {"type": ["string", "null"]},
+    "page_type": {"type": "string"},
+    "template_id": {"type": "string"},
+    "source_asset_id": {"type": "string"},
+    "page_dimensions": {
+      "type": "object",
+      "required": ["width_pt", "height_pt", "width_mm", "height_mm"],
+      "properties": {
+        "width_pt": {"type": "number"},
+        "height_pt": {"type": "number"},
+        "width_mm": {"type": "number"},
+        "height_mm": {"type": "number"}
+      }
+    },
+    "reading_order": {"type": "array", "items": {"type": "string"}},
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["component_id", "component_type", "bbox_pt", "bbox_px", "bbox_normalized", "data"],
+        "properties": {
+          "component_id": {"type": "string"},
+          "component_type": {"type": "string"},
+          "bbox_pt": {"$ref": "#/$defs/bbox"},
+          "bbox_px": {"$ref": "#/$defs/bbox"},
+          "bbox_normalized": {"$ref": "#/$defs/bbox"},
+          "data": {"type": "object"},
+          "content_slot_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "learning_objectives": {"type": "array"},
+    "standards": {"type": "array"},
+    "asset_refs": {"type": "array", "items": {"type": "string"}},
+    "verification": {
+      "type": "object",
+      "required": ["ocr_status", "layout_status", "visual_status", "overall_status"],
+      "properties": {
+        "ocr_status": {"type": "string", "enum": ["pending", "machine_extracted", "needs_review", "verified", "corrected", "unreadable"]},
+        "layout_status": {"type": "string", "enum": ["pending", "in_progress", "verified", "needs_review"]},
+        "visual_status": {"type": "string", "enum": ["pending", "in_progress", "verified", "needs_review"]},
+        "overall_status": {"type": "string", "enum": ["not_started", "in_progress", "passed", "failed", "needs_manual_review", "blocked"]}
+      }
+    }
+  },
+  "$defs": {
+    "bbox": {
+      "type": "object",
+      "required": ["x", "y", "width", "height"],
+      "properties": {
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "width": {"type": "number", "minimum": 0},
+        "height": {"type": "number", "minimum": 0}
+      }
+    }
+  }
+}

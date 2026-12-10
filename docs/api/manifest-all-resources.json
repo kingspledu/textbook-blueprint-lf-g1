@@ -1,0 +1,213 @@
+{
+  "manifest_version": "2.2.0",
+  "generated_at": "2026-12-10T04:47:38.896066+00:00",
+  "repository": "https://github.com/kingspledu/textbook-blueprint-lf-g1",
+  "site_url": "https://kingspledu.github.io/textbook-blueprint-lf-g1/",
+  "copyright_policy": "Original Evan-Moor PDF, raw 270 scans, raw OCR dumps, and original cropped artwork are excluded. All structural blueprints, schemas, design tokens, 13-template renderers, 2x2 line-art pipeline scripts, QA reports, and newly authored demo PDFs are publicly included.",
+  "counts": {
+    "total_public_files": 70,
+    "json_schemas": 6,
+    "engine_and_toolkit_scripts": 18,
+    "ai_prompts": 5,
+    "generated_pdfs": 3
+  },
+  "schemas": [
+    "schemas/answer.schema.json",
+    "schemas/asset.schema.json",
+    "schemas/book.schema.json",
+    "schemas/component.schema.json",
+    "schemas/content_slot.schema.json",
+    "schemas/page.schema.json"
+  ],
+  "engines": [
+    {
+      "path": "engine/pdf_renderer.py",
+      "source_repo_path": "engine/renderer/pdf_renderer.py",
+      "description": "Core fixed-coordinate ReportLab PDF renderer (6 base templates + overflow detector)"
+    },
+    {
+      "path": "engine/extended_templates.py",
+      "source_repo_path": "engine/renderer/extended_templates.py",
+      "description": "All 7 extended template renderers (Cover, TOC, CCSS, Intro, Handwriting, Extra Patterns, DLR 2-Up)"
+    },
+    {
+      "path": "engine/build_answer_key.py",
+      "source_repo_path": "engine/answer_key_builder/build_answer_key.py",
+      "description": "Answer overlay renderer & 2x2 reduced-grid Answer Key PDF builder"
+    },
+    {
+      "path": "engine/validate_schemas.py",
+      "source_repo_path": "engine/json_loader/validate_schemas.py",
+      "description": "JSON Schema & cross-reference integrity validator"
+    },
+    {
+      "path": "engine/validate_content.py",
+      "source_repo_path": "engine/content_validator/validate_content.py",
+      "description": "Content slot, character/word/line & actual font-width overflow validator"
+    },
+    {
+      "path": "engine/generate_new_theme_demo.py",
+      "source_repo_path": "engine/content_validator/generate_new_theme_demo.py",
+      "description": "Mode A Edition-Matched new-theme demo generator (Ocean & Space Explorers)"
+    },
+    {
+      "path": "engine/run_full_qa.py",
+      "source_repo_path": "engine/json_loader/run_full_qa.py",
+      "description": "Full 270p schema, PDF Postflight & API smoke test QA suite"
+    },
+    {
+      "path": "engine/phase0_inventory.py",
+      "source_repo_path": "engine/json_loader/phase0_inventory.py",
+      "description": "PHASE 0 PDF integrity audit & 270-page inventory builder"
+    },
+    {
+      "path": "engine/build_book_architecture.py",
+      "source_repo_path": "engine/json_loader/build_book_architecture.py",
+      "description": "Verified TOC, 12 units, 20 CCLS standards, 29 reviews & 50 AK mapping builder"
+    },
+    {
+      "path": "engine/classify_all_204.py",
+      "source_repo_path": "engine/layout_analyzer/classify_all_204.py",
+      "description": "204-page template classifier & 191-slot (48 2x2 sheets) illustration inventory builder"
+    },
+    {
+      "path": "engine/measure_pilot.py",
+      "source_repo_path": "engine/layout_analyzer/measure_pilot.py",
+      "description": "OpenCV pixel geometry & grayscale design token sampler"
+    },
+    {
+      "path": "engine/visual_compare.py",
+      "source_repo_path": "engine/renderer/visual_compare.py",
+      "description": "300 dpi Overlay / Side-by-Side visual alignment validator"
+    },
+    {
+      "path": "engine/extract_pages.py",
+      "source_repo_path": "engine/ocr_pipeline/extract_pages.py",
+      "description": "Lossless raw JPEG page extractor from source PDF"
+    },
+    {
+      "path": "engine/assemble_270_digital_twin.py",
+      "source_repo_path": "engine/ocr_pipeline/assemble_270_digital_twin.py",
+      "description": "270-page Digital Twin & full-text search index assembler"
+    },
+    {
+      "path": "toolkit/aside_flow_6tab.mjs",
+      "source_repo_path": "engine/asset_manager/aside_flow_6tab.mjs",
+      "description": "Aside 6-tab round-robin + DOM index-0 + 10-min circuit breaker runner"
+    },
+    {
+      "path": "toolkit/split_and_clean_2x2.py",
+      "source_repo_path": "engine/asset_manager/split_and_clean_2x2.py",
+      "description": "Pillow right-14% watermark trim + 2x2 split + pure white grayscale cleanup"
+    },
+    {
+      "path": "toolkit/workbook_style_bible.json",
+      "source_repo_path": "engine/asset_manager/workbook_style_bible.json",
+      "description": "Original Grade 1 workbook grayscale line-art style bible + optional character bible"
+    },
+    {
+      "path": "engine/local_reference_server.mjs",
+      "source_repo_path": "website/server.mjs",
+      "description": "Zero-dependency local Node.js AI Reference & REST API server"
+    }
+  ],
+  "prompts": [
+    "AI_MASTER_REFERENCE.md",
+    "ai-reference/CONTENT_GENERATION_PROMPT.md",
+    "ai-reference/PAGE_BLUEPRINT_PROMPT.md",
+    "ai-reference/RENDERING_PROMPT.md",
+    "ai-reference/SOURCE_ANALYSIS_PROMPT.md",
+    "ai-reference/VALIDATION_PROMPT.md"
+  ],
+  "docs": [
+    "docs-md/PROJECT_SPECIFICATION.md",
+    "docs-md/FINAL_QA_REPORT.md",
+    "docs-md/README.md"
+  ],
+  "pdfs": [
+    {
+      "path": "downloads/LF_G1_all_13_templates_showcase.pdf",
+      "label": "All 13 Page Templates Showcase (13p)"
+    },
+    {
+      "path": "downloads/LF_G1_new_theme_edition_matched.pdf",
+      "label": "Ocean & Space Explorers Demo + 2x2 Answer Key (7p)"
+    },
+    {
+      "path": "downloads/LF_G1_independent_repro_test.pdf",
+      "label": "PHASE 9 Blind AI Independent Reproduction Test (p.81 Odd)"
+    }
+  ],
+  "all_files": [
+    "AI_MASTER_REFERENCE.md",
+    "ai-reference/CONTENT_GENERATION_PROMPT.md",
+    "ai-reference/PAGE_BLUEPRINT_PROMPT.md",
+    "ai-reference/RENDERING_PROMPT.md",
+    "ai-reference/SOURCE_ANALYSIS_PROMPT.md",
+    "ai-reference/VALIDATION_PROMPT.md",
+    "api/answer-key-master.json",
+    "api/book.json",
+    "api/components.json",
+    "api/content-rules.json",
+    "api/demo-index.json",
+    "api/design.json",
+    "api/export-reference-package.json",
+    "api/illustration-slot-inventory.json",
+    "api/page-inventory-270.csv",
+    "api/page-template-map-204.json",
+    "api/page-type-registry.json",
+    "api/pages-demo/pdf_016.json",
+    "api/pages-demo/pdf_038.json",
+    "api/pages-demo/pdf_080.json",
+    "api/pages-demo/pdf_081_independent.json",
+    "api/pages-demo/pdf_092.json",
+    "api/pages-demo/pdf_102.json",
+    "api/skill-map.json",
+    "api/standards.json",
+    "api/templates.json",
+    "api/units.json",
+    "api/validation.json",
+    "api/workbook-style-bible.json",
+    "docs-md/FINAL_QA_REPORT.md",
+    "docs-md/PROJECT_SPECIFICATION.md",
+    "docs-md/README.md",
+    "downloads/LF_G1_all_13_templates_showcase.pdf",
+    "downloads/LF_G1_independent_repro_test.pdf",
+    "downloads/LF_G1_new_theme_edition_matched.pdf",
+    "engine/assemble_270_digital_twin.py",
+    "engine/build_answer_key.py",
+    "engine/build_book_architecture.py",
+    "engine/classify_all_204.py",
+    "engine/extended_templates.py",
+    "engine/extract_pages.py",
+    "engine/generate_new_theme_demo.py",
+    "engine/local_reference_server.mjs",
+    "engine/measure_pilot.py",
+    "engine/pdf_renderer.py",
+    "engine/phase0_inventory.py",
+    "engine/run_full_qa.py",
+    "engine/validate_content.py",
+    "engine/validate_schemas.py",
+    "engine/visual_compare.py",
+    "previews/new_theme_ak_215.png",
+    "previews/new_theme_p16.png",
+    "previews/new_theme_p38.png",
+    "previews/new_theme_p92.png",
+    "previews/phase9_p81.png",
+    "previews/showcase_ccss.png",
+    "previews/showcase_cover.png",
+    "previews/showcase_dlr.png",
+    "previews/showcase_extra_patterns.png",
+    "previews/showcase_handwriting.png",
+    "previews/showcase_toc.png",
+    "schemas/answer.schema.json",
+    "schemas/asset.schema.json",
+    "schemas/book.schema.json",
+    "schemas/component.schema.json",
+    "schemas/content_slot.schema.json",
+    "schemas/page.schema.json",
+    "toolkit/aside_flow_6tab.mjs",
+    "toolkit/split_and_clean_2x2.py",
+    "toolkit/workbook_style_bible.json"
+  ]
+}

@@ -3,35 +3,36 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>LF_G1 — Universal AI Textbook Blueprint Meta-System</title>
+<title>LF_G1 — Universal AI Textbook Blueprint Meta-System (v2.2)</title>
 <style>
   :root { --bg:#0f172a; --panel:#1e293b; --border:#334155; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#22c55e; --warn:#f59e0b; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:Segoe UI, system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); display:flex; min-height:100vh; }
-  nav { width:265px; background:#0b1120; border-right:1px solid var(--border); padding:18px 12px; flex-shrink:0; position:sticky; top:0; height:100vh; overflow-y:auto; }
+  nav { width:275px; background:#0b1120; border-right:1px solid var(--border); padding:18px 12px; flex-shrink:0; position:sticky; top:0; height:100vh; overflow-y:auto; }
   nav h1 { font-size:15px; margin:0 8px 4px; color:var(--accent); letter-spacing:.3px; }
   nav .sub { font-size:11px; color:var(--muted); margin:0 8px 14px; }
-  nav button { width:100%; text-align:left; background:none; border:none; color:var(--text); padding:9px 12px; border-radius:8px; cursor:pointer; font-size:13px; margin-bottom:2px; transition:background .15s; }
+  nav button { width:100%; text-align:left; background:none; border:none; color:var(--text); padding:8.5px 12px; border-radius:8px; cursor:pointer; font-size:13px; margin-bottom:2px; transition:background .15s; }
   nav button:hover { background:#1e293b; }
   nav button.active { background:#2563eb; color:#fff; font-weight:600; }
-  main { flex:1; padding:26px 32px; max-width:1300px; }
+  main { flex:1; padding:26px 32px; max-width:1320px; }
   h2 { margin-top:0; font-size:20px; border-bottom:1px solid var(--border); padding-bottom:10px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:14px; margin-bottom:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(185px, 1fr)); gap:14px; margin-bottom:18px; }
   .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:14px; }
   .card .k { font-size:12px; color:var(--muted); margin-bottom:4px; }
-  .card .v { font-size:22px; font-weight:700; }
+  .card .v { font-size:21px; font-weight:700; }
   .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; background:#0ea5e933; color:var(--accent); margin-right:6px; font-weight:600; }
   .ok { background:#22c55e22; color:var(--ok); }
   pre, textarea { background:#0b1120; color:var(--text); border:1px solid var(--border); padding:14px; border-radius:8px; overflow:auto; font-size:12px; line-height:1.48; width:100%; font-family:Consolas, ui-monospace, monospace; }
-  pre { max-height:460px; }
+  pre { max-height:520px; white-space:pre-wrap; word-break:break-word; }
   input, select { background:#0b1120; color:var(--text); border:1px solid var(--border); padding:8px 10px; border-radius:6px; font-size:13px; }
-  .btn { display:inline-block; text-decoration:none; background:#2563eb; color:#fff; border:none; padding:9px 15px; border-radius:6px; cursor:pointer; font-size:13px; font-weight:600; }
+  .btn { display:inline-block; text-decoration:none; background:#2563eb; color:#fff; border:none; padding:8px 14px; border-radius:6px; cursor:pointer; font-size:13px; font-weight:600; }
   .btn:hover { background:#1d4ed8; }
   .btn-sec { background:#334155; }
   .btn-sec:hover { background:#475569; }
   table { width:100%; border-collapse:collapse; font-size:13px; }
-  th, td { padding:8px 10px; border-bottom:1px solid var(--border); text-align:left; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
   th { color:var(--muted); }
+  a { color:var(--accent); }
   .preview-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; }
   .preview-img { width:100%; border:1px solid var(--border); border-radius:8px; background:#fff; }
   .form-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:10px; }
@@ -42,8 +43,8 @@
 </head>
 <body>
 <nav>
-  <h1>LF_G1 Meta-Blueprint v2.1</h1>
-  <div class="sub">Universal 270p Textbook Factory · Mode A</div>
+  <h1>LF_G1 Meta-Blueprint v2.2</h1>
+  <div class="sub">Complete 270p Textbook Factory · 70 Public Resources</div>
   <div id="menu"></div>
 </nav>
 <main id="app">Loading...</main>
@@ -61,7 +62,9 @@ const MENUS = [
   ['learning', '09. Learning & CCLS Standards'],
   ['preview', '10. Live Preview (13 Templates)'],
   ['validation', '11. Validation Dashboard'],
-  ['export', '12. Export & Code Kit'],
+  ['worklog', '12. Work Log, Specs & Prompts'],
+  ['resources', '13. All Resources & Source Code'],
+  ['export', '14. Export & Downloads'],
 ];
 let current = 'overview';
 const cache = {};
@@ -94,9 +97,10 @@ async function go(id) {
   el.innerHTML = '<p style="color:#94a3b8">Loading...</p>';
 
   if (id === 'overview') {
-    const [book, val, map204, illus] = await Promise.all([
+    const [book, val, map204, illus, manifest] = await Promise.all([
       loadJson('./api/book.json'), loadJson('./api/validation.json'),
-      loadJson('./api/page-template-map-204.json'), loadJson('./api/illustration-slot-inventory.json')
+      loadJson('./api/page-template-map-204.json'), loadJson('./api/illustration-slot-inventory.json'),
+      loadJson('./api/manifest-all-resources.json')
     ]);
     el.innerHTML = `
       <h2>01. Universal Textbook Meta-Factory — ${book.metadata.title} (${book.metadata.grade_level})</h2>
@@ -105,20 +109,22 @@ async function go(id) {
         <div class="card"><div class="k">Renderer Coverage</div><div class="v" style="color:var(--ok)">13 / 13 Templates</div></div>
         <div class="card"><div class="k">Main Pages Mapped</div><div class="v" style="color:var(--ok)">${map204.total_main_pages} / 204</div></div>
         <div class="card"><div class="k">Illustration Slots</div><div class="v">${illus.total_illustration_slots} (${illus.total_2x2_sheets} Sheets)</div></div>
-        <div class="card"><div class="k">Schema & QA</div><div class="v" style="color:var(--ok)">0 Errors</div></div>
+        <div class="card"><div class="k">Public Resources</div><div class="v" style="color:var(--accent)">${manifest.counts.total_public_files} Files</div></div>
         <div class="card"><div class="k">Phase 9 Blind Test</div><div class="v" style="color:var(--ok)">6 / 6 PASS</div></div>
       </div>
       <div class="card">
-        <span class="badge ok">UNIVERSAL THEME-AGNOSTIC META-SYSTEM</span>
-        <span class="badge">MODE A: EDITION-MATCHED</span>
-        <span class="badge">2×2 WORKBOOK LINE-ART PIPELINE</span>
+        <span class="badge ok">COMPLETE STANDALONE REPRODUCTION KIT (v2.2)</span>
+        <span class="badge">6 JSON SCHEMAS</span>
+        <span class="badge">18 ENGINE &amp; TOOLKIT SCRIPTS</span>
+        <span class="badge">COPYRIGHT-SAFE</span>
         <p style="margin:10px 0 14px;font-size:13.5px;line-height:1.6">
-          어떤 테마(일상·우주·공룡·동물원·자연 등)든 입력하면 <b>270페이지 전체 규격(표지 1p + 앞부분 9p + 본문 204p + 2×2 정답지 50p + Daily Language Review 부록 6p)</b>의 신간 교재를 일관된 판본 규격으로 자동 생성할 수 있는 범용 메타 설계도 및 실행 키트입니다.
+          이 페이지에는 <b>PHASE 0 ~ PHASE 9 전체 작업 내역</b>과 <b>270페이지 신간 교재를 100% 재현하는 데 필요한 모든 리소스</b>(6종 JSON Schema, 18종 실행 Python/JS 엔진 코드, 204p 템플릿·삽화 슬롯 지도, 50p Answer Key 매핑, 디자인 토큰, 5종 분리 프롬프트, QA 보고서, 생성 PDF)가 공개되어 있습니다.
         </p>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <button class="btn" onclick="go('oneshot')">02. 원샷 AI 에이전트 프롬프트 복사 →</button>
-          <button class="btn btn-sec" onclick="go('artbuilder')">03. 2×2 흑백 워크북 삽화 빌더 →</button>
-          <a class="btn btn-sec" href="./downloads/LF_G1_all_13_templates_showcase.pdf" target="_blank">13종 전체 템플릿 쇼케이스 PDF ↗</a>
+          <button class="btn" onclick="go('oneshot')">02. 원샷 AI 에이전트 프롬프트 →</button>
+          <button class="btn btn-sec" onclick="go('resources')">13. 전체 리소스·소스코드 탐색기 (${manifest.counts.total_public_files}개) →</button>
+          <button class="btn btn-sec" onclick="go('worklog')">12. 전체 작업 내역 &amp; 명세서 →</button>
+          <a class="btn btn-sec" href="./api/manifest-all-resources.json" target="_blank">AI 리소스 매니페스트 JSON ↗</a>
         </div>
       </div>
       <div class="card"><h3>Template Distribution Across All 204 Main Pages</h3><pre>${JSON.stringify(map204.template_distribution, null, 2)}</pre></div>`;
@@ -133,7 +139,7 @@ async function go(id) {
         </div>
         <div class="form-row">
           <div><label>출판/푸터 표기 (Footer Imprint)</label><input id="osImprint" value="Language Fundamentals • Custom Edition" oninput="buildOneShot()" style="width:100%" /></div>
-          <div><label>페이지 범위 & 캐릭터 옵션</label>
+          <div><label>페이지 범위</label>
             <select id="osScope" onchange="buildOneShot()" style="width:100%">
               <option value="270">전체 270페이지 (Daily Language Review 부록 6p 포함)</option>
               <option value="264">본편 264페이지 (부록 6p 제외)</option>
@@ -143,7 +149,7 @@ async function go(id) {
         <label style="display:flex;align-items:center;gap:8px;margin:8px 0 12px;color:var(--text);cursor:pointer">
           <input type="checkbox" id="osChar" onchange="buildOneShot()" /> 고정 주인공(캐릭터 바이블) 2~3명을 책 전체에 일관되게 등장시키기
         </label>
-        <textarea id="osOut" rows="18" readonly></textarea>
+        <textarea id="osOut" rows="20" readonly></textarea>
         <div style="margin-top:10px"><button class="btn" onclick="copyText(document.getElementById('osOut').value, this)">원샷 프롬프트 복사</button></div>
       </div>`;
     window.buildOneShot = () => {
@@ -153,15 +159,16 @@ async function go(id) {
       const scope = document.getElementById('osScope').value;
       const useChar = document.getElementById('osChar').checked;
       const metaUrl = location.origin + location.pathname.replace(/index\.html$/, '');
-      document.getElementById('osOut').value = `너는 Textbook Engineering Agent다. 아래 공개 메타 레퍼런스 사이트의 JSON 설계도와 실행 코드를 기준으로, 원본 저작권 문장·삽화를 일절 복제하지 않고 100% 새로운 Mode A (Edition-Matched) 교재를 제작해 줘.
+      document.getElementById('osOut').value = `너는 Textbook Engineering Agent다. 아래 공개 메타 레퍼런스 사이트의 전체 리소스(JSON 설계도·스키마·실행 엔진 코드)를 기준으로, 원본 저작권 문장·삽화를 일절 복제하지 않고 100% 새로운 Mode A (Edition-Matched) 교재를 제작해 줘.
 
-[메타 레퍼런스 URL]
-- 사이트: ${metaUrl}
-- 통합 JSON 패키지: ${metaUrl}api/export-reference-package.json
+[전체 리소스 자동 탐색 URL]
+- 전체 리소스 매니페스트 (70개 파일 인덱스): ${metaUrl}api/manifest-all-resources.json
+- 통합 JSON 패키지 (스키마 포함): ${metaUrl}api/export-reference-package.json
+- AI 마스터 레퍼런스: ${metaUrl}AI_MASTER_REFERENCE.md
 - 204p 템플릿·슬롯 지도: ${metaUrl}api/page-template-map-204.json
 - 191개 삽화 슬롯 (48개 2×2 시트): ${metaUrl}api/illustration-slot-inventory.json
 - 원본 워크북 흑백 라인아트 스타일 바이블: ${metaUrl}api/workbook-style-bible.json
-- 실행 툴킷: ${metaUrl}toolkit/aside_flow_6tab.mjs , ${metaUrl}toolkit/split_and_clean_2x2.py
+- GitHub 저장소 (전체 소스 클론 가능): https://github.com/kingspledu/textbook-blueprint-lf-g1
 
 [신규 교재 설정]
 - 제목: ${title}
@@ -172,9 +179,9 @@ async function go(id) {
 
 [필수 실행 파이프라인]
 1. 12개 단원(본문 204p)의 학습 목표·CCLS 표준·문항 수·템플릿 ID를 page-template-map-204.json과 100% 일치시켜 페이지 JSON과 1:1 연결 정답 JSON(PAGE_NNN_QMM ↔ ANSWER_PAGE_NNN_QMM)을 단원별로 생성해.
-2. validate_schemas.py와 validate_content.py로 오류 0건·폰트 실폭 넘침 0건을 검증해 (넘침 시 레이아웃을 바꾸지 말고 문장을 축약).
-3. 삽화는 workbook-style-bible.json의 원본 Grade 1 워크북 흑백 라인아트 스타일을 고정하고, 16:9 캔버스 좌측 86% 2×2 + 우측 14% 순백(#FFFFFF) 워터마크 여백 규격으로 Aside 6탭 순환(aside_flow_6tab.mjs) 생성 → split_and_clean_2x2.py로 4분할 및 배경 순백화해.
-4. extended_templates.py(13종 전체 템플릿)와 build_answer_key.py(2×2 정답지 50p)로 ${scope}p 완본 PDF를 병합 출력하고 Postflight 무결성(566.4 × 778.8 pt)을 검증해.`;
+2. engine/validate_schemas.py와 engine/validate_content.py로 오류 0건·폰트 실폭 넘침 0건을 검증해 (넘침 시 레이아웃을 바꾸지 말고 문장을 축약).
+3. 삽화는 workbook-style-bible.json의 원본 Grade 1 워크북 흑백 라인아트 스타일을 고정하고, 16:9 캔버스 좌측 86% 2×2 + 우측 14% 순백(#FFFFFF) 워터마크 여백 규격으로 toolkit/aside_flow_6tab.mjs 생성 → toolkit/split_and_clean_2x2.py로 4분할 및 배경 순백화해.
+4. engine/pdf_renderer.py, engine/extended_templates.py(13종 전체 템플릿), engine/build_answer_key.py(2×2 정답지 50p)로 ${scope}p 완본 PDF를 병합 출력하고 engine/run_full_qa.py로 Postflight 무결성(566.4 × 778.8 pt)을 검증해.`;
     };
     window.buildOneShot();
   } else if (id === 'artbuilder') {
@@ -277,6 +284,8 @@ async function go(id) {
     el.innerHTML = `<h2>10. Live Preview — All-13-Template Showcase &amp; Generated Pages</h2>
       <div class="preview-grid">
         <div class="card"><h3>COVER_V1 (RGB Cover)</h3><img class="preview-img" src="./previews/showcase_cover.png" /></div>
+        <div class="card"><h3>TOC_2COL_V1 (2-Col Contents)</h3><img class="preview-img" src="./previews/showcase_toc.png" /></div>
+        <div class="card"><h3>CCSS_INDEX_2COL_V1</h3><img class="preview-img" src="./previews/showcase_ccss.png" /></div>
         <div class="card"><h3>SKILL_HANDWRITING_V1 (4×7 Grid)</h3><img class="preview-img" src="./previews/showcase_handwriting.png" /></div>
         <div class="card"><h3>SKILL_EXTRA_PATTERNS_V1 (Calendar/Match/Sort)</h3><img class="preview-img" src="./previews/showcase_extra_patterns.png" /></div>
         <div class="card"><h3>DLR_HALF_PAGE_2UP_V1 (Appendix)</h3><img class="preview-img" src="./previews/showcase_dlr.png" /></div>
@@ -289,18 +298,91 @@ async function go(id) {
   } else if (id === 'validation') {
     const val = await loadJson('./api/validation.json');
     el.innerHTML = `<h2>11. Validation Dashboard (PHASE 0–9)</h2><pre>${JSON.stringify(val, null, 2)}</pre>`;
+  } else if (id === 'worklog') {
+    const docsList = [
+      ['FINAL_QA_REPORT.md (PHASE 0–9 완료 내역)', './docs-md/FINAL_QA_REPORT.md'],
+      ['AI_MASTER_REFERENCE.md (AI 마스터 레퍼런스)', './AI_MASTER_REFERENCE.md'],
+      ['README.md (프로젝트 개요 및 실행법)', './docs-md/README.md'],
+      ['PROJECT_SPECIFICATION.md (통합 명세서 v2.0 전문)', './docs-md/PROJECT_SPECIFICATION.md'],
+      ['SOURCE_ANALYSIS_PROMPT.md', './ai-reference/SOURCE_ANALYSIS_PROMPT.md'],
+      ['PAGE_BLUEPRINT_PROMPT.md', './ai-reference/PAGE_BLUEPRINT_PROMPT.md'],
+      ['CONTENT_GENERATION_PROMPT.md', './ai-reference/CONTENT_GENERATION_PROMPT.md'],
+      ['RENDERING_PROMPT.md', './ai-reference/RENDERING_PROMPT.md'],
+      ['VALIDATION_PROMPT.md', './ai-reference/VALIDATION_PROMPT.md'],
+    ];
+    el.innerHTML = `
+      <h2>12. Full Work Log, Specifications &amp; AI Prompts</h2>
+      <div class="card">
+        <div class="tab-bar">
+          ${docsList.map(([lbl, p], i) => `<button class="btn ${i===0?'':'btn-sec'}" onclick="viewDoc('${p}')">${lbl}</button>`).join('')}
+        </div>
+        <div style="margin-bottom:8px;display:flex;gap:10px;align-items:center">
+          <button class="btn" onclick="copyText(document.getElementById('docViewer').textContent, this)">현재 문서 복사</button>
+          <a id="docRawLink" class="btn btn-sec" href="${docsList[0][1]}" target="_blank">원본 파일 열기 ↗</a>
+        </div>
+        <pre id="docViewer">Loading...</pre>
+      </div>`;
+    window.viewDoc = async (p) => {
+      document.getElementById('docViewer').textContent = await loadText(p);
+      document.getElementById('docRawLink').href = p;
+    };
+    window.viewDoc(docsList[0][1]);
+  } else if (id === 'resources') {
+    const m = await loadJson('./api/manifest-all-resources.json');
+    el.innerHTML = `
+      <h2>13. All Reproduction Resources &amp; Source Code (${m.counts.total_public_files} Files)</h2>
+      <div class="card">
+        <h3>Executable Engine &amp; Toolkit Scripts (${m.engines.length})</h3>
+        <table><tr><th>File</th><th>Role</th><th>Inspect / Raw</th></tr>
+        ${m.engines.map(e => `<tr><td><code>${e.path}</code></td><td>${e.description}</td><td><button class="btn btn-sec" style="padding:4px 8px;font-size:12px" onclick="inspectRes('./${e.path}')">View</button> <a href="./${e.path}" target="_blank">Raw ↗</a></td></tr>`).join('')}
+        </table>
+      </div>
+      <div class="card">
+        <h3>JSON Schemas (${m.schemas.length}) &amp; Master Data Files</h3>
+        <div class="tab-bar">
+          ${m.schemas.map(s => `<button class="btn btn-sec" onclick="inspectRes('./${s}')">${s}</button>`).join('')}
+          <button class="btn btn-sec" onclick="inspectRes('./api/answer-key-master.json')">answer-key-master.json (50p)</button>
+          <button class="btn btn-sec" onclick="inspectRes('./api/page-inventory-270.csv')">page-inventory-270.csv</button>
+          <button class="btn btn-sec" onclick="inspectRes('./api/manifest-all-resources.json')">manifest-all-resources.json</button>
+        </div>
+        <div style="margin-bottom:8px;display:flex;gap:10px;align-items:center">
+          <span id="resTitle" class="badge">Select a file above</span>
+          <button class="btn" onclick="copyText(document.getElementById('resViewer').textContent, this)">복사</button>
+          <a id="resRaw" class="btn btn-sec" href="./api/manifest-all-resources.json" target="_blank">다운로드 ↗</a>
+        </div>
+        <pre id="resViewer">Click any engine script, schema, or data file above to inspect its full contents.</pre>
+      </div>`;
+    window.inspectRes = async (p) => {
+      document.getElementById('resTitle').textContent = p;
+      document.getElementById('resRaw').href = p;
+      document.getElementById('resViewer').textContent = await loadText(p);
+    };
+    window.inspectRes('./schemas/page.schema.json');
   } else if (id === 'export') {
-    el.innerHTML = `<h2>12. Export &amp; Executable Meta-Kit Downloads</h2>
-      <div class="card" style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" href="./api/export-reference-package.json" target="_blank">Full AI Reference Package (JSON)</a>
-        <a class="btn" href="./api/page-template-map-204.json" target="_blank">204p Template Map (JSON)</a>
-        <a class="btn" href="./api/illustration-slot-inventory.json" target="_blank">191 Illustration Slots / 48 Sheets (JSON)</a>
-        <a class="btn" href="./downloads/LF_G1_all_13_templates_showcase.pdf" target="_blank">All-13-Templates Showcase PDF</a>
-        <a class="btn btn-sec" href="./downloads/LF_G1_new_theme_edition_matched.pdf" target="_blank">Ocean &amp; Space Demo PDF</a>
-        <a class="btn btn-sec" href="./downloads/LF_G1_independent_repro_test.pdf" target="_blank">Phase 9 Blind Test PDF</a>
-        <a class="btn btn-sec" href="./toolkit/aside_flow_6tab.mjs" target="_blank">aside_flow_6tab.mjs</a>
-        <a class="btn btn-sec" href="./toolkit/split_and_clean_2x2.py" target="_blank">split_and_clean_2x2.py</a>
-        <a class="btn btn-sec" href="./AI_MASTER_REFERENCE.md" target="_blank">AI_MASTER_REFERENCE.md</a>
+    const m = await loadJson('./api/manifest-all-resources.json');
+    el.innerHTML = `<h2>14. Export &amp; Complete Resource Downloads</h2>
+      <div class="card"><h3>Machine-Readable Packages (AI Agents)</h3>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="./api/manifest-all-resources.json" target="_blank">All-Resources Manifest (70 Files)</a>
+          <a class="btn" href="./api/export-reference-package.json" target="_blank">Unified AI Reference Package (JSON + Schemas)</a>
+          <a class="btn btn-sec" href="./api/page-template-map-204.json" target="_blank">204p Template Map (JSON)</a>
+          <a class="btn btn-sec" href="./api/illustration-slot-inventory.json" target="_blank">191 Illustration Slots / 48 Sheets</a>
+          <a class="btn btn-sec" href="./api/answer-key-master.json" target="_blank">50p Answer Key Master</a>
+          <a class="btn btn-sec" href="./api/page-inventory-270.csv" target="_blank">270p Page Inventory (CSV)</a>
+        </div>
+      </div>
+      <div class="card"><h3>Generated Verification PDFs</h3>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          ${m.pdfs.map(p => `<a class="btn" href="./${p.path}" target="_blank">${p.label} ↗</a>`).join('')}
+        </div>
+      </div>
+      <div class="card"><h3>Full Repository &amp; Docs</h3>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-sec" href="${m.repository}" target="_blank">GitHub Repository (Clone Full Source) ↗</a>
+          <a class="btn btn-sec" href="./AI_MASTER_REFERENCE.md" target="_blank">AI_MASTER_REFERENCE.md</a>
+          <a class="btn btn-sec" href="./docs-md/FINAL_QA_REPORT.md" target="_blank">FINAL_QA_REPORT.md</a>
+          <a class="btn btn-sec" href="./docs-md/PROJECT_SPECIFICATION.md" target="_blank">PROJECT_SPECIFICATION.md</a>
+        </div>
       </div>`;
   }
 }
